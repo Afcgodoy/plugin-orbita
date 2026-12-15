@@ -1,6 +1,6 @@
 {
   "name": "orbita-fiscal",
   "displayName": "Orbita Fiscal",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "description": "Pesquisa tributária no Claude, com fonte: CARF e contencioso administrativo dos estados (TIT-SP, CCMG, CONSEF-BA e outros), Soluções de Consulta da Receita e consultas das Fazendas estaduais, pareceres da PGFN, normas da Receita, CONFAZ e legislação tributária estadual, jurisprudência tributária do STF, do STJ, dos TRFs e dos TJs, e liminares tributárias. Os dados vêm do conector Orbita, com login e assinatura."
 }

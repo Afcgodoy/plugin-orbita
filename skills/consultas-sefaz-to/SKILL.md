@@ -1,9 +1,9 @@
 ---
 name: consultas-sefaz-to
 description: >-
-  consultas da SEFAZ-TO — FONTE NÃO OFICIAL: 419 respostas da Diretoria de Tributação a consultas tributárias, de 2013 a
-  2022, das cópias que o Wayback Machine guardou do site de legislação da SEFAZ-TO (fora do ar; não há outra
-  publicação), com número, processo, consulente, assunto, ementa e texto. Use SEMPRE que perguntarem como a SEFAZ-TO
+  consultas da SEFAZ-TO — FONTE NÃO OFICIAL: 538 respostas da Diretoria de Tributação a consultas tributárias, de 2013 a
+  2025, das cópias que o Wayback Machine guardou do site de legislação da SEFAZ-TO (fora do ar) e da reprodução do
+  NormasBrasil, com número, processo, consulente, assunto, ementa e texto. Use SEMPRE que perguntarem como a SEFAZ-TO
   interpretou a legislação do ICMS do Tocantins (substituição tributária, crédito presumido, TARE, isenção,
   diferimento, documentos fiscais, Simples Nacional...), do ITCD ou de taxa numa consulta, pedirem resposta a consulta
   do Tocantins ou citarem o número dela. Responda A PARTIR DESTA BASE, avisando que a fonte não é oficial e citando
@@ -12,9 +12,9 @@ description: >-
 
 # Consultas da SEFAZ-TO
 
-Base com as **respostas da Diretoria de Tributação (DTRI) da SEFAZ-TO a consultas tributárias**: 419 consultas de 2013
-a 2022. Por ano: 2013 (11), 2014 (36), 2015 (64), 2016 (60), 2017 (47), 2018 (30), 2019 (36), 2020 (44), 2021 (64),
-2022 (27). Responda **a partir desta base**, citando o número e o ano (`Consulta SEFAZ-TO nº 028/2015`) e a data — e
+Base com as **respostas da Diretoria de Tributação (DTRI) da SEFAZ-TO a consultas tributárias**: 538 consultas de 2013
+a 2025. Por ano: 2013 (11), 2014 (36), 2015 (64), 2016 (60), 2017 (48), 2018 (30), 2019 (35), 2020 (49), 2021 (62),
+2022 (49), 2023 (57), 2024 (35), 2025 (2). A mais recente é a nº 057/2025, de 16/12/2025. Responda **a partir desta base**, citando o número e o ano (`Consulta SEFAZ-TO nº 028/2015`) e a data — e
 **dizendo sempre que a fonte não é oficial**.
 
 **Os dados vêm do conector Orbita** (ferramentas `pesquisar_to`, `obter_to` e `cobertura_to`, sempre com
@@ -25,23 +25,27 @@ negado ou que a assinatura não está ativa, diga isso ao usuário — não resp
 vez de responder de memória.
 
 **A fonte não é oficial.** As respostas às consultas tributárias só eram publicadas no site de legislação da SEFAZ-TO
-(dtri.sefaz.to.gov.br, o "Acervo de consultas"), que saiu do ar; não há outra publicação delas. O texto desta base vem
-das **cópias que o Wayback Machine (web.archive.org) guardou** dessas páginas. Cada ficha traz o link da cópia
-arquivada (`url`), o endereço original (`url_original`) e a data da captura (`data_captura`).
+(dtri.sefaz.to.gov.br, o "Acervo de consultas"), que saiu do ar; não há publicação oficial delas hoje. O texto desta base
+vem de duas fontes não oficiais: as **cópias que o Wayback Machine (web.archive.org) guardou** dessas páginas (capturas
+de 25/05/2016 a 31/05/2023) e a **reprodução do NormasBrasil** (normasbrasil.com.br, site privado), que traz as
+respostas de 2022 em diante e completa o texto de anos anteriores que o Wayback não arquivou. Cada ficha traz o link
+da fonte (`url`), o endereço original quando houver (`url_original`) e a data da captura (`data_captura`).
 
 ## FONTE NÃO OFICIAL
 
-**Todos os 419 registros trazem o aviso** na ficha (`obs`):
+**Todos os 538 registros trazem o aviso** na ficha (`obs`), com a fonte de cada um:
 
 ```
-⚠ FONTE NÃO OFICIAL: cópia arquivada no Wayback Machine (web.archive.org) em DD/MM/AAAA; o site da SEFAZ-TO que a
+FONTE NÃO OFICIAL: cópia arquivada no Wayback Machine (web.archive.org) em DD/MM/AAAA; o site da SEFAZ-TO que a
 publicava (dtri.sefaz.to.gov.br) não existe mais
+FONTE NÃO OFICIAL: reprodução do NormasBrasil (normasbrasil.com.br, site privado), coletada em DD/MM/AAAA; ...
 ```
 
-As cópias foram capturadas entre 25/05/2016 e 31/05/2023. Ao usar uma resposta desta base:
+Ao usar uma resposta desta base:
 
-- **diga ao usuário que a fonte não é oficial** (uma cópia arquivada da página que a SEFAZ-TO publicava) e cite como
-  "resposta à consulta nº ..., conforme cópia arquivada", com a data da captura;
+- **diga ao usuário que a fonte não é oficial** (cópia arquivada da página da SEFAZ-TO ou reprodução do NormasBrasil,
+  conforme o `obs`) e cite como "resposta à consulta nº ..., conforme cópia arquivada" ou "conforme reprodução do
+  NormasBrasil", com a data da captura;
 - **dê o link da cópia** (`url`) e o endereço original (`url_original`), para o usuário conferir;
 - não apresente a resposta como publicação oficial vigente da SEFAZ-TO.
 
@@ -94,9 +98,11 @@ o processo, que traz todos os documentos dele.
 
 ## Limites
 
-- **Só o que o Wayback guardou**, de 2013 a 2022: 108 consultas vêm só com a linha da tabela de consultas do ano, sem o
-  texto da resposta (a página dela não foi arquivada: a ficha avisa), 68 sem ementa e 140 sem data (ficam fora do `ano`
-  e da ordem por data; a busca por palavra as alcança). As respostas posteriores a 2022 não foram encontradas.
+- **Só o que as duas fontes guardaram**: 10 consultas vêm só com a linha da tabela de consultas do ano, sem o texto da
+  resposta (a ficha avisa), 76 sem ementa e 12 sem data (ficam fora do `ano` e da ordem por data; a busca por palavra
+  as alcança). De 2025 há só 2 respostas: o NormasBrasil ainda não reproduziu as demais.
+- **O NormasBrasil às vezes cataloga errado**: a base filtra o que não é consulta da SEFAZ-TO, e a data vem da
+  assinatura da resposta (o título do site pode errar o ano). Confira número e data no texto.
 - **A ementa** é o trecho destacado antes da exposição; quando a resposta não o tem, vem a da tabela do ano (a ficha
   avisa) ou nada.
 - **LGPD:** as consultas trazem o nome do consulente. Pseudonimize pessoas físicas em texto que circule fora do
