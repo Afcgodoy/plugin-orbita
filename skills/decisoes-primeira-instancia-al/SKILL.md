@@ -15,12 +15,12 @@ description: >-
 
 Base com as **decisões de 1ª instância do contencioso administrativo tributário de Alagoas**: 7.307 decisões de
 **06/2007 a 09/2026** — Coordenadoria de Julgamento (4.351), Gerência de Julgamento (2.932), 1ª instância (24) —,
-atualizada toda semana no servidor do Orbita. É o julgador singular que decide a impugnação do auto de infração.
+atualizada toda semana no servidor do Órbita. É o julgador singular que decide a impugnação do auto de infração.
 Responda **a partir desta base**, citando o número da decisão (`CJ 18.621/2012`, `GJ 74/2022`), a data e o julgador.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_al`, `obter_al` e `cobertura_al`, sempre com
-`base="cjal"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_al`, `obter_al` e `cobertura_al`, sempre com
+`base="cjal"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é o portal **GCS da SEFAZ-AL** (gcs2.sefaz.al.gov.br), coletado inteiro; cada ficha traz o link do documento

@@ -15,14 +15,14 @@ description: >-
 # Legislação tributária do Acre
 
 Base com o **texto da legislação tributária do Acre**: 3.239 registros — 2.006 dispositivos das normas centrais e 1.233
-atos (1966 a 2026), atualizada no servidor do Orbita (o site da SEFAZ-AC e o Portal Legis). Responda perguntas sobre o
+atos (1966 a 2026), atualizada no servidor do Órbita (o site da SEFAZ-AC e o Portal Legis). Responda perguntas sobre o
 tema **a partir desta base**, citando a norma e o dispositivo (artigo, parágrafo, inciso), e **não** de memória nem de
 pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ac`, `obter_ac` e `cobertura_ac`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ac`, `obter_ac` e `cobertura_ac`, sempre com
 `base="legisac"`, e `referencia_legislacao_ac` para a norma central inteira). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-AC** — os posts das categorias Legislação e Resoluções do CODIP do site da Secretaria da Fazenda

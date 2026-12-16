@@ -13,14 +13,14 @@ description: >-
 # Legislação tributária do Maranhão
 
 Base com o **texto da legislação tributária do Maranhão**: 9.602 registros — 4.783 dispositivos das normas consolidadas
-e 4.819 atos (1977 a 2026), atualizada toda semana no servidor do Orbita (as categorias da Legislação Tributária do
+e 4.819 atos (1977 a 2026), atualizada toda semana no servidor do Órbita (as categorias da Legislação Tributária do
 portal da SEFAZ-MA). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o dispositivo (artigo,
 parágrafo, inciso), e **não** de memória nem de pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ma`, `obter_ma` e `cobertura_ma`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ma`, `obter_ma` e `cobertura_ma`, sempre com
 `base="legisma"`, e `referencia_legislacao_ma` para a norma consolidada inteira). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-MA** — os PDFs da tela "Legislação Tributária" do portal (portal-sgc.sefaz.ma.gov.br: a Lei

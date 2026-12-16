@@ -21,12 +21,12 @@ Base extraída da Consulta de Jurisprudência do 2º grau do e-SAJ (`esaj.tjsp.j
 | Acórdãos com ementa integral, classe, assunto, relator, comarca, órgão julgador, datas, link do PDF | 159.972 | 01/2025 a 10/2026 |
 
 O TJSP publica cerca de 7.271 acórdãos tributários por mês. A base leva o recorte **inteiro** e é atualizada todo dia
-no servidor do Orbita (a coleta do tribunal, às 22h, e logo depois a carga).
+no servidor do Órbita (a coleta do tribunal, às 22h, e logo depois a carga).
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_tj`, `obter_decisoes_tj` e `cobertura_tj`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_tj`, `obter_decisoes_tj` e `cobertura_tj`, sempre com
 `tribunal="tjsp"` — no conector, o TJSP é só este recorte de Direito Tributário). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 Responda a partir desta base. As ementas do TJSP terminam com a citação oficial entre parênteses (classe, número,

@@ -14,14 +14,14 @@ description: >-
 # Legislação tributária do Piauí
 
 Base com o **texto da legislação tributária do Piauí**: 8.530 registros — 5.540 dispositivos das normas centrais e
-2.990 atos (1988 a 2026), atualizada no servidor do Orbita a partir do Portal da Legislação da SEFAZ-PI (as listas e as
+2.990 atos (1988 a 2026), atualizada no servidor do Órbita a partir do Portal da Legislação da SEFAZ-PI (as listas e as
 fichas de cada documento). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o dispositivo
 (artigo, parágrafo, inciso), e **não** de memória nem de pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pi`, `obter_pi` e `cobertura_pi`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pi`, `obter_pi` e `cobertura_pi`, sempre com
 `base="legispi"`, e `referencia_legislacao_pi` para a norma central inteira). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-PI** — os documentos do Portal da Legislação (portaldalegislacao.sefaz.pi.gov.br: leis, leis

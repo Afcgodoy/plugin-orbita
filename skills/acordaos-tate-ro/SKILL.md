@@ -14,15 +14,15 @@ description: >-
 # Acórdãos do TATE/RO
 
 Base com os **acórdãos do Tribunal Administrativo de Tributos Estaduais de Rondônia (TATE/RO)** na 2ª instância: 3.078
-acórdãos, atualizada no servidor do Orbita. Por órgão: 1ª Câmara (1.509), 2ª Câmara (1.474), Câmara Plena (82), Câmara
+acórdãos, atualizada no servidor do Órbita. Por órgão: 1ª Câmara (1.509), 2ª Câmara (1.474), Câmara Plena (82), Câmara
 de 2ª Instância (13). Por recurso: Recurso Voluntário (1.877), Recurso de Ofício (824), Recurso de Ofício e Voluntário
 (136), Pedido de retificação de julgado (133), Recurso de Revisão (59). Por ano da sessão: 2021 (561), 2022 (912), 2023
 (590), 2024 (414), 2025 (414), 2026 (182). Responda **a partir desta base**. Cite sempre o número com o órgão
 (`Acórdão 088/2026/2ª Câmara`), o PAT, a data da sessão e o relator — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ro`, `obter_ro` e `cobertura_ro`, sempre com
-`base="tatero"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ro`, `obter_ro` e `cobertura_ro`, sempre com
+`base="tatero"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é o **site do TATE** (tate.sefin.ro.gov.br): os PDFs ligados pelas páginas "2ª Instância" e "Câmara Plena" de

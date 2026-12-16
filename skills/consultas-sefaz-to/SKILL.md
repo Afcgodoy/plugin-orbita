@@ -17,11 +17,11 @@ a 2025. Por ano: 2013 (11), 2014 (36), 2015 (64), 2016 (60), 2017 (48), 2018 (30
 2022 (49), 2023 (57), 2024 (35), 2025 (2). A mais recente é a nº 057/2025, de 16/12/2025. Responda **a partir desta base**, citando o número e o ano (`Consulta SEFAZ-TO nº 028/2015`) e a data — e
 **dizendo sempre que a fonte não é oficial**.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_to`, `obter_to` e `cobertura_to`, sempre com
-`base="consto"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_to`, `obter_to` e `cobertura_to`, sempre com
+`base="consto"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória. Se responderem que a base
-`consto` é desconhecida, a base das consultas ainda não está disponível no servidor do Orbita: diga isso ao usuário, em
+`consto` é desconhecida, a base das consultas ainda não está disponível no servidor do Órbita: diga isso ao usuário, em
 vez de responder de memória.
 
 **A fonte não é oficial.** As respostas às consultas tributárias só eram publicadas no site de legislação da SEFAZ-TO

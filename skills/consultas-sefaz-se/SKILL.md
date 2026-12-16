@@ -14,12 +14,12 @@ description: >-
 Base com os **pareceres da SEFAZ-SE em consulta**: 367 documentos da Gerência de Orientação Tributária — 359 Pareceres
 Consultivos e 8 Pareceres Normativos. Por ano: 2012 (4), 2013 (56), 2014 (27), 2015 (17), 2016 (12), 2017 (40), 2018
 (41), 2019 (40), 2020 (10), 2021 (12), 2022 (5), 2023 (2), 2024 (19), 2025 (64), 2026 (15). Responda **a partir desta
-base**, citando o número e o ano (`Parecer Consultivo 14/2025`) e a data. A base é atualizada no servidor do Orbita, que
+base**, citando o número e o ano (`Parecer Consultivo 14/2025`) e a data. A base é atualizada no servidor do Órbita, que
 confere as bibliotecas do legislacaoonline da SEFAZ-SE e carrega o que mudou.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_se`, `obter_se` e `cobertura_se`, sempre com
-`base="consse"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_se`, `obter_se` e `cobertura_se`, sempre com
+`base="consse"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-SE**: os PDFs da biblioteca Pareceres Tributários do legislacaoonline (as consultas guardadas por

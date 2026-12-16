@@ -13,13 +13,13 @@ description: >-
 # Decisões da JUPAF/AP
 
 Base com as **decisões de 1ª instância da Junta de Julgamento do Processo Administrativo Fiscal (JUPAF) da SEFAZ-AP**:
-342 decisões, atualizada no servidor do Orbita. Por ano: 2021 (80), 2022 (88), 2023 (56), 2024 (35), 2025 (60), 2026
+342 decisões, atualizada no servidor do Órbita. Por ano: 2021 (80), 2022 (88), 2023 (56), 2024 (35), 2025 (60), 2026
 (23). Pela ação fiscal: improcedente (132), procedente (101), parcialmente procedente (73), nula (36). Responda **a
 partir desta base**. Cite sempre o número (`Decisão JUPAF 20/2021`), a data do julgamento e o relator.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ap`, `obter_ap` e `cobertura_ap`, sempre com
-`base="jupafap"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ap`, `obter_ap` e `cobertura_ap`, sempre com
+`base="jupafap"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-AP**: os PDFs da pasta pública das decisões da JUPAF no SIGDOC (sigdoc.ap.gov.br, "Anos",

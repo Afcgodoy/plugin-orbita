@@ -17,14 +17,14 @@ Base com os **acórdãos do Conselho de Recursos Fiscais (CRF) da Paraíba**: 7.
 (2.372), Pleno (2.536). Por recurso: Recurso Voluntário (2.937), Recurso de Ofício (2.294), Recurso de Ofício e
 Voluntário (1.096), Embargos de Declaração (713), Agravo (198), Recurso Especial (13). Por ano da sessão: 2015 (658),
 2016 (460), 2017 (588), 2018 (696), 2019 (660), 2020 (537), 2021 (708), 2022 (698), 2023 (608), 2024 (673), 2025
-(657), 2026 (373). A base é atualizada toda semana no servidor do Orbita (as páginas mais novas da legislação do site da
+(657), 2026 (373). A base é atualizada toda semana no servidor do Órbita (as páginas mais novas da legislação do site da
 SEFAZ-PB, com os acórdãos do CRF): `cobertura_pb(base="crfpb")` dá os números do dia. Responda **a partir desta base**.
 Cite sempre o número com o órgão (`Acórdão 71/2018 (2ª CJ)`), a data da sessão e o relator — é o que permite ao
 usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pb`, `obter_pb` e `cobertura_pb`, sempre com
-`base="crfpb"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pb`, `obter_pb` e `cobertura_pb`, sempre com
+`base="crfpb"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-PB**: os PDFs dos acórdãos que o site publica em Legislação › Acórdãos

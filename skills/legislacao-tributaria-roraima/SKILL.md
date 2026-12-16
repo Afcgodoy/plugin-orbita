@@ -15,14 +15,14 @@ description: >-
 # Legislação tributária de Roraima
 
 Base com o **texto da legislação tributária de Roraima**: 5.293 registros — 2.596 dispositivos das normas centrais e
-2.697 atos (1985 a 2026), atualizada no servidor do Orbita (o acervo de downloads da SEFAZ-RR, a legislação e o
+2.697 atos (1985 a 2026), atualizada no servidor do Órbita (o acervo de downloads da SEFAZ-RR, a legislação e o
 contencioso, é conferido e o que mudou é carregado). Responda perguntas sobre o tema **a partir desta base**, citando a
 norma e o dispositivo (artigo, parágrafo, inciso), e **não** de memória nem de pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_rr`, `obter_rr` e `cobertura_rr`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_rr`, `obter_rr` e `cobertura_rr`, sempre com
 `base="legisrr"`, e `referencia_legislacao_rr` para o texto inteiro das normas centrais). Se as ferramentas não
-estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-RR** — os arquivos do acervo de downloads do site (www.sefaz.rr.gov.br/downloads, a árvore

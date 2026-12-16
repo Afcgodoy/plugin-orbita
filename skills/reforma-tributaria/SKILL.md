@@ -19,11 +19,11 @@ Base com as **normas da Reforma Tributária do consumo**: 2.474 registros — 10
 citando a espécie, o número, a data e o artigo (`LC 214/2025, art. 156`), e **não** de memória nem de pesquisa na web:
 o tema é novo, as normas mudam toda semana, e detalhes de redação e vigência importam.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_reforma`, `obter_norma_reforma`, `referencia_reforma` e
-`cobertura_reforma`), numa base própria, separada das outras. A base é remontada toda noite no servidor do Orbita (o
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_reforma`, `obter_norma_reforma`, `referencia_reforma` e
+`cobertura_reforma`), numa base própria, separada das outras. A base é remontada toda noite no servidor do Órbita (o
 site do CGIBS, o Planalto, o portal de normas da RFB e o CONFAZ). Se as ferramentas não estiverem disponíveis nesta
-conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a
-conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário —
+conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita › Conectar** (entra com a
+conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário —
 não responda de memória.
 
 As fontes são quatro (campo `fonte` de cada ficha); cada ficha traz o link do original (`url`):

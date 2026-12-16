@@ -14,15 +14,15 @@ description: >-
 
 # Soluções de Consulta — Receita Federal do Brasil
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_solucoes_rfb`, `obter_solucao_rfb`,
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_solucoes_rfb`, `obter_solucao_rfb`,
 `listar_solucoes_rfb`, `solucoes_rfb_por_norma`, `solucoes_rfb_posteriores`, `assuntos_solucoes_rfb` e
 `cobertura_solucoes_rfb`), numa base própria, separada das consultas estaduais. Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 Cerca de **16,4 mil atos** do sistema Normas da RFB (`normas.receita.fazenda.gov.br`), atualizados no servidor do
-Orbita; `cobertura_solucoes_rfb()` dá os números do dia e a data da última carga (`ultima_carga`).
+Órbita; `cobertura_solucoes_rfb()` dá os números do dia e a data da última carga (`ultima_carga`).
 
 | Espécie | Atos (29/09/2026) | O que é |
 |---|---|---|

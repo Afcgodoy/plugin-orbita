@@ -12,12 +12,12 @@ description: >-
 # Consultas da SEFAZ-AP
 
 Base com o **Ementário de Consulta Tributária da SEFAZ-AP**: 104 pareceres da Coordenadoria de Tributação, por
-exercício: 2021 (51), 2022 (53), atualizada no servidor do Orbita. Responda **a partir desta base**, citando o número do
+exercício: 2021 (51), 2022 (53), atualizada no servidor do Órbita. Responda **a partir desta base**, citando o número do
 parecer (`Parecer 2022.01.05.00013`).
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ap`, `obter_ap` e `cobertura_ap`, sempre com
-`base="consap"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ap`, `obter_ap` e `cobertura_ap`, sempre com
+`base="consap"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-AP**: os dois PDFs do Ementário de Consulta Tributária (os exercícios de 2021 e 2022, na pasta

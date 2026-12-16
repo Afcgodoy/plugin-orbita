@@ -14,12 +14,12 @@ description: >-
 # Jurisprudência do STJ
 
 Extraída do Portal de Dados Abertos do Superior Tribunal de Justiça ("Precedentes qualificados", "Espelhos de
-acórdãos" e as íntegras do Diário da Justiça), atualizada toda noite no servidor do Orbita. **Sem recorte**: a base
+acórdãos" e as íntegras do Diário da Justiça), atualizada toda noite no servidor do Órbita. **Sem recorte**: a base
 inteira.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_stj` e `cobertura_stj`). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_stj` e `cobertura_stj`). Se as ferramentas não estiverem
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 | Base (`base=`) | Conteúdo | Registros | Período |
@@ -203,7 +203,7 @@ corrente chegam incompletos e são completados depois).
 
 ## Atualização
 
-A base é atualizada toda noite no servidor do Orbita, logo depois da coleta do STJ (espelhos, precedentes e DJ): o
+A base é atualizada toda noite no servidor do Órbita, logo depois da coleta do STJ (espelhos, precedentes e DJ): o
 acórdão publicado ontem aparece hoje, sem reinstalar nada.
 
 ## Armadilhas conhecidas
@@ -233,7 +233,7 @@ perfis de indivíduos a partir desta base.
 
 ## Base completa
 
-A base do Orbita tem o acervo inteiro, sem recorte: 877.099 espelhos de acórdãos (1989–2026), 355.063 acórdãos do DJ
+A base do Órbita tem o acervo inteiro, sem recorte: 877.099 espelhos de acórdãos (1989–2026), 355.063 acórdãos do DJ
 sem espelho, 2.364 precedentes, 5.550 processos afetados, 649 súmulas e 2.659.622 monocráticas do DJ (metadados), nos
 números da carga de outubro de 2026; os de hoje, em `cobertura_stj()`.
 

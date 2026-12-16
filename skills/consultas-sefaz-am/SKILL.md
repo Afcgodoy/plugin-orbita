@@ -15,12 +15,12 @@ description: >-
 Base com as **consultas da SEFAZ-AM**: 1.760 documentos — 903 Soluções de Consulta (2014 a 2026; por órgão: Auditoria
 Tributária (891), Departamento de Tributação — DETRI (11), GSER (1)) e 857 perguntas do Plantão Fiscal (96 assuntos,
 sem data). Por ano (as soluções): 2014 (321), 2015 (225), 2016 (31), 2017 (14), 2018 (17), 2019 (52), 2020 (21), 2021
-(12), 2022 (88), 2023 (44), 2024 (36), 2025 (28), 2026 (14). A base é atualizada no servidor do Orbita. Responda **a
+(12), 2022 (88), 2023 (44), 2024 (36), 2025 (28), 2026 (14). A base é atualizada no servidor do Órbita. Responda **a
 partir desta base**, citando o número e o ano (`Solução de Consulta 026/2023 – AT`) e a data.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_am`, `obter_am` e `cobertura_am`, sempre com
-`base="consam"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_am`, `obter_am` e `cobertura_am`, sempre com
+`base="consam"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-AM**: as Soluções de Consulta publicadas no Diário Oficial Eletrônico da SEFAZ (DOE-SEFAZ/AM,

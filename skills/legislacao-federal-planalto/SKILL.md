@@ -13,9 +13,9 @@ description: >-
 
 # Legislação federal — acervo do Planalto
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_normas_planalto`, `texto_norma_planalto` e
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_normas_planalto`, `texto_norma_planalto` e
 `cobertura_planalto`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o
-Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso
+Órbita em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso
 foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 Duas camadas, que se completam:

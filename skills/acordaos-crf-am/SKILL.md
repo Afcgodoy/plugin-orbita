@@ -14,14 +14,14 @@ description: >-
 # Acórdãos do CRF/AM
 
 Base com os **acórdãos do Conselho de Recursos Fiscais da SEFAZ-AM (CRF/AM)**: 9.680 acórdãos, atualizada no servidor
-do Orbita. Por órgão: 1ª Câmara (4.855), 2ª Câmara (4.260), 3ª Câmara (16), Conselho Pleno (549). Por recurso: De
+do Órbita. Por órgão: 1ª Câmara (4.855), 2ª Câmara (4.260), 3ª Câmara (16), Conselho Pleno (549). Por recurso: De
 ofício (4.781), Revisão de ofício (2.494), Voluntário (1.915), Revista (180). Responda **a partir desta base**. Cite
 sempre o número (`Acórdão 043/2017-2ªC`), a data da sessão e o relator — é o que permite ao usuário localizar o
 original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_am`, `obter_am` e `cobertura_am`, sempre com
-`base="crfam"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_am`, `obter_am` e `cobertura_am`, sempre com
+`base="crfam"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-AM**: o sistema de decisões do CRF (sistemas.sefaz.am.gov.br/crf) — o legado, um HTML por acórdão,

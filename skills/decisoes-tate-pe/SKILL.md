@@ -13,13 +13,13 @@ description: >-
 
 Base com as **decisões de 1ª instância do Tribunal Administrativo Tributário do Estado (TATE) de Pernambuco** — 6.171
 decisões dos julgadores singulares ("Decisão JT"), que julgam a impugnação do auto de infração ou da notificação de
-débito. A base é atualizada toda semana no servidor do Orbita (as bibliotecas do TATE no site da SEFAZ-PE):
+débito. A base é atualizada toda semana no servidor do Órbita (as bibliotecas do TATE no site da SEFAZ-PE):
 `cobertura_pe(base="jtpe")` dá os números do dia. Responda **a partir desta base**. Cite o número (`Decisão JT
 617/2023`), a data e o julgador.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pe`, `obter_pe` e `cobertura_pe`, sempre com
-`base="jtpe"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pe`, `obter_pe` e `cobertura_pe`, sempre com
+`base="jtpe"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-PE**: os PDFs da biblioteca "Decisões de Primeira Instância" do TATE (inteiro teor de 2021 a 2024)

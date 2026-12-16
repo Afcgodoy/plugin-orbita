@@ -14,14 +14,14 @@ description: >-
 # Legislação tributária de Pernambuco
 
 Base com o **texto da legislação tributária de Pernambuco**: 9.122 registros — 2.399 dispositivos das normas centrais e
-6.723 atos (1984 a 2026), atualizada toda semana no servidor do Orbita (os índices da legislação do site da SEFAZ-PE).
+6.723 atos (1984 a 2026), atualizada toda semana no servidor do Órbita (os índices da legislação do site da SEFAZ-PE).
 Responda perguntas sobre o tema **a partir desta base**, citando a norma e o dispositivo (artigo, parágrafo, inciso), e
 **não** de memória nem de pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pe`, `obter_pe` e `cobertura_pe`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pe`, `obter_pe` e `cobertura_pe`, sempre com
 `base="legispe"`, e `referencia_legislacao_pe` para a norma central inteira). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-PE** — os atos que o site publica na Legislação Estadual (www.sefaz.pe.gov.br, índices anuais

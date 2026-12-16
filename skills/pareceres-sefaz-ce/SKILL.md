@@ -17,12 +17,12 @@ a consultas de contribuintes — ICMS (297), (não identificado) (2), FDI (1), F
 2018 (17), 2019 (15), 2020 (6), 2021 (9), 2022 (19), 2023 (58), 2024 (97), 2025 (39), 2026 (14). É a interpretação da
 Fazenda do Ceará, em resposta à consulta de um contribuinte. Responda **a partir desta base**, citando o número do
 parecer (`Parecer CECON 682/2023`) e a data. Os pareceres entram quando a busca no SefazLegis é refeita (o portal exige
-verificação de captcha, e a atualização no servidor do Orbita não busca sozinha): o que está aqui é o que a SEFAZ
+verificação de captcha, e a atualização no servidor do Órbita não busca sozinha): o que está aqui é o que a SEFAZ
 publicou até a última busca.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ce`, `obter_ce` e `cobertura_ce`, sempre com
-`base="consce"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ce`, `obter_ce` e `cobertura_ce`, sempre com
+`base="consce"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é o **SefazLegis** (sefazlegis.sefaz.ce.gov.br), o portal de legislação da SEFAZ-CE, que publica os pareceres

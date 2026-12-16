@@ -13,13 +13,13 @@ description: >-
 # Soluções de Consulta da SEFAZ-AL
 
 Base com as **Soluções de Consulta da SEFAZ-AL**: 289 pareceres de **08/2005 a 10/2026** — ICMS (267), ITCD (9),
-(não identificado) (7), IPVA (3), taxas (3) —, atualizada toda semana no servidor do Orbita. É a interpretação da
+(não identificado) (7), IPVA (3), taxas (3) —, atualizada toda semana no servidor do Órbita. É a interpretação da
 Fazenda de Alagoas, em resposta à consulta de um contribuinte. Responda **a partir desta base**, citando o número do
 parecer (`Parecer GTR 76/2021`) e a data.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_al`, `obter_al` e `cobertura_al`, sempre com
-`base="consal"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_al`, `obter_al` e `cobertura_al`, sempre com
+`base="consal"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é o portal **GCS da SEFAZ-AL** (gcs2.sefaz.al.gov.br), coletado inteiro; cada ficha traz o link do documento

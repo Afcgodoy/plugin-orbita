@@ -14,12 +14,12 @@ description: >-
 
 # Jurisprudência do CCMG (Conselho de Contribuintes de Minas Gerais)
 
-Base com **40.590 decisões de 04/1999 a 09/2026**, atualizada toda noite no servidor do Orbita. Responda **a partir
+Base com **40.590 decisões de 04/1999 a 09/2026**, atualizada toda noite no servidor do Órbita. Responda **a partir
 desta base**. Cite sempre número do acórdão, Câmara e data — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_acordaos_ccmg`, `obter_acordao_ccmg` e
-`cobertura_ccmg`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_acordaos_ccmg`, `obter_acordao_ccmg` e
+`cobertura_ccmg`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 **A decisão integral de todos.** A ementa do Conselho é um cabeçalho temático, e a fundamentação está na seção DECISÃO

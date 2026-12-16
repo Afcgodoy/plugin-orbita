@@ -14,13 +14,13 @@ description: >-
 
 Base com as **manifestações da SEFIN-RO em consulta**: 230 documentos da Gerência de Tributação (GETRI) da
 Coordenadoria da Receita Estadual — 185 Pareceres (1998–2024), 19 Pareceres Normativos (2002–2026) e 26 Informações
-Fiscais (1998–2019), atualizada no servidor do Orbita. Por década: 1990–1999 (15), 2000–2009 (113), 2010–2019 (77),
+Fiscais (1998–2019), atualizada no servidor do Órbita. Por década: 1990–1999 (15), 2000–2009 (113), 2010–2019 (77),
 2020–2029 (17); 8 sem data no texto. Responda **a partir desta base**, citando o tipo, o número e o ano (`Parecer
 72/2006`, `Parecer Normativo 46/2026`) e a data.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ro`, `obter_ro` e `cobertura_ro`, sempre com
-`base="consro"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ro`, `obter_ro` e `cobertura_ro`, sempre com
+`base="consro"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFIN-RO**: a lista "Consultoria Tributária" do portal (www.sefin.ro.gov.br, os PDFs dos pareceres,

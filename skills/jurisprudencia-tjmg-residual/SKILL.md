@@ -13,13 +13,13 @@ ementa só fala do recurso** (embargos de declaração, agravos), sem matéria.
 
 Esta skill fecha a cobertura: com ela, **todo acórdão do acervo é alcançável por
 alguma skill**. Os dados ficam na base única do TJMG (as nove áreas), atualizada no
-servidor do Orbita a cada nova carga do tribunal (a coleta do TJMG é manual, com
+servidor do Órbita a cada nova carga do tribunal (a coleta do TJMG é manual, com
 CAPTCHA).
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_tjmg`, `obter_acordao_tjmg`, `jurimetria_tjmg` e
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_tjmg`, `obter_acordao_tjmg`, `jurimetria_tjmg` e
 `cobertura_tjmg`; em `pesquisar_tjmg` e `jurimetria_tjmg`, sempre com `area="residual"` — sem ela, a ferramenta usa o
-tribunal inteiro). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+tribunal inteiro). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 ## O que ela tem, e o que não tem

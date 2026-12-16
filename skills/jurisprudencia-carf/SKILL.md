@@ -14,15 +14,15 @@ description: >-
 
 # Jurisprudência do CARF
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_acordaos_carf`, `obter_acordao_carf`,
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_acordaos_carf`, `obter_acordao_carf`,
 `listar_acordaos_carf`, `contar_acordaos_carf`, `sumula_carf` e `cobertura_carf`), numa base própria, separada das
 outras. O acervo inteiro, com o inteiro teor, responde desde a primeira chamada. Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 Cerca de **473 mil acórdãos** do índice público do CARF (`acordaos.economia.gov.br`), atualizados toda noite no
-servidor do Orbita; `cobertura_carf()` dá os números do dia e a data da última carga. Três eras institucionais: os
+servidor do Órbita; `cobertura_carf()` dá os números do dia e a data da última carga. Três eras institucionais: os
 antigos Conselhos de Contribuintes (até 2008), o CARF (2009 em diante) e a Câmara Superior de Recursos Fiscais.
 
 Responda a partir desta base. Números, ementas e relatores de acórdão são fáceis de confundir — são quase meio

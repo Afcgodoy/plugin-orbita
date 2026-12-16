@@ -15,12 +15,12 @@ description: >-
 # Deliberações do TCE-MG (Tribunal de Contas do Estado de Minas Gerais)
 
 Base com **47.803 deliberações de 02/2011 a 10/2026** publicadas no Diário Oficial de Contas, atualizada toda semana
-no servidor do Orbita. Responda **a partir desta base**. Cite sempre natureza, número do processo, relator e data — é
+no servidor do Órbita. Responda **a partir desta base**. Cite sempre natureza, número do processo, relator e data — é
 o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_contas`, `obter_contas` e `cobertura_contas`, sempre com
-`base="tcemg"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_contas`, `obter_contas` e `cobertura_contas`, sempre com
+`base="tcemg"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 ## Como pesquisar

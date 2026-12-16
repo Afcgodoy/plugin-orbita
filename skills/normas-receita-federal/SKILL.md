@@ -17,11 +17,11 @@ Base com os **atos do portal de normas da Receita Federal**: 113.221 registros �
 13.908 artigos das normas grandes em vigor. Responda perguntas sobre o tema **a partir desta base**, citando a
 espécie, o número, a data e o artigo (`IN RFB nº 1700/2017, art. 30-D`), e **não** de memória nem de pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_normas_rfb`, `obter_norma_rfb`, `referencia_normas_rfb`
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_normas_rfb`, `obter_norma_rfb`, `referencia_normas_rfb`
 e `cobertura_normas_rfb`), numa base própria, separada das outras. A base é atualizada toda noite no servidor do
-Orbita (a listagem do portal, o texto dos atos novos e a revisão do texto dos antigos). Se as ferramentas não
-estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita
-› Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+Órbita (a listagem do portal, o texto dos atos novos e a revisão do texto dos antigos). Se as ferramentas não
+estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita
+› Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é o **portal de normas da Receita Federal** (normas.receita.fazenda.gov.br) — a listagem de todos os tipos de

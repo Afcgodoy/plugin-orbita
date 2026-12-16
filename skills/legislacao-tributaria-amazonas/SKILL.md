@@ -14,15 +14,15 @@ description: >-
 # Legislação tributária do Amazonas
 
 Base com o **texto da legislação tributária do Amazonas**: 9.274 registros — 1.873 dispositivos das normas centrais e
-7.401 atos (1975 a 2026), atualizada no servidor do Orbita (o SILT, o sistema de decisões do CRF, o Diário Oficial
+7.401 atos (1975 a 2026), atualizada no servidor do Órbita (o SILT, o sistema de decisões do CRF, o Diário Oficial
 Eletrônico da SEFAZ e o Plantão Fiscal são conferidos e o que mudou é carregado). Responda perguntas sobre o tema **a
 partir desta base**, citando a norma e o dispositivo (artigo, parágrafo, inciso), e **não** de memória nem de pesquisa
 na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_am`, `obter_am` e `cobertura_am`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_am`, `obter_am` e `cobertura_am`, sempre com
 `base="legisam"`, e `referencia_legislacao_am` para o texto inteiro das normas centrais). Se as ferramentas não
-estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-AM** — o SILT, o Sistema Integrado de Legislação Tributária (sistemas.sefaz.am.gov.br/silt: a lista

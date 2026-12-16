@@ -13,13 +13,13 @@ description: >-
 # Decisões de 1ª instância do DPAF/RR
 
 Base com as **decisões de 1ª instância do Contencioso Administrativo Fiscal da SEFAZ-RR** (os julgadores da DPAF):
-1.132 decisões (2015 a 2026), atualizada no servidor do Orbita. Por resultado: procedente (777), procedente em parte
+1.132 decisões (2015 a 2026), atualizada no servidor do Órbita. Por resultado: procedente (777), procedente em parte
 (156), improcedente (105), nulo (89), extinto (1); 352 com recurso de ofício. Responda **a partir desta base**. Cite
 sempre o número (`Decisão DPAF nº 105/2021`), a data e o julgador.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_rr`, `obter_rr` e `cobertura_rr`, sempre com
-`base="primrr"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_rr`, `obter_rr` e `cobertura_rr`, sempre com
+`base="primrr"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-RR**: os PDFs das decisões de 1ª instância no acervo de downloads do site

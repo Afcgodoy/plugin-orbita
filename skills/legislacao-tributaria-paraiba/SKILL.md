@@ -13,14 +13,14 @@ description: >-
 # Legislação tributária da Paraíba
 
 Base com o **texto da legislação tributária da Paraíba**: 8.271 registros — 4.109 dispositivos das normas consolidadas
-e 4.162 atos (1989 a 2026), atualizada toda semana no servidor do Orbita (as páginas mais novas da legislação do site da
+e 4.162 atos (1989 a 2026), atualizada toda semana no servidor do Órbita (as páginas mais novas da legislação do site da
 SEFAZ-PB e as normas consolidadas). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o
 dispositivo (artigo, parágrafo, inciso), e **não** de memória nem de pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pb`, `obter_pb` e `cobertura_pb`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pb`, `obter_pb` e `cobertura_pb`, sempre com
 `base="legispb"`, e `referencia_legislacao_pb` para a norma consolidada inteira). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-PB** — os atos que o site publica em Legislação (www.sefaz.pb.gov.br/legislacao: a Lei

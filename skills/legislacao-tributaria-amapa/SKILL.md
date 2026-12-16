@@ -15,14 +15,14 @@ description: >-
 # Legislação tributária do Amapá
 
 Base com o **texto da legislação tributária do Amapá**: 5.659 registros — 2.275 dispositivos das normas centrais e
-3.384 atos (1946 a 2026), atualizada no servidor do Orbita (as pastas públicas da SEFAZ-AP no SIGDOC são conferidas e o
+3.384 atos (1946 a 2026), atualizada no servidor do Órbita (as pastas públicas da SEFAZ-AP no SIGDOC são conferidas e o
 que mudou é carregado). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o dispositivo
 (artigo, parágrafo, inciso), e **não** de memória nem de pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ap`, `obter_ap` e `cobertura_ap`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ap`, `obter_ap` e `cobertura_ap`, sempre com
 `base="legisap"`, e `referencia_legislacao_ap` para o texto inteiro das normas centrais). Se as ferramentas não
-estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-AP** — os PDFs das pastas públicas do SIGDOC (sigdoc.ap.gov.br: Código Tributário, Regulamentos,
@@ -161,5 +161,5 @@ consolidado até 13/07/2021, o link da planilha).
 - Como o contencioso decidiu: `orbita:acordaos-cerf-ap` (CERF, 2ª instância) e `orbita:decisoes-jupaf-ap` (JUPAF, 1ª instância); como
   a SEFAZ respondeu a consultas: `orbita:consultas-sefaz-ap`. Os convênios e protocolos que o RICMS internaliza:
   `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`. A
-  jurisprudência judicial: não há base do TJAP no Orbita; a federal da região é `orbita:jurisprudencia-trf1`, e a tese
+  jurisprudência judicial: não há base do TJAP no Órbita; a federal da região é `orbita:jurisprudencia-trf1`, e a tese
   vinculante, `orbita:jurisprudencia-stj` e `orbita:jurisprudencia-stf`.

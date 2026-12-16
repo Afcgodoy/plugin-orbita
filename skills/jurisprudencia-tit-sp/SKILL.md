@@ -13,12 +13,12 @@ description: >-
 
 # Jurisprudência do TIT-SP
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_acordaos_tit`, `obter_acordao_tit` e `cobertura_tit`).
-Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações
-› Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_acordaos_tit`, `obter_acordao_tit` e `cobertura_tit`).
+Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações
+› Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a
 assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
-Acórdãos extraídos da Consulta de Acórdãos do Tribunal de Impostos e Taxas (`fazenda.sp.gov.br/VDTIT/ConsultarVotos.aspx`), atualizados toda noite no servidor do Orbita.
+Acórdãos extraídos da Consulta de Acórdãos do Tribunal de Impostos e Taxas (`fazenda.sp.gov.br/VDTIT/ConsultarVotos.aspx`), atualizados toda noite no servidor do Órbita.
 
 | Conteúdo | Registros | Período |
 |---|---|---|

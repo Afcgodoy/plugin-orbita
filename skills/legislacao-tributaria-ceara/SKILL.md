@@ -16,12 +16,12 @@ description: >-
 Base com o **texto da legislação tributária do Ceará**: 3.173 registros — 1.600 dispositivos das normas consolidadas e
 1.573 atos. Responda perguntas sobre o tema **a partir desta base**, citando a norma e o dispositivo (artigo,
 parágrafo, inciso), e **não** de memória nem de pesquisa na web. As fontes públicas (a página do Conat, as Emendas, a
-numeração das resoluções) são conferidas toda semana, e o que muda é carregado no servidor do Orbita.
+numeração das resoluções) são conferidas toda semana, e o que muda é carregado no servidor do Órbita.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ce`, `obter_ce` e `cobertura_ce`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ce`, `obter_ce` e `cobertura_ce`, sempre com
 `base="legisce"`, e `referencia_legislacao_ce` para as normas consolidadas inteiras). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-CE** — os PDFs consolidados e os atos do SefazLegis (sefazlegis.sefaz.ce.gov.br) e do site da

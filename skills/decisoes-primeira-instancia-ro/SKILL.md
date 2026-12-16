@@ -14,14 +14,14 @@ description: >-
 # Decisões de 1ª instância do TATE/RO
 
 Base com as **decisões singulares da Unidade de Julgamento de 1ª Instância do Tribunal Administrativo de Tributos
-Estaduais de Rondônia (TATE/RO)**: 3.008 decisões, atualizada no servidor do Orbita. Por resultado: auto procedente
+Estaduais de Rondônia (TATE/RO)**: 3.008 decisões, atualizada no servidor do Órbita. Por resultado: auto procedente
 (1.503), auto improcedente (742), auto parcialmente procedente (579), auto nulo (158). Por ano: 2021 (587), 2022 (730),
 2023 (523), 2024 (363), 2025 (360), 2026 (444). Responda **a partir desta base**. Cite o número (`Decisão
 2022/1/748`), o PAT, a data e o julgador.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ro`, `obter_ro` e `cobertura_ro`, sempre com
-`base="primro"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ro`, `obter_ro` e `cobertura_ro`, sempre com
+`base="primro"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é o **site do TATE** (tate.sefin.ro.gov.br): os PDFs ligados pelas páginas "1ª Instância" de cada ano (os posts

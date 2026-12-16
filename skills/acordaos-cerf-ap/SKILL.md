@@ -14,14 +14,14 @@ description: >-
 # Acórdãos do CERF/AP
 
 Base com os **acórdãos do Conselho Estadual de Recursos Fiscais do Amapá (CERF)**: 709 acórdãos de 2011 a 2026,
-atualizada no servidor do Orbita. Por recurso: Recurso de Ofício (203), Recurso Voluntário (152), Recurso Voluntário e
+atualizada no servidor do Órbita. Por recurso: Recurso de Ofício (203), Recurso Voluntário (152), Recurso Voluntário e
 de Ofício (25), Embargos de Declaração (10), Pedido de Reconsideração (3). Por desfecho: não provido (225), provido
 (91), provido em parte (36), não conhecido (24), anulado (15). Responda **a partir desta base**. Cite sempre o número
 (`Acórdão CERF 14/2024`), a data do julgamento e o relator — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ap`, `obter_ap` e `cobertura_ap`, sempre com
-`base="cerfap"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ap`, `obter_ap` e `cobertura_ap`, sempre com
+`base="cerfap"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-AP**: os arquivos da pasta pública dos acórdãos do CERF no SIGDOC (sigdoc.ap.gov.br, "Acórdãos /
@@ -120,5 +120,5 @@ primeiro; para ver todos os do número, use `pesquisar_ap(base="cerfap", numero=
 ## Skills vizinhas
 
 - A decisão da JUPAF no mesmo processo: `orbita:decisoes-jupaf-ap`. O texto da norma: `orbita:legislacao-tributaria-amapa`. A
-  interpretação da SEFAZ em consulta: `orbita:consultas-sefaz-ap`. A jurisprudência judicial: não há base do TJAP no Orbita; a
+  interpretação da SEFAZ em consulta: `orbita:consultas-sefaz-ap`. A jurisprudência judicial: não há base do TJAP no Órbita; a
   federal da região é `orbita:jurisprudencia-trf1`, e a tese vinculante, `orbita:jurisprudencia-stj` e `orbita:jurisprudencia-stf`.

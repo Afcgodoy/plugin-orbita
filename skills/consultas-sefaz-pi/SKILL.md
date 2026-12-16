@@ -12,13 +12,13 @@ description: >-
 
 Base com os **pareceres da SEFAZ-PI em consultas** (UNATRI — Unidade de Administração Tributária; nos antigos, DATRI):
 661 pareceres. Por ano: 2001 (28), 2002 (40), 2003 (56), 2004 (54), 2005 (66), 2006 (94), 2007 (22), 2008 (137), 2009
-(56), 2014 (26), 2022 (2), 2023 (25), 2024 (25), 2025 (3). A base é atualizada no servidor do Orbita a partir do Portal
+(56), 2014 (26), 2022 (2), 2023 (25), 2024 (25), 2025 (3). A base é atualizada no servidor do Órbita a partir do Portal
 da Legislação da SEFAZ-PI: `cobertura_pi(base="conspi")` dá os números do dia. Responda **a partir desta base**,
 citando o número e o ano (`Consulta 372/2023`) e a data.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pi`, `obter_pi` e `cobertura_pi`, sempre com
-`base="conspi"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pi`, `obter_pi` e `cobertura_pi`, sempre com
+`base="conspi"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-PI**: os PDFs do tipo "Consulta" do Portal da Legislação (os pareceres da UNATRI, 2001 a 2025);

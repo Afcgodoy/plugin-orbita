@@ -15,12 +15,12 @@ description: >-
 Base com as **Soluções de Consulta da SEFAZ-MA**: 65 respostas do Corpo Técnico para a Tributação (CEGAT/COTET) a
 consultas de contribuintes — ICMS (56), FUMACOP e ICMS (3), ITCD (3), ICMS e taxa (2), taxa (1). Por ano: 2023 (10),
 2024 (30), 2025 (25). É a interpretação da Fazenda do Maranhão, em resposta à consulta de um contribuinte. A base é
-atualizada toda semana no servidor do Orbita: `cobertura_ma(base="consma")` dá os números do dia. Responda **a partir
+atualizada toda semana no servidor do Órbita: `cobertura_ma(base="consma")` dá os números do dia. Responda **a partir
 desta base**, citando o número (`Solução de Consulta 22/2025`) e a data.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ma`, `obter_ma` e `cobertura_ma`, sempre com
-`base="consma"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ma`, `obter_ma` e `cobertura_ma`, sempre com
+`base="consma"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-MA**: os PDFs da categoria "Solução de Consulta" da tela Legislação Tributária do portal

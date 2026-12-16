@@ -14,15 +14,15 @@ description: >-
 
 # Respostas de Consulta Tributária — SEFAZ-SP
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_respostas_sp`, `obter_resposta_sp`,
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_respostas_sp`, `obter_resposta_sp`,
 `listar_respostas_sp`, `respostas_sp_por_norma`, `respostas_sp_posteriores`, `temas_respostas_sp` e
 `cobertura_respostas_sp`), numa base própria, separada das consultas de MG e das Soluções de Consulta da RFB. Se as
-ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações ›
-Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a
+ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações ›
+Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a
 assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 Cerca de **16,2 mil respostas** publicadas pela Consultoria Tributária da Secretaria da Fazenda e Planejamento de São
-Paulo entre **2012 e 2026** (`legislacao.fazenda.sp.gov.br`), atualizadas no servidor do Orbita;
+Paulo entre **2012 e 2026** (`legislacao.fazenda.sp.gov.br`), atualizadas no servidor do Órbita;
 `cobertura_respostas_sp()` dá os números do dia e a data da última carga. A base guarda o **inteiro teor** — ementa,
 relato e interpretação —, o que torna desnecessário e arriscado reconstruir de memória a ementa ou o raciocínio de uma
 RC.

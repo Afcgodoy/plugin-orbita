@@ -16,11 +16,11 @@ Base com os **pareceres tributários da SEFAZ-BA**: 531 respostas da DITRI (Dire
 formais — ICMS (530), ITD (1). Por ano: 2010 (1), 2013 (445), 2014 (34), 2015 (45), 2016 (5), 2017 (1). É a
 interpretação da Fazenda da Bahia, em resposta à consulta de um contribuinte. Responda **a partir desta base**,
 citando o número do parecer (`Parecer 20909/2013`) e a data. A página da SEFAZ é conferida toda semana no servidor do
-Orbita, mas ela **não recebe parecer novo desde 2017**: o que está aqui é o que a SEFAZ publicou.
+Órbita, mas ela **não recebe parecer novo desde 2017**: o que está aqui é o que a SEFAZ publicou.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ba`, `obter_ba` e `cobertura_ba`, sempre com
-`base="consba"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ba`, `obter_ba` e `cobertura_ba`, sempre com
+`base="consba"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a página "Pareceres Tributários" do portal da SEFAZ-BA (portal.sefaz.ba.gov.br), com os PDFs que ela

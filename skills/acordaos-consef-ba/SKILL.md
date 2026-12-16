@@ -15,13 +15,13 @@ description: >-
 
 Base com os **acórdãos do Conselho de Fazenda Estadual da Bahia (CONSEF)**: 63.288 documentos de **01/2002 a 09/2026**
 — 1ª instância (41.454), 2ª instância (21.375), Câmara Superior (446), súmula (12) —, atualizada toda semana no servidor
-do Orbita. Responda **a partir desta base**. Cite sempre o número (`JJF 0322-03/02`, `CJF 0142-12/26-VD`,
+do Órbita. Responda **a partir desta base**. Cite sempre o número (`JJF 0322-03/02`, `CJF 0142-12/26-VD`,
 `CS 0040-21/02`, `Súmula CONSEF nº 6`), o órgão (a Junta ou a Câmara), a data da sessão e o relator — é o que permite
 ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ba`, `obter_ba` e `cobertura_ba`, sempre com
-`base="consefba"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ba`, `obter_ba` e `cobertura_ba`, sempre com
+`base="consefba"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-BA**: os PDFs dos acórdãos que o CONSEF publica no buscador oficial (mbusca.sefaz.ba.gov.br) e as

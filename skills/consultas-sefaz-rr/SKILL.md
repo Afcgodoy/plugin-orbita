@@ -12,14 +12,14 @@ description: >-
 # Consultas da SEFAZ-RR
 
 Base com as **respostas da SEFAZ-RR em consulta**: 155 documentos do DPAF — 104 Processos Especiais de Consulta
-(2015–2022) e 51 Soluções de Consulta Tributária (2022–2026), atualizada no servidor do Orbita. Por ano: 2015 (9), 2016
+(2015–2022) e 51 Soluções de Consulta Tributária (2022–2026), atualizada no servidor do Órbita. Por ano: 2015 (9), 2016
 (11), 2017 (18), 2018 (19), 2019 (15), 2020 (9), 2021 (15), 2022 (6), 2023 (9), 2024 (25), 2025 (12), 2026 (3); 4 sem
 data no texto. Responda **a partir desta base**, citando o número e o ano (`Consulta DPAF nº 001/2021`, `Solução de
 Consulta DPAF nº 014/2024`) e a data.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_rr`, `obter_rr` e `cobertura_rr`, sempre com
-`base="consrr"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_rr`, `obter_rr` e `cobertura_rr`, sempre com
+`base="consrr"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-RR**: os PDFs das consultas no acervo de downloads do site (www.sefaz.rr.gov.br/downloads, a árvore

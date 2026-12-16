@@ -14,13 +14,13 @@ description: >-
 # Liminares e tutelas de urgência em matéria tributária (DJEN)
 
 Base com **89.186 decisões de 01/2026 a 10/2026** — liminares, tutelas de urgência e efeitos suspensivos em matéria
-tributária publicados no DJEN por TJs e TRFs —, atualizada toda semana no servidor do Orbita. Responda **a partir
+tributária publicados no DJEN por TJs e TRFs —, atualizada toda semana no servidor do Órbita. Responda **a partir
 desta base**. Cite sempre tribunal, órgão, classe, número do processo e data — é o que permite ao usuário localizar o
 original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_liminares`, `obter_liminares` e `cobertura_liminares`).
-Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações
-› Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_liminares`, `obter_liminares` e `cobertura_liminares`).
+Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações
+› Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a
 assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 ## Como pesquisar
@@ -112,7 +112,7 @@ dispositivo. De cada decisão a base guarda o DISPOSITIVO — a janela em torno 
 inteiro; o inteiro teor está no `url`, no sistema do tribunal. A mesma decisão sai no DJEN uma vez por destinatário:
 aqui ela vem uma vez só (processo + dispositivo).
 
-Os números acima são os da preparação desta skill; a base é atualizada toda semana no servidor do Orbita (a coleta do
+Os números acima são os da preparação desta skill; a base é atualizada toda semana no servidor do Órbita (a coleta do
 DJEN, aos domingos, traz os 14 dias anteriores, e logo depois vem a carga), sem teto de tamanho que corte os meses
 antigos. `cobertura_liminares()` dá a contagem atual, as decisões e os **dias com publicação** de cada mês, e a data
 da última carga.

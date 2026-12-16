@@ -15,13 +15,13 @@ description: >-
 # Jurisprudência do TRF6 (Tribunal Regional Federal da 6ª Região) — previdenciário e assistencial
 
 Base com **120.080 decisões de 02/2024 a 09/2026** do TRF6 (recorte só benefício previdenciário), atualizada toda
-semana no servidor do Orbita. Responda **a partir desta base**. Cite sempre classe, número do processo, órgão
+semana no servidor do Órbita. Responda **a partir desta base**. Cite sempre classe, número do processo, órgão
 julgador, relator e data — é o que permite ao usuário localizar o original. Cada ficha já traz a `citacao` pronta
 nesse formato.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_trf`, `obter_decisoes_trf` e `cobertura_trf`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_trf`, `obter_decisoes_trf` e `cobertura_trf`, sempre com
 `tribunal="trf6prev"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o
-Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o
+Órbita em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o
 acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 ## Como pesquisar

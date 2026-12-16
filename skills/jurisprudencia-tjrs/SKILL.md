@@ -12,9 +12,9 @@ description: >-
 
 # Jurisprudência do TJRS (Tribunal de Justiça do Rio Grande do Sul)
 
-Base com **510.740 decisões de 01/2015 a 09/2026** do TJRS, atualizada toda semana no servidor do Orbita. Responda **a partir desta base**. Cite sempre classe, número do processo, órgão julgador, relator e data — é o que permite ao usuário localizar o original.
+Base com **510.740 decisões de 01/2015 a 09/2026** do TJRS, atualizada toda semana no servidor do Órbita. Responda **a partir desta base**. Cite sempre classe, número do processo, órgão julgador, relator e data — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_tj`, `obter_decisoes_tj` e `cobertura_tj`, sempre com `tribunal="tjrs"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_tj`, `obter_decisoes_tj` e `cobertura_tj`, sempre com `tribunal="tjrs"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 ## Como pesquisar
 

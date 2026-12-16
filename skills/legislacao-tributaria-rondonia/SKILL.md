@@ -14,14 +14,14 @@ description: >-
 # Legislação tributária de Rondônia
 
 Base com o **texto da legislação tributária de Rondônia**: 4.175 registros — 2.495 dispositivos das normas centrais e
-1.680 atos (1966 a 2026), atualizada no servidor do Orbita (o Sistema de Legislação e o portal da SEFIN-RO). Responda
+1.680 atos (1966 a 2026), atualizada no servidor do Órbita (o Sistema de Legislação e o portal da SEFIN-RO). Responda
 perguntas sobre o tema **a partir desta base**, citando a norma e o dispositivo (artigo, parágrafo, inciso), e **não**
 de memória nem de pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ro`, `obter_ro` e `cobertura_ro`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ro`, `obter_ro` e `cobertura_ro`, sempre com
 `base="legisro"`, e `referencia_legislacao_ro` para a norma central inteira). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFIN-RO** — o Sistema de Legislação da Secretaria de Finanças (legislacao.sefin.ro.gov.br: as normas

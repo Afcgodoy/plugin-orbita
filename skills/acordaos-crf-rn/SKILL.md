@@ -15,11 +15,11 @@ Base com os **acórdãos do Conselho de Recursos Fiscais (CRF) do Rio Grande do 
 do CRF (tipo `Súmula`). Por recurso: Recurso Voluntário (1.286), Recurso de Ofício (699), Recurso Voluntário e de Ofício
 (337), Embargos de Declaração (106), Consulta (7). Responda **a partir desta base**. Cite sempre o número
 (`Acórdão 50/2024-CRF`), a data da sessão e o relator — é o que permite ao usuário localizar o original. A base é
-atualizada no servidor do Orbita, que confere as pastas do site de documentos da SEFAZ-RN e carrega o que mudou.
+atualizada no servidor do Órbita, que confere as pastas do site de documentos da SEFAZ-RN e carrega o que mudou.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_rn`, `obter_rn` e `cobertura_rn`, sempre com
-`base="crfrn"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_rn`, `obter_rn` e `cobertura_rn`, sempre com
+`base="crfrn"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-RN**: os PDFs da pasta PAT/Acórdãos do site de documentos (2011 a 2026) e as súmulas do CRF; cada

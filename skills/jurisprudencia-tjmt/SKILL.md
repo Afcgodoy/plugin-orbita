@@ -12,9 +12,9 @@ description: >-
 
 # Jurisprudência do TJMT (Tribunal de Justiça de Mato Grosso)
 
-Base com **238.465 decisões tributárias de 09/1999 a 09/2026** do TJMT, atualizada toda semana no servidor do Orbita. Responda **a partir desta base**. Cite sempre classe, número do processo, órgão julgador, relator e data — é o que permite ao usuário localizar o original.
+Base com **238.465 decisões tributárias de 09/1999 a 09/2026** do TJMT, atualizada toda semana no servidor do Órbita. Responda **a partir desta base**. Cite sempre classe, número do processo, órgão julgador, relator e data — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_tj`, `obter_decisoes_tj` e `cobertura_tj`, sempre com `tribunal="tjmt"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_tj`, `obter_decisoes_tj` e `cobertura_tj`, sempre com `tribunal="tjmt"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 ## Como pesquisar
 

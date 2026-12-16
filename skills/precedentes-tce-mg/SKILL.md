@@ -14,12 +14,12 @@ description: >-
 # Teses e súmulas do TCE-MG (MapJuris)
 
 Base com **671 teses e súmulas** do TCE-MG (sem data: o MapJuris publica a vigência, não o dia da tese), atualizada
-toda semana no servidor do Orbita, inclusive nas mudanças de vigência. Responda **a partir desta base**. Cite sempre o
+toda semana no servidor do Órbita, inclusive nas mudanças de vigência. Responda **a partir desta base**. Cite sempre o
 título, a área/tema e a VIGÊNCIA — é o que permite ao usuário localizar o original e saber se ele ainda vale.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_contas`, `obter_contas` e `cobertura_contas`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_contas`, `obter_contas` e `cobertura_contas`, sempre com
 `base="tcemgteses"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o
-Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o
+Órbita em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o
 acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 ## Como pesquisar

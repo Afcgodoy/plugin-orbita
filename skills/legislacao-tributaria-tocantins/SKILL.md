@@ -16,13 +16,13 @@ description: >-
 
 Base com o **texto da legislação tributária do Tocantins**: 1.437 registros — 685 dispositivos das normas centrais e
 752 atos (leis de 1989 a 2026, decretos de 2000 a 2026, portarias e instruções normativas da SEFAZ de 2026), atualizada
-no servidor do Orbita (o Acervo Digital de Decretos da Casa Civil, as leis da Assembleia e o Diário Oficial do Estado). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o
+no servidor do Órbita (o Acervo Digital de Decretos da Casa Civil, as leis da Assembleia e o Diário Oficial do Estado). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o
 dispositivo (artigo, parágrafo, inciso), e **não** de memória nem de pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_to`, `obter_to` e `cobertura_to`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_to`, `obter_to` e `cobertura_to`, sempre com
 `base="legisto"`, e `referencia_legislacao_to` para a norma central inteira). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é **oficial, mas não é a SEFAZ-TO**: o site de legislação da Secretaria (dtri.sefaz.to.gov.br) saiu do ar (o
@@ -179,4 +179,4 @@ permanente.
   sentenças de 1ª instância). Como a Fazenda respondeu às consultas (2013–2022, fonte não oficial):
   `orbita:consultas-sefaz-to`. Os convênios e protocolos do CONFAZ: `orbita:legislacao-confaz`. A legislação federal (CTN, LC
   87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`. A jurisprudência judicial federal da região:
-  `orbita:jurisprudencia-trf1` (o TJTO não tem base no Orbita).
+  `orbita:jurisprudencia-trf1` (o TJTO não tem base no Órbita).

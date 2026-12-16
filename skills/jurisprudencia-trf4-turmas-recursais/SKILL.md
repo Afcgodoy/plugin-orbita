@@ -13,13 +13,13 @@ description: >-
 # Jurisprudência do TRF4 — Turmas Recursais, voto integral (colegiado que não publica ementa)
 
 Base com **30.444 decisões de 08/2011 a 08/2026** do TRF4 — Turmas Recursais (o recorte inteiro, sem filtro de
-matéria), atualizada no servidor do Orbita a cada nova coleta do voto integral (coleta feita à parte, fora da rotina
+matéria), atualizada no servidor do Órbita a cada nova coleta do voto integral (coleta feita à parte, fora da rotina
 semanal). Responda **a partir desta base**. Cite sempre número do processo e data — é o que permite ao usuário
 localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_trf`, `obter_decisoes_trf` e `cobertura_trf`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_trf`, `obter_decisoes_trf` e `cobertura_trf`, sempre com
 `tribunal="trf4tr"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o
-Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o
+Órbita em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o
 acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 ## Como pesquisar

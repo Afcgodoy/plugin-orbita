@@ -15,11 +15,11 @@ description: >-
 # Legislação do CONFAZ
 
 Atos extraídos do portal do CONFAZ (`confaz.fazenda.gov.br/legislacao`, as 20 famílias do menu LEGISLAÇÃO),
-atualizados toda noite no servidor do Orbita.
+atualizados toda noite no servidor do Órbita.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_atos_confaz`, `obter_ato_confaz` e `cobertura_confaz`).
-Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações
-› Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_atos_confaz`, `obter_ato_confaz` e `cobertura_confaz`).
+Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações
+› Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a
 assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 | Conteúdo | Atos |

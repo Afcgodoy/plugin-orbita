@@ -13,12 +13,12 @@ description: >-
 # Jurisprudência selecionada do TCU (enunciados e súmulas)
 
 Base com **17.836 enunciados de 12/1973 a 09/2026**, incluindo as 230 súmulas, atualizada toda semana no servidor do
-Orbita. Responda **a partir desta base**. Cite sempre a área, o tema, o acórdão de origem e a data da sessão — é o que
+Órbita. Responda **a partir desta base**. Cite sempre a área, o tema, o acórdão de origem e a data da sessão — é o que
 permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_contas`, `obter_contas` e `cobertura_contas`, sempre com
-`base="tcuteses"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_contas`, `obter_contas` e `cobertura_contas`, sempre com
+`base="tcuteses"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 ## Como pesquisar

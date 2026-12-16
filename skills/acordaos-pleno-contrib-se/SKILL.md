@@ -14,12 +14,12 @@ description: >-
 
 Base com os **acórdãos do Conselho Pleno do Conselho de Contribuintes do Estado de Sergipe (CONTRIB/SE)**: 1.036
 acórdãos. Por recurso: Pedido de Reconsideração (621), Recurso Especial (386). Responda **a partir desta base**. Cite
-sempre o número (`Acórdão 202230011`), a data da sessão e o relator. A base é atualizada no servidor do Orbita, que
+sempre o número (`Acórdão 202230011`), a data da sessão e o relator. A base é atualizada no servidor do Órbita, que
 confere as bibliotecas do legislacaoonline da SEFAZ-SE e carrega o que mudou.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_se`, `obter_se` e `cobertura_se`, sempre com
-`base="plenose"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_se`, `obter_se` e `cobertura_se`, sempre com
+`base="plenose"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-SE**: os PDFs da biblioteca do Conselho de Contribuinte do legislacaoonline (a pasta do Pleno, por

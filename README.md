@@ -1,15 +1,15 @@
-# Orbita
+# Órbita
 
-Pesquisa tributária e jurídica no Claude, com fonte: jurisprudência do STF, do STJ, dos TRFs e dos TJs (o TJMG cível por área), CARF e contencioso administrativo dos estados, Soluções de Consulta da Receita e consultas das Fazendas estaduais, pareceres da PGFN, normas da Receita, Reforma Tributária, CONFAZ, legislação federal e estadual, liminares tributárias e controle externo (TCU e TCE-MG). Os dados vêm do conector Orbita, com login e assinatura.
+Pesquisa tributária e jurídica no Claude, com fonte: jurisprudência do STF, do STJ, dos TRFs e dos TJs (o TJMG cível por área), CARF e contencioso administrativo dos estados, Soluções de Consulta da Receita e consultas das Fazendas estaduais, pareceres da PGFN, normas da Receita, Reforma Tributária, CONFAZ, legislação federal e estadual, liminares tributárias e controle externo (TCU e TCE-MG). Os dados vêm do conector Órbita, com login e assinatura.
 
-**110 skills de pesquisa com fonte.** Cada uma ensina o Claude a consultar uma base do Orbita — e a ler,
+**110 skills de pesquisa com fonte.** Cada uma ensina o Claude a consultar uma base do Órbita — e a ler,
 citar e datar o que encontrou — pelo conector `orbita` (`https://api.orbitafiscal.com.br/mcp`). O plugin não traz os
-dados nem chave de acesso: as bases ficam no servidor do Orbita, atualizadas toda semana (muitas, toda noite), e o
+dados nem chave de acesso: as bases ficam no servidor do Órbita, atualizadas toda semana (muitas, toda noite), e o
 acesso vem do **login de cada usuário**. Só assinantes ativos consultam as bases.
 
 ## Assinatura
 
-Planos e assinatura em **https://orbitafiscal.com.br**. A assinatura é por pessoa, pelo e-mail usado no login do Orbita.
+Planos e assinatura em **https://orbitafiscal.com.br**. A assinatura é por pessoa, pelo e-mail usado no login do Órbita.
 
 ## Instalar
 
@@ -25,7 +25,7 @@ Planos e assinatura em **https://orbitafiscal.com.br**. A assinatura é por pess
 
 ## Conectar e entrar
 
-Na primeira consulta (ou em *Conectores › Orbita › Conectar*), o Claude abre a tela de login do Orbita: crie a conta
+Na primeira consulta (ou em *Conectores › Órbita › Conectar*), o Claude abre a tela de login do Órbita: crie a conta
 com o e-mail da sua assinatura e confirme o código enviado por e-mail. Sem assinatura ativa, o Claude recebe a
 mensagem de acesso negado com o link para assinar.
 
@@ -144,9 +144,16 @@ mensagem de acesso negado com o link para assinar.
 | `orbita:solucoes-consulta-sefaz-al` | Soluções de Consulta da SEFAZ-AL (Secretaria da Fazenda de Alagoas): 289 pareceres de 2005 a 2026 da Gerência (antes Diretoria) de Tributação em consultas de contribuintes, com o número do parecer, a data, o tributo, a ementa, a resposta… |
 | `orbita:solucoes-consulta-sefaz-ma` | Soluções de Consulta da SEFAZ-MA (Secretaria da Fazenda do Maranhão): 65 respostas do Corpo Técnico para a Tributação (CEGAT/COTET) a consultas de contribuintes, as que a SEFAZ publicou no portal (2023 a 2025), com número, data, ementa, … |
 
+## Suporte, privacidade e termos
+
+Suporte: suporte@orbitafiscal.com.br. [Política de privacidade](https://orbitafiscal.com.br/privacidade) · [Termos de uso](https://orbitafiscal.com.br/termos).
+O plugin só traz instruções para o Claude: as consultas vão ao conector `orbita`, que registra cada consulta (os termos
+pesquisados, os filtros, a conta, a data e a hora) como descrito na política de privacidade. O plugin não lê nem envia
+arquivos, conversas ou dados do seu computador.
+
 ## Limites
 
 As respostas citam a fonte (número, órgão, data e link) e avisam quando ela não é oficial; decisões e consultas valem
-para o caso e a norma da época. O Orbita é ferramenta de pesquisa e não substitui a análise de um profissional.
+para o caso e a norma da época. O Órbita é ferramenta de pesquisa e não substitui a análise de um profissional.
 
-Versão 3.0.0. Todos os direitos reservados.
+Versão 3.1.0. Todos os direitos reservados.

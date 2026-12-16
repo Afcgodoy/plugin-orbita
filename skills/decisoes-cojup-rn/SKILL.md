@@ -14,12 +14,12 @@ description: >-
 Base com as **decisões da Coordenadoria de Julgamento de Processos Fiscais (COJUP) da SEFAZ-RN**, a 1ª instância do
 contencioso potiguar: 3.050 decisões do julgador fiscal. Por tipo: Impugnação (2.085, 2010–2015), Restituição de
 Indébito (834, 2011–2016), TISN (112, 2013–2016), TESN (19, 2014). Responda **a partir desta base**. Cite o número
-(`Decisão 216/2014-COJUP`), a data e o julgador. A base é atualizada no servidor do Orbita, que confere as pastas do
+(`Decisão 216/2014-COJUP`), a data e o julgador. A base é atualizada no servidor do Órbita, que confere as pastas do
 site de documentos da SEFAZ-RN e carrega o que mudou.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_rn`, `obter_rn` e `cobertura_rn`, sempre com
-`base="cojuprn"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_rn`, `obter_rn` e `cobertura_rn`, sempre com
+`base="cojuprn"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-RN**: os PDFs da pasta PAT/Decisões COJUP do site de documentos (impugnações, restituições de

@@ -14,14 +14,14 @@ description: >-
 # Acórdãos do COCRE/TO
 
 Base com os **acórdãos do Conselho de Contribuintes e Recursos Fiscais do Tocantins (COCRE)**, a 2ª instância do
-Contencioso Administrativo-Tributário (CAT) da SEFAZ-TO: 2.820 acórdãos, atualizada no servidor do Orbita. Por recurso:
+Contencioso Administrativo-Tributário (CAT) da SEFAZ-TO: 2.820 acórdãos, atualizada no servidor do Órbita. Por recurso:
 Recurso Voluntário (1.239), Reexame Necessário (1.235) (343 sem o recurso no cabeçalho). Responda **a partir desta
 base**. Cite sempre o número (`Acórdão COCRE nº 054/2024`), a data da sessão e o relator — é o que permite ao usuário
 localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_to`, `obter_to` e `cobertura_to`, sempre com
-`base="cocreto"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_to`, `obter_to` e `cobertura_to`, sempre com
+`base="cocreto"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é o **portal da SEFAZ-TO**: os PDFs das páginas "Acórdãos/<ano>" do Contencioso Administrativo-Tributário
@@ -118,4 +118,4 @@ processo, traz todos os documentos dele na base, do mais antigo ao mais novo.
 
 - A sentença de 1ª instância do mesmo auto (as publicadas em 2026): `orbita:decisoes-primeira-instancia-to`. O texto da norma:
   `orbita:legislacao-tributaria-tocantins`. Os convênios do CONFAZ: `orbita:legislacao-confaz`. A legislação federal:
-  `orbita:legislacao-federal-planalto`. O Judiciário federal da região: `orbita:jurisprudencia-trf1` (o TJTO não tem base no Orbita).
+  `orbita:legislacao-federal-planalto`. O Judiciário federal da região: `orbita:jurisprudencia-trf1` (o TJTO não tem base no Órbita).

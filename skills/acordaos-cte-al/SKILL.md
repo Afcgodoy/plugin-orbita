@@ -16,7 +16,7 @@ description: >-
 
 Base com os **acórdãos da 2ª instância do contencioso administrativo tributário de Alagoas**: 3.490 acórdãos de
 **01/2001 a 03/2026** — 1ª Câmara (1.775), 2ª Câmara (1.404), Pleno (311) —, atualizada toda semana no servidor do
-Orbita. Pela Lei 9.127/2023, o Conselho Tributário Estadual (CTE) passou a se chamar **TATE** (Tribunal Administrativo
+Órbita. Pela Lei 9.127/2023, o Conselho Tributário Estadual (CTE) passou a se chamar **TATE** (Tribunal Administrativo
 de Tributos Estaduais): o prefixo TATE aparece nos acórdãos a partir do fim de 2023 (256 acórdãos), e alguns de
 2024–2025 ainda dizem CTE — o identificador segue o que o próprio acórdão diz (se
 `obter_al(base="cteal", documento="TATE-2C 045/2025")` não achar, tente `"CTE-2C 045/2025"`, ou
@@ -24,9 +24,9 @@ de Tributos Estaduais): o prefixo TATE aparece nos acórdãos a partir do fim de
 (`CTE-1C 019/2016`, `TATE-1C 014/2025`, `CTE-P 202/2022`), a Câmara ou o Pleno, a data da sessão e o relator — é o que
 permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_al`, `obter_al` e `cobertura_al`, sempre com
-`base="cteal"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_al`, `obter_al` e `cobertura_al`, sempre com
+`base="cteal"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é o portal **GCS da SEFAZ-AL** (gcs2.sefaz.al.gov.br), coletado inteiro; cada ficha traz o link do documento

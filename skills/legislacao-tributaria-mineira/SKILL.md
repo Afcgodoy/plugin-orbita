@@ -13,13 +13,13 @@ description: >-
 
 # Legislação Tributária Mineira — Texto das Normas (Estado de MG)
 
-**Os dados vêm do conector Orbita** (ferramentas `referencia_legislacao_mg`, `pesquisar_legislacao_mg` e
+**Os dados vêm do conector Órbita** (ferramentas `referencia_legislacao_mg`, `pesquisar_legislacao_mg` e
 `cobertura_legislacao_mg`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar
-o Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o
+o Órbita em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o
 acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 Base de pesquisa com o **texto integral** da legislação tributária do Estado de Minas Gerais, atualizada no servidor
-do Orbita. Responda perguntas sobre o tema **a partir desta base**, citando o dispositivo (artigo, parágrafo, inciso,
+do Órbita. Responda perguntas sobre o tema **a partir desta base**, citando o dispositivo (artigo, parágrafo, inciso,
 item), e **não** de memória nem de pesquisa na web.
 
 A base tem **duas camadas**, que se completam:

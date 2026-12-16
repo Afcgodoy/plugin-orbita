@@ -15,13 +15,13 @@ description: >-
 
 Base com o **texto da legislação tributária de Sergipe**: 8.376 registros — 3.994 dispositivos das normas centrais e
 4.382 atos (1985 a 2026). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o dispositivo
-(artigo, parágrafo, inciso), e **não** de memória nem de pesquisa na web. A base é atualizada no servidor do Orbita, que
+(artigo, parágrafo, inciso), e **não** de memória nem de pesquisa na web. A base é atualizada no servidor do Órbita, que
 confere as bibliotecas do legislacaoonline da SEFAZ-SE e carrega o que mudou.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_se`, `obter_se` e `cobertura_se`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_se`, `obter_se` e `cobertura_se`, sempre com
 `base="legisse"`, e `referencia_legislacao_se` para o texto inteiro das normas centrais). Se as ferramentas não
-estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-SE** — os arquivos das bibliotecas ICMS, IPVA, ITCMD, PAF e Diversos do legislacaoonline

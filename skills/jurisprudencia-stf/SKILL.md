@@ -14,11 +14,11 @@ description: >-
 # Jurisprudência do STF
 
 Extraída da API de jurisprudência do Supremo Tribunal Federal (`jurisprudencia.stf.jus.br`) e do portal de
-repercussão geral, atualizada toda noite no servidor do Orbita. **Sem recorte**: a base inteira.
+repercussão geral, atualizada toda noite no servidor do Órbita. **Sem recorte**: a base inteira.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_stf`, `integral_stf` e `cobertura_stf`). Se as
-ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações ›
-Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_stf`, `integral_stf` e `cobertura_stf`). Se as
+ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações ›
+Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a
 assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 | Base (`base=`) | Conteúdo | Registros | Período |
@@ -194,7 +194,7 @@ Quando o documento não tem inteiro teor nesta base, a resposta diz isso e a fic
 
 ## Atualização
 
-A base é atualizada toda noite no servidor do Orbita, logo depois da coleta do STF: o acórdão julgado ontem aparece
+A base é atualizada toda noite no servidor do Órbita, logo depois da coleta do STF: o acórdão julgado ontem aparece
 hoje, sem reinstalar nada.
 
 ## Armadilhas conhecidas
@@ -228,7 +228,7 @@ compile perfis de indivíduos a partir desta base.
 
 ## Base completa
 
-A base do Orbita tem o acervo inteiro, sem recorte: mais de 1,1 milhão de documentos do STF (371.655 acórdãos desde
+A base do Órbita tem o acervo inteiro, sem recorte: mais de 1,1 milhão de documentos do STF (371.655 acórdãos desde
 1892, 753.435 decisões monocráticas, 11.619 informativos, 799 súmulas, 1.487 temas de RG) e 119.379 textos integrais
 de acórdãos, nos números da carga de outubro de 2026; os de hoje, em `cobertura_stf()`.
 

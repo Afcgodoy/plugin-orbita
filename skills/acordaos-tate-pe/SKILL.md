@@ -17,13 +17,13 @@ Base com os **acórdãos do Tribunal Administrativo Tributário do Estado (TATE)
 Pleno (6.502), 2ª TJ (3.341), 1ª TJ (3.039), 3ª TJ (2.347), 5ª TJ (1.999), 4ª TJ (1.750), 1ª Instância (19). Por
 recurso: Recurso Ordinário (2.866), Reexame Necessário (1.591), Consulta (1.509), Recurso Voluntário (586), Recurso
 Especial (491), Recurso Ordinário e Reexame Necessário (224), Pedido de Revisão (173). A base é atualizada toda semana
-no servidor do Orbita (as bibliotecas do TATE no site da SEFAZ-PE): `cobertura_pe(base="tatepe")` dá os números do
+no servidor do Órbita (as bibliotecas do TATE no site da SEFAZ-PE): `cobertura_pe(base="tatepe")` dá os números do
 dia. Responda **a partir desta base**. Cite sempre o número com o órgão (`Acórdão 68/2022 (1ª TJ)`), a data da sessão
 e o relator — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pe`, `obter_pe` e `cobertura_pe`, sempre com
-`base="tatepe"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pe`, `obter_pe` e `cobertura_pe`, sempre com
+`base="tatepe"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-PE**: os PDFs das bibliotecas "Acórdãos de Turmas" e "Acórdãos do Pleno" do TATE (inteiro teor de

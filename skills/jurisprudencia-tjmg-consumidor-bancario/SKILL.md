@@ -7,14 +7,14 @@ description: "jurisprudência do TJMG em consumidor: bancário — 186.280 acór
 
 Base com **186.280 acórdãos** de consumidor: bancário do 2º grau cível do Tribunal de Justiça de Minas Gerais, julgados entre
 01/01/2020 e 01/12/2026, com **ementa integral**, voto vencido, câmara, relator e o resultado do julgamento. Fica na
-base única do TJMG (as nove áreas), atualizada no servidor do Orbita a cada nova carga do tribunal (a coleta do TJMG é
+base única do TJMG (as nove áreas), atualizada no servidor do Órbita a cada nova carga do tribunal (a coleta do TJMG é
 manual, com CAPTCHA). Responda **a partir desta base**. Cite sempre número do acórdão, número CNJ, câmara, relator e
 data de julgamento — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_tjmg`, `obter_acordao_tjmg`, `jurimetria_tjmg` e
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_tjmg`, `obter_acordao_tjmg`, `jurimetria_tjmg` e
 `cobertura_tjmg`; em `pesquisar_tjmg` e `jurimetria_tjmg`, sempre com `area="consumidor-bancario"` — sem ela, a ferramenta usa o
-tribunal inteiro). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+tribunal inteiro). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 ## Busca

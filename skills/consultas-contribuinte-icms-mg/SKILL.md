@@ -14,12 +14,12 @@ description: >-
 # Consultas de Contribuinte — ICMS/MG (1993–2026)
 
 Base consolidada de **7.726 Consultas de Contribuinte** vigentes respondidas pela Superintendência de Tributação da
-SEF/MG (mais 5 redações anteriores de consultas reformuladas), atualizada no servidor do Orbita. Cada consulta é a
+SEF/MG (mais 5 redações anteriores de consultas reformuladas), atualizada no servidor do Órbita. Cada consulta é a
 resposta oficial da fazenda mineira a uma dúvida de um contribuinte sobre a legislação do ICMS.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_consultas`, `obter_consulta`, `consultas_posteriores`,
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_consultas`, `obter_consulta`, `consultas_posteriores`,
 `consultas_por_norma` e `cobertura`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para
-conectar o Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem
+conectar o Órbita em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem
 que o acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 Bases complementares: o **texto da norma** está em `orbita:legislacao-tributaria-mineira`; a **jurisprudência

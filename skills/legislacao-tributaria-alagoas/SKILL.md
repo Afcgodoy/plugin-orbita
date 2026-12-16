@@ -14,14 +14,14 @@ description: >-
 # Legislação tributária de Alagoas
 
 Base com o **texto da legislação tributária de Alagoas**: 9.049 registros — 3.266 dispositivos das normas centrais
-consolidadas e 5.783 atos do acervo da SEFAZ-AL —, atualizada toda semana no servidor do Orbita. Responda perguntas
+consolidadas e 5.783 atos do acervo da SEFAZ-AL —, atualizada toda semana no servidor do Órbita. Responda perguntas
 sobre o tema **a partir desta base**, citando a norma e o dispositivo (artigo, parágrafo, inciso), e **não** de memória
 nem de pesquisa na web.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_al`, `obter_al` e `cobertura_al`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_al`, `obter_al` e `cobertura_al`, sempre com
 `base="legisal"`, e `referencia_legislacao_al` para as normas consolidadas inteiras). Se as ferramentas não estiverem
-disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é o portal **GCS da SEFAZ-AL** (gcs2.sefaz.al.gov.br), coletado inteiro; cada ficha traz o link do documento

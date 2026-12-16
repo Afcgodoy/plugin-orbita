@@ -14,14 +14,14 @@ description: >-
 # Resoluções do CRF/RR
 
 Base com as **resoluções da Câmara de Julgamento do Conselho de Recursos Fiscais de Roraima (CRF/RR)**: 2.308
-resoluções (2015 a 2026), atualizada no servidor do Orbita. Por recurso: Pedido de Restituição (1.779), Recurso de
+resoluções (2015 a 2026), atualizada no servidor do Órbita. Por recurso: Pedido de Restituição (1.779), Recurso de
 Ofício (263), Recurso Voluntário (205), Recurso de Ofício e Recurso Voluntário (35), Pedido de Reconsideração (2),
 Recurso Voluntário e Pedido de Restituição (1). Responda **a partir desta base**. Cite sempre o número (`Resolução
 CRF/RR nº 011/2018`), a data da sessão e o relator — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_rr`, `obter_rr` e `cobertura_rr`, sempre com
-`base="crfrr"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_rr`, `obter_rr` e `cobertura_rr`, sempre com
+`base="crfrr"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-RR**: os PDFs das resoluções da 2ª instância no acervo de downloads do site

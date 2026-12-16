@@ -13,13 +13,13 @@ description: >-
 # Sentenças de 1ª instância do CAT/TO
 
 Base com as **sentenças de 1ª instância do Contencioso Administrativo-Tributário do Tocantins (CAT, SEFAZ-TO)**: 225
-sentenças, as que o portal publicou de 01/2026 a 08/2026, atualizada no servidor do Orbita. Por resultado: procedente
+sentenças, as que o portal publicou de 01/2026 a 08/2026, atualizada no servidor do Órbita. Por resultado: procedente
 (103), procedente em parte (55), nulo (26), improcedente (23), extinto (17), (não identificado) (1). Responda **a partir
 desta base**, citando o processo (`Sentença CAT/TO — Processo 2020/6180/500131`), a data e o julgador.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_to`, `obter_to` e `cobertura_to`, sempre com
-`base="primto"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_to`, `obter_to` e `cobertura_to`, sempre com
+`base="primto"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é o **portal da SEFAZ-TO**: os PDFs da página "Sentenças de primeira instância" do Contencioso

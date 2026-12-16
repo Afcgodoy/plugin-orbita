@@ -14,12 +14,12 @@ description: >-
 Base com as **respostas da SEFAZ-RN a consultas de contribuintes**: 252 documentos — 194 decisões da COJUP em consulta
 (até 2017) e 58 Respostas à Consulta (2023 e 2024). Por ano: 2011 (45), 2012 (1), 2013 (60), 2014 (39), 2015 (15), 2017
 (28), 2023 (34), 2024 (24). Responda **a partir desta base**, citando o número e o ano (`Resposta à Consulta 3/2023`,
-`Consulta — Decisão 11/2013-COJUP`) e a data. A base é atualizada no servidor do Orbita, que confere as pastas do site
+`Consulta — Decisão 11/2013-COJUP`) e a data. A base é atualizada no servidor do Órbita, que confere as pastas do site
 de documentos da SEFAZ-RN e carrega o que mudou.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_rn`, `obter_rn` e `cobertura_rn`, sempre com
-`base="consrn"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_rn`, `obter_rn` e `cobertura_rn`, sempre com
+`base="consrn"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-RN**: as decisões da COJUP em consulta (pasta PAT/Decisões COJUP/Consulta, 2011 a 2017) e as

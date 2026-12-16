@@ -19,11 +19,11 @@ Tributária) e 36 do **Regime de Recuperação Fiscal**. Espécies: Parecer SEI 
 desta base**, citando a espécie e o número como a ficha os escreve (`Parecer SEI nº 3098/2023/MF`, `Parecer PGFN/CAT nº
 1563/2017`), a data, a **tese** e a **conclusão** — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pareceres_pgfn`, `obter_parecer_pgfn` e
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pareceres_pgfn`, `obter_parecer_pgfn` e
 `cobertura_pareceres_pgfn`), numa base própria, separada das outras. As páginas da PGFN e do Conselho são conferidas
-toda semana e o que mudou é carregado no servidor do Orbita. Se as ferramentas não estiverem disponíveis nesta
-conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a
-conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário —
+toda semana e o que mudou é carregado no servidor do Órbita. Se as ferramentas não estiverem disponíveis nesta
+conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita › Conectar** (entra com a
+conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário —
 não responda de memória.
 
 As fontes são duas páginas oficiais (campo `colecao`):

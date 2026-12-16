@@ -14,15 +14,15 @@ description: >-
 # Acórdãos do TATE/AC (e do antigo CONCEA)
 
 Base com os **acórdãos de 2ª instância do contencioso administrativo tributário do Acre**: 1.260 acórdãos, atualizada
-no servidor do Orbita. Por órgão: Conselho de Contribuintes do Estado do Acre (CONCEA) — 597 acórdãos de 2010 a 2021;
+no servidor do Órbita. Por órgão: Conselho de Contribuintes do Estado do Acre (CONCEA) — 597 acórdãos de 2010 a 2021;
 Tribunal Administrativo de Tributos Estaduais (TATE) — 663 acórdãos de 2024 a 2026. Por recurso: Recurso Voluntário
 (1.185), Pedido de Reconsideração (25), Recurso de Ofício (22), Recurso de Revista (6), Embargos de Declaração (3),
 Recurso Voluntário e Agravo (1). Responda **a partir desta base**. Cite sempre o número (`Acórdão 266/2025`), o órgão, a
 data da sessão e o relator — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ac`, `obter_ac` e `cobertura_ac`, sempre com
-`base="tateac"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ac`, `obter_ac` e `cobertura_ac`, sempre com
+`base="tateac"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-AC**: os PDFs da aba "Acórdãos" da página do TATE no site da Secretaria da Fazenda

@@ -16,12 +16,12 @@ Base com as **decisões de 1ª instância do contencioso tributário do Amazonas
 ementa**): 133.413 documentos — 133.145 decisões singulares da Auditoria Tributária (`Decisão 1158/2021-AT`) e 268
 acórdãos das Turmas de Julgamento (08/2026 a 11/2026, `Acórdão 000.042/2026-3ªT`). Por ano: 2013 (216), 2014 (1.214),
 2015 (52.869), 2016 (15.534), 2017 (3.243), 2018 (1.976), 2019 (9.111), 2020 (17.642), 2021 (3.516), 2022 (857), 2023
-(1.488), 2024 (21.392), 2025 (1.512), 2026 (2.842). A base é atualizada no servidor do Orbita. Responda **a partir desta
+(1.488), 2024 (21.392), 2025 (1.512), 2026 (2.842). A base é atualizada no servidor do Órbita. Responda **a partir desta
 base**, citando o número, a data e o julgador.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_am`, `obter_am` e `cobertura_am`, sempre com
-`base="primam"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em
-**Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_am`, `obter_am` e `cobertura_am`, sempre com
+`base="primam"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em
+**Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado
 ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-AM**: o Diário Oficial Eletrônico da SEFAZ (DOE-SEFAZ/AM, online.sefaz.am.gov.br/doe), que publica

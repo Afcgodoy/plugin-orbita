@@ -13,12 +13,12 @@ description: >-
 
 Base com as **Resoluções de Consulta da SEFAZ-PE** (DLO — Diretoria de Legislação e Orientação Tributárias): 382
 resoluções e 194 despachos de não acolhimento. Por ano: 2022 (167), 2023 (125), 2024 (105), 2025 (95), 2026 (85). A
-base é atualizada toda semana no servidor do Orbita: `cobertura_pe(base="conspe")` dá os números do dia. Responda **a
+base é atualizada toda semana no servidor do Órbita: `cobertura_pe(base="conspe")` dá os números do dia. Responda **a
 partir desta base**, citando o número e o ano (`Resolução de Consulta 36/2025`) e a data.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pe`, `obter_pe` e `cobertura_pe`, sempre com
-`base="conspe"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pe`, `obter_pe` e `cobertura_pe`, sempre com
+`base="conspe"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-PE**: o PDF índice das Resoluções de Consulta (com o índice por assunto e a data de publicação no

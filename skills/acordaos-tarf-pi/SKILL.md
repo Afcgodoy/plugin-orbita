@@ -14,14 +14,14 @@ description: >-
 
 Base com os **acórdãos do Tribunal Administrativo de Recursos Fiscais (TARF) do Piauí**: 2.975 acórdãos — 1ª Câmara
 (1.553), 2ª Câmara (1.213), Pleno (209). Por recurso: Recurso Voluntário (2.482), Reexame Necessário (220), Recurso
-Voluntário e Reexame Necessário (165), Recurso de Revista (108). A base é atualizada no servidor do Orbita a partir do
+Voluntário e Reexame Necessário (165), Recurso de Revista (108). A base é atualizada no servidor do Órbita a partir do
 Portal da Legislação da SEFAZ-PI: `cobertura_pi(base="tarfpi")` dá os números do dia. Responda **a partir desta
 base**. Cite sempre o número com o órgão (`Acórdão 195/2024 (Pleno)`), a data da sessão e o relator — é o que permite
 ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pi`, `obter_pi` e `cobertura_pi`, sempre com
-`base="tarfpi"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pi`, `obter_pi` e `cobertura_pi`, sempre com
+`base="tarfpi"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-PI**: os PDFs do tipo "Acórdão" do Portal da Legislação (inteiro teor, de 2018 a 2026); cada ficha

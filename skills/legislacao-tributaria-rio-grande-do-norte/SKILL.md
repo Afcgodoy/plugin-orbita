@@ -16,12 +16,12 @@ description: >-
 Base com o **texto da legislação tributária do Rio Grande do Norte**: 8.640 registros — 5.435 dispositivos das normas
 centrais e 3.205 atos (1989 a 2026). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o
 dispositivo (artigo, parágrafo, inciso), e **não** de memória nem de pesquisa na web. A base é atualizada no servidor do
-Orbita, que confere as pastas do site de documentos da SEFAZ-RN e carrega o que mudou.
+Órbita, que confere as pastas do site de documentos da SEFAZ-RN e carrega o que mudou.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_rn`, `obter_rn` e `cobertura_rn`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_rn`, `obter_rn` e `cobertura_rn`, sempre com
 `base="legisrn"`, e `referencia_legislacao_rn` para o texto inteiro das normas centrais). Se as ferramentas não
-estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-RN** — os arquivos das pastas de legislação do site de documentos (www.sefaz.rn.gov.br/documentos,

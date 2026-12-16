@@ -17,13 +17,13 @@ Base com os **acórdãos do Tribunal Administrativo de Recursos Fiscais (TARF) d
 (1.162), 2ª CJ (1.133), 3ª CJ (1.062), Pleno (204). Por recurso: Recurso Voluntário (2.401), Recurso de Ofício (787),
 Recurso de Revista (226), Recurso de Ofício e Voluntário (135), Revisão de Ofício (1). Por ano da sessão: 2016 (3),
 2017 (414), 2018 (464), 2019 (369), 2020 (232), 2021 (314), 2022 (430), 2023 (240), 2024 (462), 2025 (489), 2026
-(162). A base é atualizada toda semana no servidor do Orbita (as páginas de acórdãos do TARF no portal da SEFAZ-MA):
+(162). A base é atualizada toda semana no servidor do Órbita (as páginas de acórdãos do TARF no portal da SEFAZ-MA):
 `cobertura_ma(base="tarfma")` dá os números do dia. Responda **a partir desta base**. Cite sempre o número com o órgão
 (`Acórdão 200093/2022 (3ª CJ)`), a data da sessão e o relator — é o que permite ao usuário localizar o original.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_ma`, `obter_ma` e `cobertura_ma`, sempre com
-`base="tarfma"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita
-em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_ma`, `obter_ma` e `cobertura_ma`, sempre com
+`base="tarfma"`). Se as ferramentas não estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita
+em **Configurações › Conectores › Órbita › Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi
 negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFAZ-MA**: os PDFs dos acórdãos que o portal publica nas páginas "Acórdãos <ano>" do TARF

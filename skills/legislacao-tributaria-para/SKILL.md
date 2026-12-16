@@ -15,13 +15,13 @@ description: >-
 
 Base com o **texto da legislação tributária do Pará**: 8.989 registros — 2.978 dispositivos das normas centrais e 6.011
 atos (1959 a 2026). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o dispositivo (artigo,
-parágrafo, inciso), e **não** de memória nem de pesquisa na web. A base é atualizada no servidor do Orbita, que confere
+parágrafo, inciso), e **não** de memória nem de pesquisa na web. A base é atualizada no servidor do Órbita, que confere
 o índice de legislação do site da SEFA-PA e carrega o que mudou.
 
-**Os dados vêm do conector Orbita** (ferramentas `pesquisar_pa`, `obter_pa` e `cobertura_pa`, sempre com
+**Os dados vêm do conector Órbita** (ferramentas `pesquisar_pa`, `obter_pa` e `cobertura_pa`, sempre com
 `base="legispa"`, e `referencia_legislacao_pa` para o texto inteiro das normas centrais). Se as ferramentas não
-estiverem disponíveis nesta conversa, peça ao usuário para conectar o Orbita em **Configurações › Conectores › Orbita ›
-Conectar** (entra com a conta do Orbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
+estiverem disponíveis nesta conversa, peça ao usuário para conectar o Órbita em **Configurações › Conectores › Órbita ›
+Conectar** (entra com a conta do Órbita). Se responderem que o acesso foi negado ou que a assinatura não está ativa,
 diga isso ao usuário — não responda de memória.
 
 A fonte é a **SEFA-PA** — os PDFs do índice de legislação do site da Secretaria da Fazenda (o menu "Legislação", que
