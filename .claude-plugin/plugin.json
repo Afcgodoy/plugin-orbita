@@ -1,7 +1,7 @@
 {
   "name": "orbita",
   "displayName": "Órbita",
-  "version": "3.1.0",
+  "version": "3.1.1",
   "description": "Pesquisa tributária e jurídica no Claude, com fonte: jurisprudência do STF, do STJ, dos TRFs e dos TJs (o TJMG cível por área), CARF e contencioso administrativo dos estados, Soluções de Consulta da Receita e consultas das Fazendas estaduais, pareceres da PGFN, normas da Receita, Reforma Tributária, CONFAZ, legislação federal e estadual, liminares tributárias e controle externo (TCU e TCE-MG). Os dados vêm do conector Órbita, com login e assinatura.",
   "author": {
     "name": "Órbita",
@@ -9,5 +9,6 @@
     "url": "https://orbitafiscal.com.br"
   },
   "homepage": "https://orbitafiscal.com.br",
-  "repository": "https://github.com/Afcgodoy/plugin-orbita"
+  "repository": "https://github.com/Afcgodoy/plugin-orbita",
+  "license": "MIT"
 }
