@@ -99,11 +99,11 @@ sessão, quando o texto veio por OCR e quando a ficha é só a ementa do ementá
 
 ## A escala do contencioso pernambucano
 
-- **1ª instância** (julgador singular do TATE, "Decisão JT"): julga a impugnação (`orbita-fiscal:decisoes-tate-pe`).
+- **1ª instância** (julgador singular do TATE, "Decisão JT"): julga a impugnação (`orbita:decisoes-tate-pe`).
 - **Turmas Julgadoras**: o **recurso ordinário** do contribuinte e o **reexame necessário** da decisão contrária à
   Fazenda.
 - **Tribunal Pleno**: o **recurso especial** por divergência entre Turmas (sem a divergência, não é conhecido) e, **até
-  2021, as consultas** (recurso "Consulta"; de 2022 em diante, `orbita-fiscal:resolucoes-consulta-sefaz-pe`).
+  2021, as consultas** (recurso "Consulta"; de 2022 em diante, `orbita:resolucoes-consulta-sefaz-pe`).
 - **"Terminação"**: o processo se encerra sem julgamento do mérito (pagamento, parcelamento, desistência).
 - **Antes de citar o acórdão de Turma, procure o do Pleno no mesmo processo** (`processo=` na busca, ou `obter_pe` com o
   número do processo). Não vincula o Judiciário.
@@ -111,7 +111,7 @@ sessão, quando o texto veio por OCR e quando a ficha é só a ementa do ementá
 ## Cronologia: a data decide
 
 1. **Informe a data da sessão** e a norma da época: o RICMS de 2017 (Decreto 44.650) substituiu o Decreto 14.876/1991,
-   que os acórdãos antigos citam — confira a redação da época em `orbita-fiscal:legislacao-tributaria-pernambuco`
+   que os acórdãos antigos citam — confira a redação da época em `orbita:legislacao-tributaria-pernambuco`
    (`referencia_legislacao_pe` com `historico=true`).
 2. **Desconfie do primeiro resultado**: com texto, a ordem é por relevância; para a posição mais nova,
    `ordem="recente"` com termos precisos ou filtros.
@@ -127,5 +127,5 @@ sessão, quando o texto veio por OCR e quando a ficha é só a ementa do ementá
 
 ## Skills vizinhas
 
-- A 1ª instância do mesmo processo: `orbita-fiscal:decisoes-tate-pe`. O texto da norma: `orbita-fiscal:legislacao-tributaria-pernambuco`. A
-  interpretação da SEFAZ em consulta: `orbita-fiscal:resolucoes-consulta-sefaz-pe`. A legislação federal: `orbita-fiscal:legislacao-federal-planalto`.
+- A 1ª instância do mesmo processo: `orbita:decisoes-tate-pe`. O texto da norma: `orbita:legislacao-tributaria-pernambuco`. A
+  interpretação da SEFAZ em consulta: `orbita:resolucoes-consulta-sefaz-pe`. A legislação federal: `orbita:legislacao-federal-planalto`.

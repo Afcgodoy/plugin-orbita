@@ -100,7 +100,7 @@ no TRF4 63% das ementas fecham na tese sem dizer o resultado).
 
 A base traz os acórdãos de TODAS as matérias do tribunal — tributário, administrativo, servidor público, criminal
 federal, saúde, educação, bancário, consumidor, ambiental e processual — EXCETO benefício previdenciário e
-assistencial, que tem skill própria (`orbita-juridica:jurisprudencia-trf6-previdenciario`) por uma razão de volume: benefício é 65%
+assistencial, que tem skill própria (`orbita:jurisprudencia-trf6-previdenciario`) por uma razão de volume: benefício é 65%
 dos acórdãos do TRF6. O CUSTEIO previdenciário (contribuição patronal, terço constitucional de férias, FUNRURAL,
 salário-educação) é matéria tributária e está AQUI.
 
@@ -116,7 +116,7 @@ Jurisprudência não se lê sem data. Ao citar qualquer decisão desta base:
 2. **Desconfie do primeiro resultado.** Com texto a ordenação padrão é por relevância, não por data; e um mesmo
    processo pode ter vários julgados (embargos de declaração, agravo interno, juízo de retratação). Confira a classe:
    quem decide o mérito é a apelação ou o recurso próprio, não o agravo interlocutório.
-3. **Confira a tese vinculante** nas skills `orbita-fiscal:jurisprudencia-stf` e `orbita-fiscal:jurisprudencia-stj` antes de afirmar que a posição
+3. **Confira a tese vinculante** nas skills `orbita:jurisprudencia-stf` e `orbita:jurisprudencia-stj` antes de afirmar que a posição
    do tribunal é a atual.
 
 ## Hierarquia: onde esta decisão pesa
@@ -127,7 +127,7 @@ Jurisprudência não se lê sem data. Ao citar qualquer decisão desta base:
   houver divergência interna, diga que há.
 - **Decisão de tribunal não é norma.** Para o texto da norma, use as skills de legislação; para a interpretação do
   fisco, as skills de consulta; para o contencioso administrativo, as de CARF, TIT-SP ou conselhos estaduais.
-- Benefício previdenciário e assistencial do mesmo tribunal está em `orbita-juridica:jurisprudencia-trf6-previdenciario`; o CUSTEIO
+- Benefício previdenciário e assistencial do mesmo tribunal está em `orbita:jurisprudencia-trf6-previdenciario`; o CUSTEIO
   previdenciário (contribuição patronal, terço constitucional) está AQUI.
 
 ## Especialidade: a regra específica manda

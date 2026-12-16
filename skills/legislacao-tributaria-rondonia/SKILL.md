@@ -28,7 +28,7 @@ A fonte é a **SEFIN-RO** — o Sistema de Legislação da Secretaria de Finanç
 numeradas, com o texto em HTML, a categoria, a ementa e a publicação no DOE; também as que o site não lista mas abre pelo
 número, como as versões "CONSOLIDADO" das normas centrais e o RICMS de 1998) — e a **ALE/RO** (a Constituição do
 Estado); cada ficha traz o link do original (`url`). Convênios e protocolos do CONFAZ ficam fora (estão em
-`orbita-fiscal:legislacao-confaz`).
+`orbita:legislacao-confaz`).
 
 A base tem **duas camadas**, que se completam:
 
@@ -156,7 +156,7 @@ coluna acima é o último ato que ele anota como alterador da norma (`Dec. 31961
   especiais; o Anexo XII é o PA e o PAT); decretos e instruções normativas detalham e alteram. O ITCD está na Lei
   959/2000 (regulamento: Decreto 15.474/2010); o IPVA na Lei 950/2000 (regulamento: Decreto 9.963/2002); o TATE na Lei
   4.929/2020 e no Regimento Interno (Decreto 9.157/2000). Cite a lei quando a regra estiver nela.
-- **Convênio do CONFAZ** autoriza; o benefício só vale em Rondônia depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale em Rondônia depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -167,7 +167,7 @@ coluna acima é o último ato que ele anota como alterador da norma (`Dec. 31961
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-tate-ro` (TATE, 2ª instância e Câmara Plena) e
-  `orbita-fiscal:decisoes-primeira-instancia-ro` (julgador singular); como a SEFIN respondeu a consultas: `orbita-fiscal:consultas-sefin-ro`. Os
-  convênios e protocolos que o RICMS internaliza: `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC
-  123/2006): `orbita-fiscal:legislacao-federal-planalto`. A jurisprudência judicial: `orbita-fiscal:jurisprudencia-tjro` e `orbita-fiscal:jurisprudencia-trf1`.
+- Como o contencioso decidiu: `orbita:acordaos-tate-ro` (TATE, 2ª instância e Câmara Plena) e
+  `orbita:decisoes-primeira-instancia-ro` (julgador singular); como a SEFIN respondeu a consultas: `orbita:consultas-sefin-ro`. Os
+  convênios e protocolos que o RICMS internaliza: `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC
+  123/2006): `orbita:legislacao-federal-planalto`. A jurisprudência judicial: `orbita:jurisprudencia-tjro` e `orbita:jurisprudencia-trf1`.

@@ -109,8 +109,8 @@ agrupados, e o campo `agrupamento` diz quantos.
 
 - **Convênio do CONFAZ é quase sempre AUTORIZATIVO, não impositivo.** Ele permite que a unidade federada conceda o
   benefício; quem concede é o Estado, na sua própria legislação. Nunca responda que o contribuinte tem direito ao
-  benefício só porque existe o convênio: confira a internalização no Estado (em `orbita-fiscal:legislacao-tributaria-mineira` para
-  MG, em `orbita-fiscal:respostas-consulta-sefaz-sp` para a leitura paulista, e nas skills de legislação dos outros Estados). Quando o
+  benefício só porque existe o convênio: confira a internalização no Estado (em `orbita:legislacao-tributaria-mineira` para
+  MG, em `orbita:respostas-consulta-sefaz-sp` para a leitura paulista, e nas skills de legislação dos outros Estados). Quando o
   texto diz "ficam as unidades federadas autorizadas a", é autorizativo; quando diz "fica concedida" ou "os Estados
   concederão", é impositivo — e essa diferença muda a resposta.
 - **Ratificação nacional é condição de eficácia** (art. 4º da LC 24/1975): o convênio só produz efeito depois do Ato
@@ -124,10 +124,10 @@ agrupados, e o campo `agrupamento` diz quantos.
   posterior. Antes de afirmar que um benefício acabou, procure a prorrogação pelo número do convênio de origem
   (`pesquisar_atos_confaz(texto="prorroga 52/91", ordem="recente")`); o campo `altera` de cada ato diz qual ato ele
   modifica.
-- Para a norma estadual que internaliza o convênio, `orbita-fiscal:legislacao-tributaria-mineira` (MG) e as demais skills de
-  legislação estadual; para a interpretação do fisco, `orbita-fiscal:consultas-contribuinte-icms-mg` e `orbita-fiscal:respostas-consulta-sefaz-sp`;
-  para a lei federal (LC 24/1975, LC 87/1996, LC 160/2017, LC 214/2025 e a EC 132/2023), `orbita-fiscal:legislacao-federal-planalto`;
-  para o contencioso, `orbita-fiscal:acordaos-ccmg` e `orbita-fiscal:jurisprudencia-tjmg-tributario`.
+- Para a norma estadual que internaliza o convênio, `orbita:legislacao-tributaria-mineira` (MG) e as demais skills de
+  legislação estadual; para a interpretação do fisco, `orbita:consultas-contribuinte-icms-mg` e `orbita:respostas-consulta-sefaz-sp`;
+  para a lei federal (LC 24/1975, LC 87/1996, LC 160/2017, LC 214/2025 e a EC 132/2023), `orbita:legislacao-federal-planalto`;
+  para o contencioso, `orbita:acordaos-ccmg` e `orbita:jurisprudencia-tjmg-tributario`.
 
 ## Limites
 

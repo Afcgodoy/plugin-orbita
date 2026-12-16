@@ -230,6 +230,6 @@ revogados (os de substituição tributária e MVA, pelo Decreto 90.309/2023, a p
 
 ## Skills vizinhas
 
-- A interpretação da Fazenda: `orbita-fiscal:solucoes-consulta-sefaz-al`. Como o contencioso decidiu: `orbita-fiscal:acordaos-cte-al` (2ª
-  instância) e `orbita-fiscal:decisoes-primeira-instancia-al` (1ª). Os convênios e protocolos que o RICMS/AL internaliza:
-  `orbita-fiscal:legislacao-confaz`. A jurisprudência judicial: `orbita-fiscal:jurisprudencia-tjal` e `orbita-fiscal:jurisprudencia-trf5`.
+- A interpretação da Fazenda: `orbita:solucoes-consulta-sefaz-al`. Como o contencioso decidiu: `orbita:acordaos-cte-al` (2ª
+  instância) e `orbita:decisoes-primeira-instancia-al` (1ª). Os convênios e protocolos que o RICMS/AL internaliza:
+  `orbita:legislacao-confaz`. A jurisprudência judicial: `orbita:jurisprudencia-tjal` e `orbita:jurisprudencia-trf5`.

@@ -96,7 +96,7 @@ outra coisa, a ficha avisa (⚠ resultado: a ementa diz...). É leitura de regra
 ## A escala do contencioso alagoano
 
 - **1ª instância**: o julgador singular da Coordenadoria de Julgamento (CJ; hoje Gerência de Julgamento, GJ) decide a
-  impugnação do auto de infração — `orbita-fiscal:decisoes-primeira-instancia-al`.
+  impugnação do auto de infração — `orbita:decisoes-primeira-instancia-al`.
 - **Câmaras** (1ª e 2ª): julgam o **recurso ordinário** do contribuinte e o **reexame necessário** da decisão contrária à
   Fazenda acima da alçada (Lei 6.771/2006).
 - **Pleno**: julga o **recurso especial**, cabível por divergência entre Câmaras (art. 47 da Lei 6.771/2006), e o
@@ -107,10 +107,10 @@ outra coisa, a ficha avisa (⚠ resultado: a ementa diz...). É leitura de regra
   (art. 49 da Lei 6.771/2006: o dispositivo diz). O Pleno às vezes publica acórdão com o número da série de uma Câmara:
   a ficha avisa, e `orgao="Pleno"` o acha pelo ACORDAM.
 - **Prazos e requisitos dos recursos** estão na Lei 6.771/2006 (arts. 45 a 49) e no RPAT: procure em
-  `orbita-fiscal:legislacao-tributaria-alagoas`
+  `orbita:legislacao-tributaria-alagoas`
   (`pesquisar_al(base="legisal", texto="impugnacao recurso prazo", tipo="dispositivo", norma="6.771")`).
 - **Não vincula o Judiciário.** O acórdão encerra o processo administrativo; o contribuinte vencido pode ir a juízo
-  (`orbita-fiscal:jurisprudencia-tjal`).
+  (`orbita:jurisprudencia-tjal`).
 
 ## Cronologia: a data decide
 
@@ -146,5 +146,5 @@ outra coisa, a ficha avisa (⚠ resultado: a ementa diz...). É leitura de regra
 
 ## Skills vizinhas
 
-- A 1ª instância do mesmo processo: `orbita-fiscal:decisoes-primeira-instancia-al`. O texto da norma: `orbita-fiscal:legislacao-tributaria-alagoas`.
-  A interpretação da Fazenda: `orbita-fiscal:solucoes-consulta-sefaz-al`. O Judiciário alagoano: `orbita-fiscal:jurisprudencia-tjal`.
+- A 1ª instância do mesmo processo: `orbita:decisoes-primeira-instancia-al`. O texto da norma: `orbita:legislacao-tributaria-alagoas`.
+  A interpretação da Fazenda: `orbita:solucoes-consulta-sefaz-al`. O Judiciário alagoano: `orbita:jurisprudencia-tjal`.

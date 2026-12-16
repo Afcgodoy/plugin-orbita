@@ -76,7 +76,7 @@ de texto — mostre-a ou resuma-a, **sempre com a linha de cobertura**.
 **Só tributário.** Este é um recorte por área. Pergunta de outra matéria não
 tem resposta aqui — avise, em vez de responder de memória. As demais áreas têm
 skills próprias (as outras skills de jurisprudência do TJMG, uma por área, e a
-`orbita-juridica:jurisprudencia-tjmg-residual`), e `pesquisar_tjmg` sem
+`orbita:jurisprudencia-tjmg-residual`), e `pesquisar_tjmg` sem
 `area` alcança o acervo cível inteiro do TJMG, de todas as áreas.
 
 **Só o 2º grau cível.** Não há criminal, 1º grau, Turmas Recursais, decisões
@@ -85,7 +85,7 @@ monocráticas nem súmulas.
 **Começa em 2020**, e **2026 é parcial** (até 01/12/2026).
 
 **A classificação por área é derivada da ementa**, por regras validadas contra
-60.179 ementas que o próprio TJMG rotulou. Ela erra: 16% do acervo (210 mil acórdãos, sobretudo embargos de declaração e agravos internos cuja ementa só fala do recurso) não recebeu área e está em `orbita-juridica:jurisprudencia-tjmg-residual` — com a ementa (que ali quase sempre só fala do recurso) e o link do inteiro teor. Quando a busca vier vazia onde se esperava resultado, procure lá pelo número do acórdão, câmara ou relator.
+60.179 ementas que o próprio TJMG rotulou. Ela erra: 16% do acervo (210 mil acórdãos, sobretudo embargos de declaração e agravos internos cuja ementa só fala do recurso) não recebeu área e está em `orbita:jurisprudencia-tjmg-residual` — com a ementa (que ali quase sempre só fala do recurso) e o link do inteiro teor. Quando a busca vier vazia onde se esperava resultado, procure lá pelo número do acórdão, câmara ou relator.
 
 **E é resultado do PROCESSO, não daquela decisão.** O rótulo (`dj_resultado`) é o
 do **último** movimento de resultado da linha do tempo do processo, com a data

@@ -84,15 +84,15 @@ Jurisprudência não se lê sem data. Ao citar qualquer decisão desta base:
 1. **Informe a data de julgamento.** A data de referência é a da sessão; na falta dela (acórdãos antigos), a da publicação — o campo `data_ref_campo` diz qual das duas é.
 2. **Desconfie do primeiro resultado.** Com texto a ordenação padrão é por relevância, não por data.
 3. **Confira a norma e a tese vinculante**: a redação do RICMS pode ter mudado desde o julgamento, e o Judiciário pode
-   ter firmado tese contrária (`orbita-fiscal:jurisprudencia-stf`, `orbita-fiscal:jurisprudencia-stj`).
+   ter firmado tese contrária (`orbita:jurisprudencia-stf`, `orbita:jurisprudencia-stj`).
 
 ## Hierarquia: onde esta decisão pesa
 
 - **A escala do Conselho não é a do Judiciário.** As Câmaras de Julgamento (1ª, 2ª e 3ª) decidem o contencioso administrativo; a **Câmara Especial** (`CE`) julga o **recurso de revisão**, cabível por divergência jurisprudencial (art. 163, II, do RPTA, Decreto nº 44.747/2008). A sigla `CS` é a Câmara Superior, estrutura anterior à Especial, e só aparece em 1999.
 - **Divergência entre Câmaras existe e importa.** Diga de qual Câmara é o acórdão. Decisão da Câmara Especial prevalece sobre a da Câmara de Julgamento; duas Câmaras em sentido oposto, sem revisão, significam que a questão está aberta no Conselho.
-- **A decisão do Conselho não vincula o Judiciário.** Ela encerra o contencioso administrativo. O contribuinte vencido pode ir a juízo, e para a jurisprudência judicial mineira valem `orbita-fiscal:jurisprudencia-tjmg-tributario` e `orbita-fiscal:jurisprudencia-trf6`.
-- **Só ICMS e taxas estaduais de MG.** Tributo federal não é do Conselho: para contencioso administrativo federal use `orbita-fiscal:jurisprudencia-carf`, e para o Judiciário federal os TRFs.
-- O texto da norma mineira está em `orbita-fiscal:legislacao-tributaria-mineira` e a interpretação da SEF/MG em `orbita-fiscal:consultas-contribuinte-icms-mg`; para a jurisprudência judicial mineira, `orbita-fiscal:jurisprudencia-tjmg-tributario` e `orbita-fiscal:jurisprudencia-trf6`.
+- **A decisão do Conselho não vincula o Judiciário.** Ela encerra o contencioso administrativo. O contribuinte vencido pode ir a juízo, e para a jurisprudência judicial mineira valem `orbita:jurisprudencia-tjmg-tributario` e `orbita:jurisprudencia-trf6`.
+- **Só ICMS e taxas estaduais de MG.** Tributo federal não é do Conselho: para contencioso administrativo federal use `orbita:jurisprudencia-carf`, e para o Judiciário federal os TRFs.
+- O texto da norma mineira está em `orbita:legislacao-tributaria-mineira` e a interpretação da SEF/MG em `orbita:consultas-contribuinte-icms-mg`; para a jurisprudência judicial mineira, `orbita:jurisprudencia-tjmg-tributario` e `orbita:jurisprudencia-trf6`.
 
 ## Limites
 

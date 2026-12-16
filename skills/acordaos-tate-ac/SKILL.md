@@ -120,5 +120,5 @@ regra sobre texto de OCR: confirme no texto quando for decisivo.
 ## Skills vizinhas
 
 - O texto da norma (em vigor hoje e, com `historico=true` em `referencia_legislacao_ac`, a redação da época):
-  `orbita-fiscal:legislacao-tributaria-acre`. O Judiciário acreano: `orbita-fiscal:jurisprudencia-tjac`; o federal: `orbita-fiscal:jurisprudencia-trf1`. Os
-  convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+  `orbita:legislacao-tributaria-acre`. O Judiciário acreano: `orbita:jurisprudencia-tjac`; o federal: `orbita:jurisprudencia-trf1`. Os
+  convênios do CONFAZ: `orbita:legislacao-confaz`.

@@ -28,7 +28,7 @@ A fonte é a **SEFAZ-PE** — os atos que o site publica na Legislação Estadua
 desde 1984: leis, leis complementares, decretos, portarias SF, instruções normativas, ordens de serviço, cada um
 consolidado pela própria SEFAZ), os Informativos Fiscais, Normas e Tabelas e as ementas dos Regimes Especiais — e, na
 Constituição, a **ALEPE** (texto anotado); cada ficha traz o link do original (`url`). Convênios e protocolos do CONFAZ
-ficam fora (estão em `orbita-fiscal:legislacao-confaz`).
+ficam fora (estão em `orbita:legislacao-confaz`).
 
 A base tem **duas camadas**, que se completam:
 
@@ -141,7 +141,7 @@ redação revogada tachada), para conferência.
   13.974/2009 (e no Decreto 60.078/2025); o IPVA na Lei 10.849/1992 e no Decreto 55.937/2023. Cite a lei quando a regra
   estiver nela.
 - **O processo administrativo tributário** (impugnação, recursos ao TATE, consulta) está na Lei 10.654/1991.
-- **Convênio do CONFAZ** autoriza; o benefício só vale em Pernambuco depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale em Pernambuco depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -154,7 +154,7 @@ redação revogada tachada), para conferência.
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-tate-pe` (Turmas e Pleno) e `orbita-fiscal:decisoes-tate-pe` (1ª instância); como a SEFAZ
-  respondeu a consultas: `orbita-fiscal:resolucoes-consulta-sefaz-pe`. Os convênios e protocolos que o RICMS internaliza:
-  `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita-fiscal:legislacao-federal-planalto`. A
-  jurisprudência federal da região: `orbita-fiscal:jurisprudencia-trf5`.
+- Como o contencioso decidiu: `orbita:acordaos-tate-pe` (Turmas e Pleno) e `orbita:decisoes-tate-pe` (1ª instância); como a SEFAZ
+  respondeu a consultas: `orbita:resolucoes-consulta-sefaz-pe`. Os convênios e protocolos que o RICMS internaliza:
+  `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`. A
+  jurisprudência federal da região: `orbita:jurisprudencia-trf5`.

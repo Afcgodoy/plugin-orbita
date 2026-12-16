@@ -93,7 +93,7 @@ conhecido, provido, não provido), não o do lançamento, que a decisão origina
 
 - **É a 1ª instância administrativa.** A decisão contrária à Fazenda acima da alçada sobe em **reexame necessário** ao
   CTE/TATE, e o contribuinte pode interpor **recurso ordinário**: antes de citar, procure o acórdão do mesmo processo
-  em `orbita-fiscal:acordaos-cte-al` — por `processo` (o número como na decisão) e também por `auto` (só os dígitos), porque o CTE às
+  em `orbita:acordaos-cte-al` — por `processo` (o número como na decisão) e também por `auto` (só os dígitos), porque o CTE às
   vezes escreve o processo de outro jeito: `pesquisar_al(base="cteal", auto="<só os dígitos do auto>")`. Não achar o acórdão não
   prova que não houve recurso.
 
@@ -107,7 +107,7 @@ conhecido, provido, não provido), não o do lançamento, que a decisão origina
 4. **O processo** vai numa forma única (`1500-007611/2008`, com 6 dígitos no meio e o ano com 4), a mesma do CTE, e
    `auto` compara só os dígitos.
 - **Não vincula ninguém além do caso**: a orientação da Fazenda está nas Soluções de Consulta
-  (`orbita-fiscal:solucoes-consulta-sefaz-al`).
+  (`orbita:solucoes-consulta-sefaz-al`).
 
 ## Limites
 
@@ -121,6 +121,6 @@ conhecido, provido, não provido), não o do lançamento, que a decisão origina
 
 ## Skills vizinhas
 
-- O acórdão do CTE/TATE no mesmo processo (reexame necessário, recurso ordinário): `orbita-fiscal:acordaos-cte-al`. O texto da norma:
-  `orbita-fiscal:legislacao-tributaria-alagoas`. A orientação da Fazenda: `orbita-fiscal:solucoes-consulta-sefaz-al`. O Judiciário alagoano:
-  `orbita-fiscal:jurisprudencia-tjal`.
+- O acórdão do CTE/TATE no mesmo processo (reexame necessário, recurso ordinário): `orbita:acordaos-cte-al`. O texto da norma:
+  `orbita:legislacao-tributaria-alagoas`. A orientação da Fazenda: `orbita:solucoes-consulta-sefaz-al`. O Judiciário alagoano:
+  `orbita:jurisprudencia-tjal`.

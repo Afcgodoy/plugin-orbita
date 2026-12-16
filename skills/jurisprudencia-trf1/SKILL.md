@@ -111,7 +111,7 @@ Jurisprudência não se lê sem data. Ao citar qualquer decisão desta base:
 2. **Desconfie do primeiro resultado.** Com texto a ordenação padrão é por relevância, não por data; e um mesmo
    processo pode ter vários julgados (embargos de declaração, agravo interno, juízo de retratação). Confira a classe:
    quem decide o mérito é a apelação ou o recurso próprio, não o agravo interlocutório.
-3. **Confira a tese vinculante** nas skills `orbita-fiscal:jurisprudencia-stf` e `orbita-fiscal:jurisprudencia-stj` antes de afirmar que a posição
+3. **Confira a tese vinculante** nas skills `orbita:jurisprudencia-stf` e `orbita:jurisprudencia-stj` antes de afirmar que a posição
    do tribunal é a atual.
 
 ## Hierarquia: onde esta decisão pesa

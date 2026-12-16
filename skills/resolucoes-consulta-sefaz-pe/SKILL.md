@@ -66,11 +66,11 @@ trazer uma resolução e um despacho: junte `ano` e, se preciso, `especie`). `an
 ## Como ler
 
 - **É a interpretação da Fazenda para o caso do consulente**, sob a norma da época (a consulta é regida pela Lei
-  10.654/1991; os despachos citam os arts. 57 e 60): confira o dispositivo em `orbita-fiscal:legislacao-tributaria-pernambuco` antes de
+  10.654/1991; os despachos citam os arts. 57 e 60): confira o dispositivo em `orbita:legislacao-tributaria-pernambuco` antes de
   aplicar a outro caso.
 - **O despacho de não acolhimento não responde à dúvida**: diz por que a consulta não foi conhecida (sem os dispositivos
   a interpretar, sem dúvida razoável, matéria já tratada).
-- **Até 2021 as consultas eram respondidas pelo Pleno do TATE**: estão em `orbita-fiscal:acordaos-tate-pe`, com `recurso="Consulta"`.
+- **Até 2021 as consultas eram respondidas pelo Pleno do TATE**: estão em `orbita:acordaos-tate-pe`, com `recurso="Consulta"`.
 - **Não vincula o TATE nem o Judiciário.**
 
 ## Limites
@@ -80,5 +80,5 @@ trazer uma resolução e um despacho: junte `ano` e, se preciso, `especie`). `an
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-pernambuco`. Como o TATE decidiu o mesmo tema (e as consultas
-  respondidas pelo Pleno até 2021): `orbita-fiscal:acordaos-tate-pe`. Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-pernambuco`. Como o TATE decidiu o mesmo tema (e as consultas
+  respondidas pelo Pleno até 2021): `orbita:acordaos-tate-pe`. Os convênios do CONFAZ: `orbita:legislacao-confaz`.

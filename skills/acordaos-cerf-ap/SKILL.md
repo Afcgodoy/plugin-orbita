@@ -40,7 +40,7 @@ POR ANO", 2011–2026); cada ficha traz o link do original (`url`).
 | Pelo recurso | `texto="nulidade", recurso="Recurso de Ofício"` |
 | Pelo desfecho | `texto="antecipacao", resultado="provido"` |
 | Pela espécie do lançamento | `pesquisar_ap(base="cerfap", especie="Notificação de Lançamento", ordem="recente")` |
-| Um processo (e a decisão da JUPAF em `orbita-fiscal:decisoes-jupaf-ap`) | `pesquisar_ap(base="cerfap", processo="0174822019-5")` |
+| Um processo (e a decisão da JUPAF em `orbita:decisoes-jupaf-ap`) | `pesquisar_ap(base="cerfap", processo="0174822019-5")` |
 | Um auto de infração | `pesquisar_ap(base="cerfap", auto="0634/2019-99")` |
 | Uma parte (o contribuinte) | `pesquisar_ap(base="cerfap", parte="Direcional Engenharia")` |
 | Um relator | `texto="icms", relator="Francisco Rocha"` |
@@ -92,7 +92,7 @@ primeiro; para ver todos os do número, use `pesquisar_ap(base="cerfap", numero=
 
 - **1ª instância — JUPAF** (Junta de Julgamento do Processo Administrativo Fiscal; Lei 400/1997, arts. 197 a 207):
   julga a impugnação do auto de infração ou da notificação de lançamento e declara a **ação fiscal** procedente,
-  parcialmente procedente, improcedente ou nula (`orbita-fiscal:decisoes-jupaf-ap`, de 2021 em diante; antes a JUPAF não publicava).
+  parcialmente procedente, improcedente ou nula (`orbita:decisoes-jupaf-ap`, de 2021 em diante; antes a JUPAF não publicava).
 - **2ª instância — CERF** (Conselho Estadual de Recursos Fiscais; arts. 208 a 220): julga o **recurso voluntário** do
   contribuinte (30 dias, art. 205) e o **recurso de ofício** da decisão contrária à Fazenda acima do valor de alçada
   (art. 206), às vezes em sessão plena ("DECISÃO: CERF-PLENO"), e também o recurso contra a resposta à consulta (art.
@@ -119,6 +119,6 @@ primeiro; para ver todos os do número, use `pesquisar_ap(base="cerfap", numero=
 
 ## Skills vizinhas
 
-- A decisão da JUPAF no mesmo processo: `orbita-fiscal:decisoes-jupaf-ap`. O texto da norma: `orbita-fiscal:legislacao-tributaria-amapa`. A
-  interpretação da SEFAZ em consulta: `orbita-fiscal:consultas-sefaz-ap`. A jurisprudência judicial: não há base do TJAP no Orbita; a
-  federal da região é `orbita-fiscal:jurisprudencia-trf1`, e a tese vinculante, `orbita-fiscal:jurisprudencia-stj` e `orbita-fiscal:jurisprudencia-stf`.
+- A decisão da JUPAF no mesmo processo: `orbita:decisoes-jupaf-ap`. O texto da norma: `orbita:legislacao-tributaria-amapa`. A
+  interpretação da SEFAZ em consulta: `orbita:consultas-sefaz-ap`. A jurisprudência judicial: não há base do TJAP no Orbita; a
+  federal da região é `orbita:jurisprudencia-trf1`, e a tese vinculante, `orbita:jurisprudencia-stj` e `orbita:jurisprudencia-stf`.

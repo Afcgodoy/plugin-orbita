@@ -70,7 +70,7 @@ auditor que assina) e quem **homologou** o parecer.
 ## Como ler
 
 - **O Parecer Consultivo é a interpretação da Fazenda para o caso do consulente** (a consulta do Decreto
-  29.803/2014), sob a norma da época: confira o dispositivo em `orbita-fiscal:legislacao-tributaria-sergipe` antes de aplicar a outro
+  29.803/2014), sob a norma da época: confira o dispositivo em `orbita:legislacao-tributaria-sergipe` antes de aplicar a outro
   caso. O **Parecer Normativo** orienta todos.
 - **Não vincula o Conselho de Contribuintes nem o Judiciário.**
 
@@ -82,5 +82,5 @@ auditor que assina) e quem **homologou** o parecer.
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-sergipe`. Como o Conselho de Contribuintes decidiu o mesmo
-  tema: `orbita-fiscal:acordaos-camaras-contrib-se` e `orbita-fiscal:acordaos-pleno-contrib-se`. Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-sergipe`. Como o Conselho de Contribuintes decidiu o mesmo
+  tema: `orbita:acordaos-camaras-contrib-se` e `orbita:acordaos-pleno-contrib-se`. Os convênios do CONFAZ: `orbita:legislacao-confaz`.

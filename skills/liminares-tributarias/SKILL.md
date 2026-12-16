@@ -132,7 +132,7 @@ Liminar não se lê sem data. Ao citar qualquer decisão desta base:
    mesmo processo que estejam na base.
 2. **Desconfie do primeiro resultado.** Com texto a ordenação padrão é por relevância (o documento em que os termos
    pesam mais vem primeiro, não o mais recente): `ordem="recente"` mostra o que se decide agora.
-3. **Confira a tese vinculante** em `orbita-fiscal:jurisprudencia-stf` e `orbita-fiscal:jurisprudencia-stj` (com `base="qualificados"`, os
+3. **Confira a tese vinculante** em `orbita:jurisprudencia-stf` e `orbita:jurisprudencia-stj` (com `base="qualificados"`, os
    precedentes qualificados) antes de afirmar que a posição dos tribunais é a atual: um precedente recém-fechado muda
    a taxa de deferimento em semanas.
 
@@ -140,7 +140,7 @@ Liminar não se lê sem data. Ao citar qualquer decisão desta base:
 
 - **Não é jurisprudência, é publicação.** O DJEN traz o texto que o tribunal publicou para intimar; não há ementa nem
   tese. Serve para ver COMO se está decidindo e com que argumento, não para citar precedente consolidado — para isso,
-  `orbita-fiscal:jurisprudencia-stf` e `orbita-fiscal:jurisprudencia-stj` (com `base="qualificados"`, os precedentes qualificados).
+  `orbita:jurisprudencia-stf` e `orbita:jurisprudencia-stj` (com `base="qualificados"`, os precedentes qualificados).
 - **STF não está aqui** (não publica no DJEN) e o **STJ quase não decide liminar** — a base é de instâncias
   ordinárias: TJs e TRFs.
 - **`desfecho` é inferido do dispositivo** (deferida, indeferida, parcial, ambíguo, sem verbo). Medido: 66,8% saem
@@ -150,9 +150,9 @@ Liminar não se lê sem data. Ao citar qualquer decisão desta base:
 - **A taxa de deferimento de um tema depende do tribunal e do precedente do momento.** Exemplo medido: DIFAL fora da
   base do PIS/COFINS sai a 80% no TRF3 e 17% no TRF6 — o TRF6 nega pelo periculum, não pelo fumus. Filtre por
   `tribunal` antes de concluir.
-- Tese vinculante e precedente: `orbita-fiscal:jurisprudencia-stf` e `orbita-fiscal:jurisprudencia-stj` (com `base="qualificados"`). Acórdãos do
-  2º grau por tribunal: `orbita-fiscal:jurisprudencia-trf6`, `orbita-fiscal:jurisprudencia-tjmg-tributario` e as demais skills de jurisprudência
-  dos TRFs e TJs. Legislação mineira (Lei 6.763, RICMS/2023): `orbita-fiscal:legislacao-tributaria-mineira`.
+- Tese vinculante e precedente: `orbita:jurisprudencia-stf` e `orbita:jurisprudencia-stj` (com `base="qualificados"`). Acórdãos do
+  2º grau por tribunal: `orbita:jurisprudencia-trf6`, `orbita:jurisprudencia-tjmg-tributario` e as demais skills de jurisprudência
+  dos TRFs e TJs. Legislação mineira (Lei 6.763, RICMS/2023): `orbita:legislacao-tributaria-mineira`.
 
 ## Especialidade: a regra específica manda
 

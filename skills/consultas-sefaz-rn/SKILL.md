@@ -68,7 +68,7 @@ recorta pela data da decisão ou da resposta. As Respostas à Consulta trazem ta
 ## Como ler
 
 - **É a interpretação da Fazenda para o caso do consulente**, sob a norma da época (o RICMS de 1997 até 06/11/2022;
-  depois, o Decreto 31.825/2022): confira o dispositivo em `orbita-fiscal:legislacao-tributaria-rio-grande-do-norte` antes de aplicar
+  depois, o Decreto 31.825/2022): confira o dispositivo em `orbita:legislacao-tributaria-rio-grande-do-norte` antes de aplicar
   a outro caso.
 - **Até 2017, a consulta era decidida pela COJUP**, com recurso de ofício ao Secretário: a decisão pode ter sido
   reformada. As de 2023 e 2024 são as respostas da SEFAZ, com a admissibilidade no cabeçalho.
@@ -82,5 +82,5 @@ recorta pela data da decisão ou da resposta. As Respostas à Consulta trazem ta
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-rio-grande-do-norte`. Como o CRF decidiu o mesmo tema:
-  `orbita-fiscal:acordaos-crf-rn`. Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-rio-grande-do-norte`. Como o CRF decidiu o mesmo tema:
+  `orbita:acordaos-crf-rn`. Os convênios do CONFAZ: `orbita:legislacao-confaz`.

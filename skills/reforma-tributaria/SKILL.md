@@ -152,4 +152,4 @@ dele. O `mais_recente` não serve para artigos (todos têm a data da norma): ign
 
 ## Skills vizinhas
 
-- As leis e os decretos federais em geral (CTN, PIS/Cofins, IPI...): `orbita-fiscal:legislacao-federal-planalto`. As demais normas da RFB: `orbita-fiscal:normas-receita-federal`. Os convênios e ajustes do CONFAZ sobre o ICMS: `orbita-fiscal:legislacao-confaz`. As Soluções de Consulta da RFB: `orbita-fiscal:solucoes-consulta-rfb`. A jurisprudência: `orbita-fiscal:jurisprudencia-stf`, `orbita-fiscal:jurisprudencia-stj`, `orbita-fiscal:jurisprudencia-carf`.
+- As leis e os decretos federais em geral (CTN, PIS/Cofins, IPI...): `orbita:legislacao-federal-planalto`. As demais normas da RFB: `orbita:normas-receita-federal`. Os convênios e ajustes do CONFAZ sobre o ICMS: `orbita:legislacao-confaz`. As Soluções de Consulta da RFB: `orbita:solucoes-consulta-rfb`. A jurisprudência: `orbita:jurisprudencia-stf`, `orbita:jurisprudencia-stj`, `orbita:jurisprudencia-carf`.

@@ -28,7 +28,7 @@ diga isso ao usuário — não responda de memória.
 A fonte é a **SEFAZ-AM** — o SILT, o Sistema Integrado de Legislação Tributária (sistemas.sefaz.am.gov.br/silt: a lista
 de cada tipo de norma, com a ementa e a publicação, e o texto do LeXML da SEFAZ, com a versão vigente, a multivigente e
 a original, o "Alterado por:" e a situação de cada norma); cada ficha traz o link do original (`url`). Convênios e
-protocolos do CONFAZ ficam fora (estão em `orbita-fiscal:legislacao-confaz`).
+protocolos do CONFAZ ficam fora (estão em `orbita:legislacao-confaz`).
 
 A base tem **duas camadas**, que se completam:
 
@@ -144,7 +144,7 @@ dois.
 - **Os incentivos da Zona Franca** estão na Lei 2.826/2003 (regulamento: Decreto 47.727/2023, que revogou quase todo o
   Decreto 23.994/2003) e são concedidos empresa a empresa por **decreto concessivo** (espécie própria, 4.023 atos),
   ouvido o CODAM (Decretos 14.168/1991 e 14.181/1991). Resoluções GSEFAZ e portarias detalham.
-- **Convênio do CONFAZ** autoriza; o benefício só vale no Amazonas depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale no Amazonas depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -153,8 +153,8 @@ dois.
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-crf-am` (CRF: Câmaras e Conselho Pleno) e `orbita-fiscal:decisoes-primeira-instancia-am`
-  (Auditoria Tributária); como a SEFAZ respondeu a consultas: `orbita-fiscal:consultas-sefaz-am`. Os convênios e protocolos que o
-  RICMS internaliza: `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006, o Decreto-Lei 288/1967 da
-  Zona Franca): `orbita-fiscal:legislacao-federal-planalto`. A jurisprudência judicial: `orbita-fiscal:jurisprudencia-tjam` (o TJ do Amazonas, outra
-  base) e `orbita-fiscal:jurisprudencia-trf1`.
+- Como o contencioso decidiu: `orbita:acordaos-crf-am` (CRF: Câmaras e Conselho Pleno) e `orbita:decisoes-primeira-instancia-am`
+  (Auditoria Tributária); como a SEFAZ respondeu a consultas: `orbita:consultas-sefaz-am`. Os convênios e protocolos que o
+  RICMS internaliza: `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006, o Decreto-Lei 288/1967 da
+  Zona Franca): `orbita:legislacao-federal-planalto`. A jurisprudência judicial: `orbita:jurisprudencia-tjam` (o TJ do Amazonas, outra
+  base) e `orbita:jurisprudencia-trf1`.

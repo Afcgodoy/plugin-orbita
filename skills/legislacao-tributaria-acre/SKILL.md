@@ -30,7 +30,7 @@ A fonte é a **SEFAZ-AC** — os posts das categorias Legislação e Resoluçõe
 e os assuntos das tags, e os arquivos da biblioteca de documentos que não têm post (entre eles o RICMS consolidado) — e o
 **Portal Legis** da Casa Civil (legis.ac.gov.br: as leis compiladas e a Constituição); cada ficha traz o link do
 original (`url`; o do PDF da biblioteca em `url_pdf`, quando há). A pasta "Legislação não tributária" fica fora; os
-convênios e protocolos do CONFAZ estão em `orbita-fiscal:legislacao-confaz`.
+convênios e protocolos do CONFAZ estão em `orbita:legislacao-confaz`.
 
 A base tem **duas camadas**, que se completam:
 
@@ -146,7 +146,7 @@ padrão 700) regulam o `trecho`. A data de consolidação (`consolidado_em`) é 
   que revogou os arts. 157 a 254 da LC 7/1982; o Decreto 462/1987, que regulava o processo antigo e é citado nos
   acórdãos até 2022, está na base como norma central — confira se o dispositivo não colide com a LC 413/2022. O TATE é a
   Lei 4.184/2023.
-- **Convênio do CONFAZ** autoriza; o benefício só vale no Acre depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale no Acre depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -161,6 +161,6 @@ padrão 700) regulam o `trecho`. A data de consolidação (`consolidado_em`) é 
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-tate-ac` (o TATE e o antigo CONCEA). Os convênios e protocolos que o RICMS
-  internaliza: `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita-fiscal:legislacao-federal-planalto`.
-  A jurisprudência judicial: `orbita-fiscal:jurisprudencia-tjac` e `orbita-fiscal:jurisprudencia-trf1`.
+- Como o contencioso decidiu: `orbita:acordaos-tate-ac` (o TATE e o antigo CONCEA). Os convênios e protocolos que o RICMS
+  internaliza: `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`.
+  A jurisprudência judicial: `orbita:jurisprudencia-tjac` e `orbita:jurisprudencia-trf1`.

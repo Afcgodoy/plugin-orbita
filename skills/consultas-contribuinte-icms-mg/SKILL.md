@@ -22,9 +22,9 @@ resposta oficial da fazenda mineira a uma dúvida de um contribuinte sobre a leg
 conectar o Orbita em **Configurações › Conectores › Orbita › Conectar** (entra com a conta do Orbita). Se responderem
 que o acesso foi negado ou que a assinatura não está ativa, diga isso ao usuário — não responda de memória.
 
-Bases complementares: o **texto da norma** está em `orbita-fiscal:legislacao-tributaria-mineira`; a **jurisprudência
-administrativa** do Conselho de Contribuintes em `orbita-fiscal:acordaos-ccmg`; os convênios que autorizam os benefícios em
-`orbita-fiscal:legislacao-confaz`.
+Bases complementares: o **texto da norma** está em `orbita:legislacao-tributaria-mineira`; a **jurisprudência
+administrativa** do Conselho de Contribuintes em `orbita:acordaos-ccmg`; os convênios que autorizam os benefícios em
+`orbita:legislacao-confaz`.
 
 ## Como pesquisar
 
@@ -107,7 +107,7 @@ individualizam a consulta de referência e as `posteriores`, da mais recente par
 - A ementa e a resposta são a posição oficial; o resumo é triagem, não citação.
 - Com várias consultas, aponte convergências e mudanças de entendimento ao longo dos anos.
 - Deixe claro que é a interpretação da SEF/MG à época, possivelmente superada por norma posterior; recomende conferir o
-  inteiro teor e a legislação vigente (`orbita-fiscal:legislacao-tributaria-mineira`). Isto não substitui aconselhamento jurídico.
+  inteiro teor e a legislação vigente (`orbita:legislacao-tributaria-mineira`). Isto não substitui aconselhamento jurídico.
 
 ## Limites
 

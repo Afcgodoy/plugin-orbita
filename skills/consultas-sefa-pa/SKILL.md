@@ -79,7 +79,7 @@ de citar. Para uma só, escreva o tipo (`documento="Parecer Técnico 12/2023"`, 
 
 - **A Solução de Consulta é a interpretação da Fazenda do Pará para o caso do consulente** (Lei 6.182/1998, arts. 54 a
   58; Decreto 428/2019): responde a quem consultou e só a ele, enquanto vigente a norma interpretada. Vale sob a norma da
-  época: confira o dispositivo em `orbita-fiscal:legislacao-tributaria-para` antes de aplicar a outro caso.
+  época: confira o dispositivo em `orbita:legislacao-tributaria-para` antes de aplicar a outro caso.
 - **A Declaração de Ineficácia recusa a consulta** que não atende os requisitos (pedido genérico, fato não concreto,
   matéria já expressa na lei), muitas vezes indicando a legislação aplicável: leia o texto antes de tratá-la como
   resposta.
@@ -95,5 +95,5 @@ de citar. Para uma só, escreva o tipo (`documento="Parecer Técnico 12/2023"`, 
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-para`. Como o TARF decidiu o mesmo tema: `orbita-fiscal:acordaos-tarf-pa`.
-  Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-para`. Como o TARF decidiu o mesmo tema: `orbita:acordaos-tarf-pa`.
+  Os convênios do CONFAZ: `orbita:legislacao-confaz`.

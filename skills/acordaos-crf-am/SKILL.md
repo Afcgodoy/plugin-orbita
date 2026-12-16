@@ -42,7 +42,7 @@ ficha traz o link do original (`url`).
 | Pelo recurso | `texto="nulidade", recurso="Revisão de ofício"` |
 | Pelo resultado do recurso | `texto="antecipado", resultado="provido"` |
 | Pelo desfecho do AINF | `pesquisar_am(base="crfam", lancamento="nulo", ordem="recente")` |
-| Um processo (e a decisão da Auditoria em `orbita-fiscal:decisoes-primeira-instancia-am`) | `pesquisar_am(base="crfam", processo="16576/99")` |
+| Um processo (e a decisão da Auditoria em `orbita:decisoes-primeira-instancia-am`) | `pesquisar_am(base="crfam", processo="16576/99")` |
 | Um AINF | `pesquisar_am(base="crfam", auto="088.941-5")` |
 | Um interessado | `pesquisar_am(base="crfam", parte="Mercantil Nova Era")` |
 | Um relator | `texto="decadencia", relator="Eva Simone"` |
@@ -96,7 +96,7 @@ recorre: para achar uma empresa, tente `parte` e `recorrente`.
 
 ## A escala do contencioso amazonense
 
-- **1ª instância** (`orbita-fiscal:decisoes-primeira-instancia-am`): o julgador singular da Auditoria Tributária e, de 2026 em diante,
+- **1ª instância** (`orbita:decisoes-primeira-instancia-am`): o julgador singular da Auditoria Tributária e, de 2026 em diante,
   as Turmas de Julgamento decidem a impugnação do AINF e o pedido de restituição (LC 19/1997 e RPTA, Decreto
   4.564/1979). O DOE-SEFAZ publica só a ementa.
 - **Câmaras de Julgamento do CRF** (esta base): o **recurso de ofício** da decisão contrária à Fazenda, o **recurso
@@ -104,7 +104,7 @@ recorre: para achar uma empresa, tente `parte` e `recorrente`.
 - **Conselho Pleno** (também nesta base, `orgao="Conselho Pleno"`): o **recurso de revista** (divergência), o
   **extraordinário** e o **pedido de reconsideração**. **Antes de citar, procure o mesmo processo nas duas instâncias**
   (`processo=`, ou `obter_am` com o processo ou o AINF, que liga a decisão da Auditoria ao acórdão da Câmara e do Pleno).
-- **Não vincula o Judiciário** (`orbita-fiscal:jurisprudencia-tjam`).
+- **Não vincula o Judiciário** (`orbita:jurisprudencia-tjam`).
 
 ## Limites
 
@@ -119,6 +119,6 @@ recorre: para achar uma empresa, tente `parte` e `recorrente`.
 
 ## Skills vizinhas
 
-- A decisão de 1ª instância do mesmo processo: `orbita-fiscal:decisoes-primeira-instancia-am`. O texto da norma:
-  `orbita-fiscal:legislacao-tributaria-amazonas`. A interpretação da SEFAZ em consulta: `orbita-fiscal:consultas-sefaz-am`. Como o Judiciário
-  decidiu depois: `orbita-fiscal:jurisprudencia-tjam` (o TJ do Amazonas). A legislação federal: `orbita-fiscal:legislacao-federal-planalto`.
+- A decisão de 1ª instância do mesmo processo: `orbita:decisoes-primeira-instancia-am`. O texto da norma:
+  `orbita:legislacao-tributaria-amazonas`. A interpretação da SEFAZ em consulta: `orbita:consultas-sefaz-am`. Como o Judiciário
+  decidiu depois: `orbita:jurisprudencia-tjam` (o TJ do Amazonas). A legislação federal: `orbita:legislacao-federal-planalto`.

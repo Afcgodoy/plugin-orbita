@@ -37,7 +37,7 @@ A fonte é a **SEFAZ-AP**: os PDFs da pasta pública das decisões da JUPAF no S
 | Excluir termo | `texto="multa", sem=["decadencia"]` |
 | Um período | `texto="decadencia", ano="2024-2026"` |
 | Pelo resultado da ação fiscal | `texto="antecipacao", resultado="improcedente"` |
-| Um processo (e o acórdão do CERF em `orbita-fiscal:acordaos-cerf-ap`) | `pesquisar_ap(base="jupafap", processo="0174822019-5")` |
+| Um processo (e o acórdão do CERF em `orbita:acordaos-cerf-ap`) | `pesquisar_ap(base="jupafap", processo="0174822019-5")` |
 | Um auto de infração | `pesquisar_ap(base="jupafap", auto="0634/2019-99")` |
 | Um autuado | `pesquisar_ap(base="jupafap", parte="Direcional Engenharia")` |
 | Um relator | `texto="icms", relator="Maria Nilma"` |
@@ -88,7 +88,7 @@ primeira; para ver todas as do número, use `pesquisar_ap(base="jupafap", numero
 - **2ª instância — CERF** (Conselho Estadual de Recursos Fiscais; arts. 208 a 220): julga o **recurso voluntário** do
   contribuinte (30 dias, art. 205) e o **recurso de ofício** da decisão contrária à Fazenda acima do valor de alçada
   (art. 206), às vezes em sessão plena ("DECISÃO: CERF-PLENO"), e também o recurso contra a resposta à consulta (art.
-  234). O acórdão diz se a decisão da JUPAF foi mantida, reformada ou anulada (`orbita-fiscal:acordaos-cerf-ap`).
+  234). O acórdão diz se a decisão da JUPAF foi mantida, reformada ou anulada (`orbita:acordaos-cerf-ap`).
 - **O mesmo processo liga as duas**: `processo` (os acórdãos do Diário Oficial, de 2023 em diante, escrevem o número
   sem o prefixo 28730: busque pelo núcleo, `"0174822019-5"`, que acha as duas formas) ou `auto` (o CERF escreve o auto
   curto, `0634/2019-99`; a JUPAF, inteiro, `10900000.11.00000634/2019-99`: busque pelo final). Não vincula o
@@ -106,4 +106,4 @@ primeira; para ver todas as do número, use `pesquisar_ap(base="jupafap", numero
 
 ## Skills vizinhas
 
-- O acórdão do CERF no mesmo processo: `orbita-fiscal:acordaos-cerf-ap`. O texto da norma: `orbita-fiscal:legislacao-tributaria-amapa`.
+- O acórdão do CERF no mesmo processo: `orbita:acordaos-cerf-ap`. O texto da norma: `orbita:legislacao-tributaria-amapa`.

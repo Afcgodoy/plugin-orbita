@@ -78,8 +78,8 @@ antes do "É o parecer"). Leia a resposta inteira antes de citar: ela costuma re
 ## Onde este parecer pesa
 
 - **É a interpretação da Fazenda para o caso do consulente**, sob a norma da época: orienta, mas a legislação pode ter
-  mudado depois — confira o dispositivo em `orbita-fiscal:legislacao-tributaria-alagoas`.
-- **Não vincula o Judiciário nem o contencioso**: o CTE/TATE pode decidir de outro modo (`orbita-fiscal:acordaos-cte-al`), e decisão
+  mudado depois — confira o dispositivo em `orbita:legislacao-tributaria-alagoas`.
+- **Não vincula o Judiciário nem o contencioso**: o CTE/TATE pode decidir de outro modo (`orbita:acordaos-cte-al`), e decisão
   posterior do STF ou do STJ supera o parecer (ITCD sobre PGBL/VGBL, por exemplo).
 - **Um parecer posterior pode anular, rever ou ratificar o anterior.** A ficha avisa quando a base tem o posterior
   (**⚠ anulado pelo Parecer GTR 43/2026**; o carimbo "PARECER NULO" no alto do documento também). Antes de citar um
@@ -100,5 +100,5 @@ antes do "É o parecer"). Leia a resposta inteira antes de citar: ela costuma re
 
 ## Skills vizinhas
 
-- O texto da norma: `orbita-fiscal:legislacao-tributaria-alagoas`. Como o contencioso decidiu o tema: `orbita-fiscal:acordaos-cte-al` e
-  `orbita-fiscal:decisoes-primeira-instancia-al`. Convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma: `orbita:legislacao-tributaria-alagoas`. Como o contencioso decidiu o tema: `orbita:acordaos-cte-al` e
+  `orbita:decisoes-primeira-instancia-al`. Convênios do CONFAZ: `orbita:legislacao-confaz`.

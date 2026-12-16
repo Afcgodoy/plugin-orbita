@@ -157,8 +157,8 @@ devolvido diz cada uma dessas quatro coisas quando elas existem.
 - **Decisão administrativa, não judicial.** Quando favorável ao contribuinte é definitiva para a Fazenda; quando
   contrária, o contribuinte pode levá-la ao Judiciário (art. 5º, XXXV, da Constituição; art. 38 da Lei 6.830/1980). E
   a tese pode ter sido derrubada por precedente vinculante posterior do STF ou do STJ, caso em que o CARF é obrigado a
-  segui-lo (art. 62 do RICARF). Antes de apresentar a tese do acórdão como boa, confira `orbita-fiscal:jurisprudencia-stf` e
-  `orbita-fiscal:jurisprudencia-stj`.
+  segui-lo (art. 62 do RICARF). Antes de apresentar a tese do acórdão como boa, confira `orbita:jurisprudencia-stf` e
+  `orbita:jurisprudencia-stj`.
 
 ## Regras de uso
 
@@ -178,7 +178,7 @@ devolvido diz cada uma dessas quatro coisas quando elas existem.
 9. **Registre o critério de desempate com o regime.** "Voto de qualidade" sem a data não informa.
 10. **Não cite acórdão desconstituído como decisão final.** Quando `revisao_posterior` avisar que o mesmo processo foi
     rejulgado, leia o posterior antes de citar.
-11. **Decisão administrativa não encerra a discussão judicial** — confira `orbita-fiscal:jurisprudencia-stf` e `orbita-fiscal:jurisprudencia-stj`.
+11. **Decisão administrativa não encerra a discussão judicial** — confira `orbita:jurisprudencia-stf` e `orbita:jurisprudencia-stj`.
 12. **Norma em transição.** Em PIS/Cofins, diga que o regime está em extinção pela EC 132/2023 e substituído pela CBS
     da LC 214/2025.
 
@@ -212,11 +212,11 @@ novo que casou com todas as palavras e onde ele está; a `cauda` lista os candid
 
 Esta base é **exclusivamente federal e exclusivamente jurisprudencial**.
 
-- **ICMS estadual** não está aqui: Minas Gerais tem a base do CC/MG (`orbita-fiscal:acordaos-ccmg`); São Paulo, o TIT-SP
-  (`orbita-fiscal:jurisprudencia-tit-sp`) e as Respostas de Consulta da SEFAZ-SP (`orbita-fiscal:respostas-consulta-sefaz-sp`).
-- **Legislação federal** (`orbita-fiscal:legislacao-federal-planalto`, `orbita-fiscal:normas-receita-federal`) e **Soluções de Consulta da RFB**
-  (`orbita-fiscal:solucoes-consulta-rfb`) têm bases próprias. Elas dizem o que a norma manda e como a Receita a lê; esta diz como o
+- **ICMS estadual** não está aqui: Minas Gerais tem a base do CC/MG (`orbita:acordaos-ccmg`); São Paulo, o TIT-SP
+  (`orbita:jurisprudencia-tit-sp`) e as Respostas de Consulta da SEFAZ-SP (`orbita:respostas-consulta-sefaz-sp`).
+- **Legislação federal** (`orbita:legislacao-federal-planalto`, `orbita:normas-receita-federal`) e **Soluções de Consulta da RFB**
+  (`orbita:solucoes-consulta-rfb`) têm bases próprias. Elas dizem o que a norma manda e como a Receita a lê; esta diz como o
   tribunal aplicou.
-- **Jurisprudência judicial** sobre os mesmos tributos está em `orbita-fiscal:jurisprudencia-stf`, `orbita-fiscal:jurisprudencia-stj` e
-  `orbita-fiscal:jurisprudencia-trf1` a `orbita-fiscal:jurisprudencia-trf6`. O CARF é obrigado a seguir o precedente vinculante (art. 62 do
+- **Jurisprudência judicial** sobre os mesmos tributos está em `orbita:jurisprudencia-stf`, `orbita:jurisprudencia-stj` e
+  `orbita:jurisprudencia-trf1` a `orbita:jurisprudencia-trf6`. O CARF é obrigado a seguir o precedente vinculante (art. 62 do
   RICARF).

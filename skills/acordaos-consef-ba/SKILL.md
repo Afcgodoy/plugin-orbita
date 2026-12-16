@@ -124,11 +124,11 @@ com a nota de agrupamento.
   aprova as **súmulas** do CONSEF, que pesam mais que o acórdão isolado (12 súmulas nesta base).
 - As Juntas são sete (a **7ª JJF** julgou notificações fiscais em 2024 e 2025); a **3ª Câmara** (`-13/`) existiu de
   2012 a 2014.
-- Confira os prazos e as alçadas no RPAF em vigor (`orbita-fiscal:legislacao-tributaria-bahia`:
+- Confira os prazos e as alçadas no RPAF em vigor (`orbita:legislacao-tributaria-bahia`:
   `referencia_legislacao_ba(nome="Decreto-7629-1999-RPAF", artigo="169")`).
 - **Antes de citar a decisão de Junta, procure o acórdão de Câmara do mesmo auto**
   (`obter_ba(base="consefba", documento="<número do auto>")`): ela pode ter sido reformada.
-- **Não vincula o Judiciário.** O contribuinte vencido pode ir a juízo (`orbita-fiscal:jurisprudencia-tjba`).
+- **Não vincula o Judiciário.** O contribuinte vencido pode ir a juízo (`orbita:jurisprudencia-tjba`).
 
 ## Cronologia: a data decide
 
@@ -153,5 +153,5 @@ com a nota de agrupamento.
 
 ## Skills vizinhas
 
-- O texto da norma: `orbita-fiscal:legislacao-tributaria-bahia`. A interpretação da Fazenda: `orbita-fiscal:pareceres-sefaz-ba`. O Judiciário
-  baiano: `orbita-fiscal:jurisprudencia-tjba`.
+- O texto da norma: `orbita:legislacao-tributaria-bahia`. A interpretação da Fazenda: `orbita:pareceres-sefaz-ba`. O Judiciário
+  baiano: `orbita:jurisprudencia-tjba`.

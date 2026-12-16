@@ -31,7 +31,7 @@ normativas, a Constituição, as normas recentes e as pastas temáticas, como PM
 normas centrais pelos textos consolidados da SEFAZ-RR; e a legislação específica do contencioso, na árvore
 `acervo-contencioso`), PDF ou Word; cada ficha traz o link do original (`url`). O site não dá data nem metadado: a
 espécie, o número e a data vêm do título do texto ou do nome do arquivo. A legislação federal e a cópia das normas do
-CONFAZ ficam fora (os convênios e protocolos estão em `orbita-fiscal:legislacao-confaz`).
+CONFAZ ficam fora (os convênios e protocolos estão em `orbita:legislacao-confaz`).
 
 A base tem **duas camadas**, que se completam:
 
@@ -142,7 +142,7 @@ limita quantas). Sem `artigo` nem `trecho` vem o texto inteiro — grande: prefi
   (Decreto 1.083-E/1995); **o ITCD não tem**: vale a própria Lei 59/1993. Cite a lei quando a regra estiver nela.
 - **O processo administrativo tributário** (impugnação, recursos ao CRF, restituição, consulta) está na Lei 72/1994 e
   no Decreto 856-E/1994; o Regimento Interno do CRF, no Decreto 878-E/1994.
-- **Convênio do CONFAZ** autoriza; o benefício só vale em Roraima depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale em Roraima depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -156,7 +156,7 @@ limita quantas). Sem `artigo` nem `trecho` vem o texto inteiro — grande: prefi
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-crf-rr` (CRF: Câmara de Julgamento) e `orbita-fiscal:decisoes-primeira-instancia-rr` (DPAF:
-  1ª instância); como a SEFAZ respondeu a consultas: `orbita-fiscal:consultas-sefaz-rr`. Os convênios e protocolos que o RICMS
-  internaliza: `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita-fiscal:legislacao-federal-planalto`.
-  A jurisprudência judicial: `orbita-fiscal:jurisprudencia-trf1` (não há base do TJ de Roraima).
+- Como o contencioso decidiu: `orbita:acordaos-crf-rr` (CRF: Câmara de Julgamento) e `orbita:decisoes-primeira-instancia-rr` (DPAF:
+  1ª instância); como a SEFAZ respondeu a consultas: `orbita:consultas-sefaz-rr`. Os convênios e protocolos que o RICMS
+  internaliza: `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`.
+  A jurisprudência judicial: `orbita:jurisprudencia-trf1` (não há base do TJ de Roraima).

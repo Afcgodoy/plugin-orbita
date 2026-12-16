@@ -1,15 +1,15 @@
 {
-  "name": "plugin-orbita-fiscal",
-  "description": "Pesquisa tributária no Claude, com fonte: CARF e contencioso administrativo dos estados (TIT-SP, CCMG, CONSEF-BA e outros), Soluções de Consulta da Receita e consultas das Fazendas estaduais, pareceres da PGFN, normas da Receita, CONFAZ e legislação tributária estadual, jurisprudência tributária do STF, do STJ, dos TRFs e dos TJs, e liminares tributárias. Os dados vêm do conector Orbita, com login e assinatura.",
+  "name": "plugin-orbita",
+  "description": "Pesquisa tributária e jurídica no Claude, com fonte: jurisprudência do STF, do STJ, dos TRFs e dos TJs (o TJMG cível por área), CARF e contencioso administrativo dos estados, Soluções de Consulta da Receita e consultas das Fazendas estaduais, pareceres da PGFN, normas da Receita, Reforma Tributária, CONFAZ, legislação federal e estadual, liminares tributárias e controle externo (TCU e TCE-MG). Os dados vêm do conector Orbita, com login e assinatura.",
   "owner": {
     "name": "Orbita"
   },
   "plugins": [
     {
-      "name": "orbita-fiscal",
+      "name": "orbita",
       "source": "./",
-      "description": "Pesquisa tributária no Claude, com fonte: CARF e contencioso administrativo dos estados (TIT-SP, CCMG, CONSEF-BA e outros), Soluções de Consulta da Receita e consultas das Fazendas estaduais, pareceres da PGFN, normas da Receita, CONFAZ e legislação tributária estadual, jurisprudência tributária do STF, do STJ, dos TRFs e dos TJs, e liminares tributárias. Os dados vêm do conector Orbita, com login e assinatura.",
-      "version": "2.2.0"
+      "description": "Pesquisa tributária e jurídica no Claude, com fonte: jurisprudência do STF, do STJ, dos TRFs e dos TJs (o TJMG cível por área), CARF e contencioso administrativo dos estados, Soluções de Consulta da Receita e consultas das Fazendas estaduais, pareceres da PGFN, normas da Receita, Reforma Tributária, CONFAZ, legislação federal e estadual, liminares tributárias e controle externo (TCU e TCE-MG). Os dados vêm do conector Orbita, com login e assinatura.",
+      "version": "3.0.0"
     }
   ]
 }

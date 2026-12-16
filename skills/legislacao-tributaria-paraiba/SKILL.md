@@ -26,7 +26,7 @@ diga isso ao usuário — não responda de memória.
 A fonte é a **SEFAZ-PB** — os atos que o site publica em Legislação (www.sefaz.pb.gov.br/legislacao: a Lei
 6.379/1996, o RICMS e os Anexos, decretos, leis, portarias, medidas provisórias, instruções normativas; o texto do
 próprio site ou o PDF anexo) — e, na Constituição, a **Assembleia Legislativa** (al.pb.leg.br); cada ficha traz o link
-do original (`url`). Convênios, protocolos e atos COTEPE ficam fora (estão em `orbita-fiscal:legislacao-confaz`).
+do original (`url`). Convênios, protocolos e atos COTEPE ficam fora (estão em `orbita:legislacao-confaz`).
 
 A base tem **duas camadas**, que se completam:
 
@@ -130,7 +130,7 @@ ajustam o recorte.
   detalham e alteram. O ITCD está na Lei 5.123/1989, o IPVA na Lei 11.007/2017 (regulamentada pelo Decreto 37.814/2017)
   e as taxas na Lei 5.127/1989. Cite a lei quando a regra estiver nela.
 - **O processo administrativo tributário** (impugnação, recursos ao CRF, prazos) está na Lei 10.094/2013 (PAT).
-- **Convênio do CONFAZ** autoriza; o benefício só vale na Paraíba depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale na Paraíba depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -142,6 +142,6 @@ ajustam o recorte.
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-crf-pb`. Os convênios e protocolos que o RICMS internaliza: `orbita-fiscal:legislacao-confaz`.
-  A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita-fiscal:legislacao-federal-planalto`. A jurisprudência federal da
-  região: `orbita-fiscal:jurisprudencia-trf5`.
+- Como o contencioso decidiu: `orbita:acordaos-crf-pb`. Os convênios e protocolos que o RICMS internaliza: `orbita:legislacao-confaz`.
+  A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`. A jurisprudência federal da
+  região: `orbita:jurisprudencia-trf5`.

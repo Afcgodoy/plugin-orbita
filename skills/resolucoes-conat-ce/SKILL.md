@@ -106,11 +106,11 @@ quando for decisivo. A ficha traz também o **processo**, o **auto**, o **contri
 - **Câmara Superior**: o **recurso extraordinário** contra a resolução de Câmara que divergiu de outra (ou da própria
   Câmara Superior), e a proposição das **súmulas** (14 nesta base), que vinculam os órgãos de julgamento.
 - O processo rege-se pela Lei 18.185/2022 e pelo RPAT (Decreto 35.010/2022); antes, pela Lei 15.614/2014 e pela Lei
-  12.732/1997 — confira prazos e alçadas em `orbita-fiscal:legislacao-tributaria-ceara` (`referencia_legislacao_ce(nome="RPAT",
+  12.732/1997 — confira prazos e alçadas em `orbita:legislacao-tributaria-ceara` (`referencia_legislacao_ce(nome="RPAT",
   trecho="prazo")`).
 - **Antes de citar a resolução de Câmara, procure a da Câmara Superior do mesmo processo**
   (`obter_ce(base="conatce", documento="<número do processo>")`).
-- **Não vincula o Judiciário.** O contribuinte vencido pode ir a juízo (`orbita-fiscal:jurisprudencia-tjce`).
+- **Não vincula o Judiciário.** O contribuinte vencido pode ir a juízo (`orbita:jurisprudencia-tjce`).
 
 ## Cronologia: a data decide
 
@@ -134,5 +134,5 @@ quando for decisivo. A ficha traz também o **processo**, o **auto**, o **contri
 
 ## Skills vizinhas
 
-- O texto da norma: `orbita-fiscal:legislacao-tributaria-ceara`. A interpretação da SEFAZ em consulta: `orbita-fiscal:pareceres-sefaz-ce`. O
-  Judiciário cearense: `orbita-fiscal:jurisprudencia-tjce`. A legislação federal: `orbita-fiscal:legislacao-federal-planalto`.
+- O texto da norma: `orbita:legislacao-tributaria-ceara`. A interpretação da SEFAZ em consulta: `orbita:pareceres-sefaz-ce`. O
+  Judiciário cearense: `orbita:jurisprudencia-tjce`. A legislação federal: `orbita:legislacao-federal-planalto`.

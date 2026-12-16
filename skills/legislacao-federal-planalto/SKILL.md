@@ -164,7 +164,7 @@ O que essa ordem decide na prática, em matéria tributária:
 - **Decreto regulamenta, não institui.** RIR, RIPI e Regulamento Aduaneiro consolidam o que a lei já disse; ao
   citá-los, aponte também a lei de origem.
 - **Convênio do CONFAZ** condiciona benefício de ICMS (LC 24/1975): sem ele o benefício estadual é inválido, ainda que
-  previsto em lei estadual. O texto dos convênios está em `orbita-fiscal:legislacao-confaz`.
+  previsto em lei estadual. O texto dos convênios está em `orbita:legislacao-confaz`.
 - **Medida provisória** não pode tratar de matéria reservada a lei complementar.
 
 O catálogo permite ver a hierarquia direto: `especie="lei_complementar"`, `especie="emenda_constitucional"`,
@@ -204,5 +204,5 @@ responde pela lei do tributo.
   quando a norma é alterada depois. Para norma alterada recentemente, confira o endereço oficial.
 - **A situação vem do Planalto**, que é a fonte oficial, mas não é registro de vigência: ver **Cronologia**.
 - **Não cobre** legislação estadual e municipal (use as skills de legislação estadual, como
-  `orbita-fiscal:legislacao-tributaria-mineira`), atos infralegais da Receita (IN, portaria, ADI — em `orbita-fiscal:normas-receita-federal`) nem
+  `orbita:legislacao-tributaria-mineira`), atos infralegais da Receita (IN, portaria, ADI — em `orbita:normas-receita-federal`) nem
   jurisprudência.

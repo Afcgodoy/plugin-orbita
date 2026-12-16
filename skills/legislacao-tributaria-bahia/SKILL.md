@@ -240,6 +240,6 @@ artigo="202")` mostra a faixa.
 
 ## Skills vizinhas
 
-- A interpretação da Fazenda: `orbita-fiscal:pareceres-sefaz-ba`. Como o contencioso decidiu: `orbita-fiscal:acordaos-consef-ba`. Os convênios e
-  protocolos que o RICMS/BA internaliza: `orbita-fiscal:legislacao-confaz`. A jurisprudência judicial: `orbita-fiscal:jurisprudencia-tjba` e
-  `orbita-fiscal:jurisprudencia-trf1`.
+- A interpretação da Fazenda: `orbita:pareceres-sefaz-ba`. Como o contencioso decidiu: `orbita:acordaos-consef-ba`. Os convênios e
+  protocolos que o RICMS/BA internaliza: `orbita:legislacao-confaz`. A jurisprudência judicial: `orbita:jurisprudencia-tjba` e
+  `orbita:jurisprudencia-trf1`.

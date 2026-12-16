@@ -75,7 +75,7 @@ número (`Sentença CAT/TO nº 021/2026`) e as sem processo legível, o nome do 
 
 - **É a 1ª instância** do contencioso tocantinense (Lei 1.288/2001): o julgador do CAT decide a impugnação do auto de
   infração. Da sentença contrária à Fazenda cabe **reexame necessário** e da do contribuinte vencido, **recurso
-  voluntário** ao COCRE (`orbita-fiscal:acordaos-cocre-to`). **Antes de citar, procure o mesmo auto lá**
+  voluntário** ao COCRE (`orbita:acordaos-cocre-to`). **Antes de citar, procure o mesmo auto lá**
   (`pesquisar_to(base="cocreto", auto="...")`).
 - **O resultado é lido da decisão**: confira no texto quando for decisivo. Não vincula o COCRE nem o Judiciário.
 
@@ -89,5 +89,5 @@ número (`Sentença CAT/TO nº 021/2026`) e as sem processo legível, o nome do 
 
 ## Skills vizinhas
 
-- O acórdão do COCRE no mesmo auto (o reexame necessário ou o recurso voluntário): `orbita-fiscal:acordaos-cocre-to`. O texto da
-  norma: `orbita-fiscal:legislacao-tributaria-tocantins`.
+- O acórdão do COCRE no mesmo auto (o reexame necessário ou o recurso voluntário): `orbita:acordaos-cocre-to`. O texto da
+  norma: `orbita:legislacao-tributaria-tocantins`.

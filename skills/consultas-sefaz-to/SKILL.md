@@ -93,7 +93,7 @@ o processo, que traz todos os documentos dele.
 
 - **É a interpretação da Fazenda do Tocantins para o caso do consulente** (Lei 1.288/2001, arts. 74 e seguintes;
   Decreto 3.088/2007): a Diretoria de Tributação responde; não é norma. **Vale sob a norma da época**: muitas citam o
-  RICMS e leis já alterados — confira o dispositivo em `orbita-fiscal:legislacao-tributaria-tocantins` antes de aplicar.
+  RICMS e leis já alterados — confira o dispositivo em `orbita:legislacao-tributaria-tocantins` antes de aplicar.
 - **Não vincula o COCRE nem o Judiciário.**
 
 ## Limites
@@ -110,6 +110,6 @@ o processo, que traz todos os documentos dele.
 
 ## Skills vizinhas
 
-- O texto da norma (confira o dispositivo vigente antes de aplicar a resposta): `orbita-fiscal:legislacao-tributaria-tocantins`. Como
-  o contencioso decidiu: `orbita-fiscal:acordaos-cocre-to` (COCRE) e `orbita-fiscal:decisoes-primeira-instancia-to`. Os convênios do CONFAZ:
-  `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (confira o dispositivo vigente antes de aplicar a resposta): `orbita:legislacao-tributaria-tocantins`. Como
+  o contencioso decidiu: `orbita:acordaos-cocre-to` (COCRE) e `orbita:decisoes-primeira-instancia-to`. Os convênios do CONFAZ:
+  `orbita:legislacao-confaz`.

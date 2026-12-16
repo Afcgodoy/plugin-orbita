@@ -34,10 +34,10 @@ de correlação, a última carga e as ressalvas.
 
 Esta base é o **texto da norma** (o que a lei/decreto diz). Ela é complementar a outras bases e não as substitui:
 
-- Como a SEF-MG interpreta um tema → `orbita-fiscal:consultas-contribuinte-icms-mg`.
-- Como o Conselho de Contribuintes decidiu (jurisprudência administrativa) → `orbita-fiscal:acordaos-ccmg`.
-- Convênios e protocolos do CONFAZ que autorizam os benefícios → `orbita-fiscal:legislacao-confaz`.
-- Reforma tributária (IBS/CBS/IS: EC 132/2023 e LC 214/2025) → `orbita-fiscal:legislacao-federal-planalto`.
+- Como a SEF-MG interpreta um tema → `orbita:consultas-contribuinte-icms-mg`.
+- Como o Conselho de Contribuintes decidiu (jurisprudência administrativa) → `orbita:acordaos-ccmg`.
+- Convênios e protocolos do CONFAZ que autorizam os benefícios → `orbita:legislacao-confaz`.
+- Reforma tributária (IBS/CBS/IS: EC 132/2023 e LC 214/2025) → `orbita:legislacao-federal-planalto`.
 - Escrituração na EFD/SPED Fiscal: fora desta base.
 
 ## Como pesquisar
@@ -366,7 +366,7 @@ hoje — é correlação oficial, não dedução, e o texto vigente deve ser con
 - **NCM:** no acervo pesquisável o código aparece por **posição de 4 dígitos** (`8703`, `2101`), não no código completo
   de 8 (`0203.11.00`). Para item de anexo por NCM completo, use as normas centrais
   (`referencia_legislacao_mg(nome=<anexo>, trecho=<NCM>)`) — os anexos do RICMS/2023 trazem as tabelas — ou a base
-  `orbita-fiscal:consultas-contribuinte-icms-mg`, onde o NCM completo aparece.
+  `orbita:consultas-contribuinte-icms-mg`, onde o NCM completo aparece.
 - A **Constituição Estadual de 1989** está apenas nas normas centrais, não no acervo pesquisável — leia-a com
   `referencia_legislacao_mg(nome="Constituicao-Estadual-MG-1989", artigo="144")` (ou `trecho`), não pela busca.
 - As páginas de índice do portal (listas por ano, sumários, índices cronológicos, "novidades") **não** entram no

@@ -37,7 +37,7 @@ INFRAÇÃO DPAF 1ª INSTANCIA"); cada ficha traz o link do original (`url`).
 | Excluir termo | `texto="nulidade", sem=["decadencia"]` |
 | Um período | `texto="antecipado", ano="2021-2026"` |
 | Pelo resultado | `pesquisar_rr(base="primrr", resultado="improcedente", ordem="recente")` |
-| Um auto de infração (e o recurso dele em `orbita-fiscal:acordaos-crf-rr`) | `pesquisar_rr(base="primrr", auto="000642/2013")` |
+| Um auto de infração (e o recurso dele em `orbita:acordaos-crf-rr`) | `pesquisar_rr(base="primrr", auto="000642/2013")` |
 | Um processo | `pesquisar_rr(base="primrr", processo="0024/2017")` |
 | Uma parte (o autuado) | `pesquisar_rr(base="primrr", parte="Friller Brasil")` |
 | Uma decisão pelo número | `obter_rr(base="primrr", documento="Decisão DPAF nº 105/2021")` (ou `"105/2021"`), ou `pesquisar_rr(base="primrr", numero="105", ano="2021")` |
@@ -84,7 +84,7 @@ de ofício à Câmara de Julgamento do CRF.
 - **1ª instância** (esta base): o julgador da DPAF (Divisão de Procedimentos Administrativos Fiscais) decide a
   **impugnação do auto de infração** (Lei 72/1994; Decreto 856-E/1994) e **recorre de ofício** da decisão contrária à
   Fazenda.
-- **Câmara de Julgamento do CRF** (`orbita-fiscal:acordaos-crf-rr`): julga, por **Resolução**, o **recurso voluntário** do sujeito
+- **Câmara de Julgamento do CRF** (`orbita:acordaos-crf-rr`): julga, por **Resolução**, o **recurso voluntário** do sujeito
   passivo, o **recurso de ofício** e, originariamente, o **pedido de restituição** de tributo (a maior parte das
   resoluções). Não vincula o Judiciário.
 - **O mesmo auto de infração nas duas bases** (`auto="000642/2013"`): **procure a outra instância antes de citar**
@@ -101,4 +101,4 @@ de ofício à Câmara de Julgamento do CRF.
 
 ## Skills vizinhas
 
-- O recurso no mesmo auto de infração: `orbita-fiscal:acordaos-crf-rr` (`auto=`). O texto da norma: `orbita-fiscal:legislacao-tributaria-roraima`.
+- O recurso no mesmo auto de infração: `orbita:acordaos-crf-rr` (`auto=`). O texto da norma: `orbita:legislacao-tributaria-roraima`.

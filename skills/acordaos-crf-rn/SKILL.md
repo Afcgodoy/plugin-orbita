@@ -43,7 +43,7 @@ de leitura em nomes, números e valores. Antes de citar um trecho literal, um va
 | Pelo recurso | `texto="nulidade", recurso="Recurso de Ofício"` |
 | Pelo resultado do recurso | `texto="antecipacao", resultado="provido"` |
 | Pelo resultado do lançamento | `texto="estoque", lancamento="improcedente"` |
-| Um PAT (e a decisão da COJUP dele em `orbita-fiscal:decisoes-cojup-rn`) | `obter_rn(base="crfrn", documento="PAT 1720/2014")` ou `pesquisar_rn(base="crfrn", pat="1720/2014")` |
+| Um PAT (e a decisão da COJUP dele em `orbita:decisoes-cojup-rn`) | `obter_rn(base="crfrn", documento="PAT 1720/2014")` ou `pesquisar_rn(base="crfrn", pat="1720/2014")` |
 | Uma parte | `pesquisar_rn(base="crfrn", parte="Petrobras")` |
 | Um relator | `texto="decadencia", relator="Derance"` |
 | Um acórdão pelo número | `obter_rn(base="crfrn", documento="Acórdão 50/2024-CRF")` (ou `documento="50/2024"`) ou `pesquisar_rn(base="crfrn", numero="50", ano="2024")` |
@@ -89,7 +89,7 @@ parágrafo "Vistos, relatados... ACORDAM").
 ## A escala do contencioso potiguar
 
 - **1ª instância** (a COJUP, o julgador fiscal): julga a impugnação e recorre de ofício da decisão contrária à Fazenda
-  (`orbita-fiscal:decisoes-cojup-rn`).
+  (`orbita:decisoes-cojup-rn`).
 - **CRF**: o **recurso voluntário** do contribuinte e o **recurso de ofício**. As **súmulas** orientam os julgamentos
   (decadência, prazo da ação fiscal...): procure-as antes (`tipo="Súmula"`).
 - **O mesmo processo nas duas instâncias** pelo PAT: `obter_rn(base="crfrn", documento="PAT 1720/2014")` aqui e
@@ -99,7 +99,7 @@ parágrafo "Vistos, relatados... ACORDAM").
 
 1. **Informe a data da sessão** e a norma da época: o RICMS de 2022 (Decreto 31.825) substituiu o Decreto 13.640/1997,
    que os acórdãos citam para os fatos até 06/11/2022 — confira a redação da época em
-   `orbita-fiscal:legislacao-tributaria-rio-grande-do-norte`.
+   `orbita:legislacao-tributaria-rio-grande-do-norte`.
 2. **Desconfie do primeiro resultado**: com texto, a ordem é por relevância; para a posição mais nova,
    `ordem="recente"` com termos precisos ou filtros.
 3. **De alguns anos o site publica só a folha do acórdão** (ementa e decisão, sem relatório e voto).
@@ -115,5 +115,5 @@ parágrafo "Vistos, relatados... ACORDAM").
 
 ## Skills vizinhas
 
-- A 1ª instância do mesmo PAT: `orbita-fiscal:decisoes-cojup-rn`. O texto da norma: `orbita-fiscal:legislacao-tributaria-rio-grande-do-norte`. A
-  interpretação da SEFAZ em consulta: `orbita-fiscal:consultas-sefaz-rn`. A legislação federal: `orbita-fiscal:legislacao-federal-planalto`.
+- A 1ª instância do mesmo PAT: `orbita:decisoes-cojup-rn`. O texto da norma: `orbita:legislacao-tributaria-rio-grande-do-norte`. A
+  interpretação da SEFAZ em consulta: `orbita:consultas-sefaz-rn`. A legislação federal: `orbita:legislacao-federal-planalto`.

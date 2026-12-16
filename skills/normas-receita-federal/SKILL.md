@@ -132,10 +132,10 @@ quantidade); sem os dois vem o texto inteiro — grande: prefira `artigo` ou `tr
 ## Hierarquia
 
 - **A lei e o decreto antes da norma da RFB.** A instrução normativa e a portaria regulamentam e **não podem contrariar
-  a lei** (`orbita-fiscal:legislacao-federal-planalto`); diante de conflito, cite a lei e aponte a divergência.
+  a lei** (`orbita:legislacao-federal-planalto`); diante de conflito, cite a lei e aponte a divergência.
 - **Ato Declaratório Interpretativo (ADI) e Parecer Normativo** vinculam a administração tributária (os auditores e a
   própria RFB), não o contribuinte nem o Judiciário. A **Solução de Consulta** está em outra base
-  (`orbita-fiscal:solucoes-consulta-rfb`).
+  (`orbita:solucoes-consulta-rfb`).
 - **Ato Declaratório Executivo (ADE)** é ato de execução: o da Codac fixa códigos de receita; o da Cosit e da Cofis,
   leiautes, prazos e programas; o de DRF, alfândega ou superintendência é, quase sempre, **ato individual** (habilitação,
   registro especial, exclusão, credenciamento) — vale para a empresa nomeada, não para terceiros.
@@ -150,4 +150,4 @@ quantidade); sem os dois vem o texto inteiro — grande: prefira `artigo` ou `tr
 
 ## Skills vizinhas
 
-- As **Soluções de Consulta**, as SCI e as SD (a interpretação da RFB para o caso do consulente): `orbita-fiscal:solucoes-consulta-rfb`. As leis e os decretos federais que as normas regulamentam: `orbita-fiscal:legislacao-federal-planalto`. O CARF: `orbita-fiscal:jurisprudencia-carf`. A jurisprudência: `orbita-fiscal:jurisprudencia-stj`, `orbita-fiscal:jurisprudencia-stf` e as dos TRFs.
+- As **Soluções de Consulta**, as SCI e as SD (a interpretação da RFB para o caso do consulente): `orbita:solucoes-consulta-rfb`. As leis e os decretos federais que as normas regulamentam: `orbita:legislacao-federal-planalto`. O CARF: `orbita:jurisprudencia-carf`. A jurisprudência: `orbita:jurisprudencia-stj`, `orbita:jurisprudencia-stf` e as dos TRFs.

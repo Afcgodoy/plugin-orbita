@@ -39,7 +39,7 @@ de leitura em nomes, números e valores. Antes de citar um trecho literal, um va
 | Frase exata | `texto='"levantamento quantitativo"'` |
 | Pelo tipo | `pesquisar_rn(base="cojuprn", tipo="Restituição de Indébito", ordem="recente")` |
 | Pelo resultado | `texto="estoque", resultado="improcedente"` (restituição: `deferido`, `indeferido`, `deferido em parte`) |
-| Um PAT (e o recurso dele em `orbita-fiscal:acordaos-crf-rn`) | `obter_rn(base="cojuprn", documento="PAT 377/2014")` ou `pesquisar_rn(base="cojuprn", pat="377/2014")` |
+| Um PAT (e o recurso dele em `orbita:acordaos-crf-rn`) | `obter_rn(base="cojuprn", documento="PAT 377/2014")` ou `pesquisar_rn(base="cojuprn", pat="377/2014")` |
 | Uma parte | `pesquisar_rn(base="cojuprn", parte="Lafarge")` |
 | Um julgador | `texto="sintegra", relator="Isnard"` |
 | Uma decisão pelo número | `obter_rn(base="cojuprn", documento="Decisão 216/2014-COJUP (Impugnação)")` ou `pesquisar_rn(base="cojuprn", numero="216", ano="2014")` |
@@ -87,7 +87,7 @@ A ficha traz o **`resultado`** (lido do "JULGO ..." da parte dispositiva e do fi
 
 - O julgador fiscal decide a **impugnação** do auto, o pedido de **restituição** e a impugnação aos termos de
   **exclusão (TESN)** e de **indeferimento (TISN)** do Simples Nacional; a decisão contrária à Fazenda sobe por **recurso
-  de ofício** e a do contribuinte vencido por **recurso voluntário** ao CRF (`orbita-fiscal:acordaos-crf-rn`). **Antes de citar,
+  de ofício** e a do contribuinte vencido por **recurso voluntário** ao CRF (`orbita:acordaos-crf-rn`). **Antes de citar,
   procure o acórdão no mesmo PAT**: `obter_rn(base="crfrn", documento="PAT 1720/2014")` acha o Acórdão 50/2024-CRF do
   PAT cuja impugnação a COJUP julgou na Decisão 103/2015. Quando a resposta vem com `nao_encontrado`, a base não tem
   acórdão publicado daquele PAT — o que não prova que não houve recurso.
@@ -96,10 +96,10 @@ A ficha traz o **`resultado`** (lido do "JULGO ..." da parte dispositiva e do fi
 ## Limites
 
 - **O que a SEFAZ-RN publica**: impugnações de 2011 a 2019, restituições de 2012 a 2015, TESN de 2014 e TISN de 2013 a
-  2015. As consultas decididas pela COJUP estão em `orbita-fiscal:consultas-sefaz-rn`.
+  2015. As consultas decididas pela COJUP estão em `orbita:consultas-sefaz-rn`.
 - **LGPD:** as decisões citam contribuintes (empresas e pessoas físicas): pseudonimize pessoas físicas em texto que
   circule fora do escritório.
 
 ## Skills vizinhas
 
-- O acórdão do CRF no mesmo PAT: `orbita-fiscal:acordaos-crf-rn`. O texto da norma: `orbita-fiscal:legislacao-tributaria-rio-grande-do-norte`.
+- O acórdão do CRF no mesmo PAT: `orbita:acordaos-crf-rn`. O texto da norma: `orbita:legislacao-tributaria-rio-grande-do-norte`.

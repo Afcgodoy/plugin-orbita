@@ -122,7 +122,7 @@ texto da resposta, não normalizada: a mesma lei aparece como `Lei 6.374/89` e `
 uma norma, tente as duas formas. Ao citar uma RC, diga **o que a SEFAZ disse naquela data**, sem afirmar que o
 dispositivo continua com a mesma redação; aponte o RICMS/2000 e as Portarias CAT no `legislacao.fazenda.sp.gov.br`.
 Para normas **federais** citadas (LC 87/1996, LC 116/2003, LC 123/2006, Constituição), use
-`orbita-fiscal:legislacao-federal-planalto`.
+`orbita:legislacao-federal-planalto`.
 
 ## O que a base não cobre
 

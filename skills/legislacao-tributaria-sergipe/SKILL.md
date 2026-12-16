@@ -28,7 +28,7 @@ A fonte é a **SEFAZ-SE** — os arquivos das bibliotecas ICMS, IPVA, ITCMD, PAF
 (legislacaoonline.sefaz.se.gov.br: leis, decretos, portarias, instruções normativas, comunicados, o RICMS "com
 histórico" e os anexos), com as colunas de cada um (o número, a publicação e a ementa) —, a **ALESE** (as leis
 consolidadas e a Constituição) e o **portal da legislação do Estado** (o RITCMD); cada ficha traz o link do original
-(`url`). Convênios e protocolos do CONFAZ ficam fora (estão em `orbita-fiscal:legislacao-confaz`); as planilhas e a pauta fiscal
+(`url`). Convênios e protocolos do CONFAZ ficam fora (estão em `orbita:legislacao-confaz`); as planilhas e a pauta fiscal
 também.
 
 A base tem **duas camadas**, que se completam:
@@ -145,7 +145,7 @@ redação original do RITCMD (PGE) estão só para conferência: a busca usa os 
   7.724/2013 (regulamento: Decreto 29.994/2015); o IPVA na Lei 7.655/2013. Cite a lei quando a regra estiver nela.
 - **O processo administrativo fiscal** (defesa, recursos ao Conselho de Contribuintes, consulta) está na Lei
   7.651/2013; o sistema tributário estadual, na Lei 2.070/1976.
-- **Convênio do CONFAZ** autoriza; o benefício só vale em Sergipe depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale em Sergipe depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -156,7 +156,7 @@ redação original do RITCMD (PGE) estão só para conferência: a busca usa os 
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-camaras-contrib-se` (Câmaras) e `orbita-fiscal:acordaos-pleno-contrib-se` (Pleno); como a
-  SEFAZ respondeu a consultas: `orbita-fiscal:consultas-sefaz-se`. Os convênios e protocolos que o RICMS internaliza:
-  `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita-fiscal:legislacao-federal-planalto`. A
-  jurisprudência federal da região: `orbita-fiscal:jurisprudencia-trf5`.
+- Como o contencioso decidiu: `orbita:acordaos-camaras-contrib-se` (Câmaras) e `orbita:acordaos-pleno-contrib-se` (Pleno); como a
+  SEFAZ respondeu a consultas: `orbita:consultas-sefaz-se`. Os convênios e protocolos que o RICMS internaliza:
+  `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`. A
+  jurisprudência federal da região: `orbita:jurisprudencia-trf5`.

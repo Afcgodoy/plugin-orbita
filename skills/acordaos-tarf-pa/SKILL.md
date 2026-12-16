@@ -148,7 +148,7 @@ IMPROVIMENTO do Recurso ..."). Por tipo de recurso: voluntário (13.421), de of�
   revisão de ofício (881 do Pleno) fica nesse valor.
 - **O TARF não aprecia a constitucionalidade nem a validade da lei tributária** (art. 26, III, da Lei 6.182/1998), salvo
   precedente vinculante do STF ou do STJ: a ementa costuma dizê-lo ("Não compete à autoridade julgadora...").
-- **Não vincula o Judiciário.** O contribuinte vencido pode ir a juízo (`orbita-fiscal:jurisprudencia-tjpa`).
+- **Não vincula o Judiciário.** O contribuinte vencido pode ir a juízo (`orbita:jurisprudencia-tjpa`).
 
 ## Cronologia: a data decide
 
@@ -205,4 +205,4 @@ IMPROVIMENTO do Recurso ..."). Por tipo de recurso: voluntário (13.421), de of�
 
 ## Skills vizinhas
 
-- O Judiciário: `orbita-fiscal:jurisprudencia-tjpa` (o TJPA, a execução fiscal e o mandado de segurança contra o Estado) e `orbita-fiscal:jurisprudencia-trf1`. A legislação federal (CTN, LC 87/1996, Lei 9.784/1999): `orbita-fiscal:legislacao-federal-planalto`. Os convênios e protocolos do CONFAZ: `orbita-fiscal:legislacao-confaz`. Os tribunais superiores: `orbita-fiscal:jurisprudencia-stf` e `orbita-fiscal:jurisprudencia-stj`.
+- O Judiciário: `orbita:jurisprudencia-tjpa` (o TJPA, a execução fiscal e o mandado de segurança contra o Estado) e `orbita:jurisprudencia-trf1`. A legislação federal (CTN, LC 87/1996, Lei 9.784/1999): `orbita:legislacao-federal-planalto`. Os convênios e protocolos do CONFAZ: `orbita:legislacao-confaz`. Os tribunais superiores: `orbita:jurisprudencia-stf` e `orbita:jurisprudencia-stj`.

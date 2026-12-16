@@ -156,7 +156,7 @@ Constitucionais Transitórias se citam `ADCT, art. N`.
   Decreto 35.010/2022) rege o processo administrativo tributário e o CONAT. Cite a lei quando a regra estiver nela.
 - **Convênio do CONFAZ** autoriza; o benefício só vale no Ceará depois de internalizado.
 - **O processo administrativo geral** (fora do tributário) segue, subsidiariamente, a Lei federal 9.784/1999
-  (`orbita-fiscal:legislacao-federal-planalto`).
+  (`orbita:legislacao-federal-planalto`).
 
 ## Limites
 
@@ -169,6 +169,6 @@ Constitucionais Transitórias se citam `ADCT, art. N`.
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:resolucoes-conat-ce`; como a SEFAZ respondeu a consultas: `orbita-fiscal:pareceres-sefaz-ce`. Os
-  convênios e protocolos que o RICMS internaliza: `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, Lei
-  9.784/1999): `orbita-fiscal:legislacao-federal-planalto`. A jurisprudência judicial: `orbita-fiscal:jurisprudencia-tjce` e `orbita-fiscal:jurisprudencia-trf5`.
+- Como o contencioso decidiu: `orbita:resolucoes-conat-ce`; como a SEFAZ respondeu a consultas: `orbita:pareceres-sefaz-ce`. Os
+  convênios e protocolos que o RICMS internaliza: `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, Lei
+  9.784/1999): `orbita:legislacao-federal-planalto`. A jurisprudência judicial: `orbita:jurisprudencia-tjce` e `orbita:jurisprudencia-trf5`.

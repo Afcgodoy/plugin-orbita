@@ -38,7 +38,7 @@ ano e mês); cada ficha traz o link do original (`url`).
 | Pelo recurso | `pesquisar_se(base="plenose", recurso="Recurso Especial", ordem="recente")` |
 | Pelo resultado do recurso | `texto="decadencia", resultado="provido"` |
 | Pelo resultado do lançamento | `pesquisar_se(base="plenose", lancamento="nulo", ordem="recente")` |
-| Um auto de infração (e a decisão da Câmara em `orbita-fiscal:acordaos-camaras-contrib-se`) | `obter_se(base="plenose", documento="auto 201713879")` ou `pesquisar_se(base="plenose", auto="201713879")` |
+| Um auto de infração (e a decisão da Câmara em `orbita:acordaos-camaras-contrib-se`) | `obter_se(base="plenose", documento="auto 201713879")` ou `pesquisar_se(base="plenose", auto="201713879")` |
 | Um recorrente | `pesquisar_se(base="plenose", recorrente="Magazine Luiza")` |
 | Um relator | `texto="decadencia", relator="Israel Batista"` |
 | Um acórdão pelo número | `obter_se(base="plenose", documento="Acórdão 202230011")` (ou `documento="202230011"`) ou `pesquisar_se(base="plenose", numero="202230011")` |
@@ -84,7 +84,7 @@ decisivo. O relator é quem assina o voto.
 ## Onde o Pleno se encaixa
 
 - **É a instância especial** (Lei 7.651/2013): o Conselho Pleno julga o **recurso especial** contra a decisão de uma
-  Câmara de Recursos Fiscais (`orbita-fiscal:acordaos-camaras-contrib-se`) e o **pedido de reconsideração**. O mesmo auto de infração
+  Câmara de Recursos Fiscais (`orbita:acordaos-camaras-contrib-se`) e o **pedido de reconsideração**. O mesmo auto de infração
   se acha nas duas bases pelo número (`obter_se(base="camse", documento="auto 201713879")` e o mesmo com
   `base="plenose"`): **procure a decisão da Câmara antes de citar**.
 - **Não vincula o Judiciário.**
@@ -99,4 +99,4 @@ decisivo. O relator é quem assina o voto.
 
 ## Skills vizinhas
 
-- A decisão da Câmara no mesmo auto: `orbita-fiscal:acordaos-camaras-contrib-se`. O texto da norma: `orbita-fiscal:legislacao-tributaria-sergipe`.
+- A decisão da Câmara no mesmo auto: `orbita:acordaos-camaras-contrib-se`. O texto da norma: `orbita:legislacao-tributaria-sergipe`.

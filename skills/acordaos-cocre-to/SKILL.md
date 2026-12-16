@@ -41,7 +41,7 @@ A fonte é o **portal da SEFAZ-TO**: os PDFs das páginas "Acórdãos/<ano>" do 
 | Pelo recurso | `texto="nulidade", recurso="voluntario"` |
 | Pelo resultado do recurso | `texto="decadencia", resultado="decisão reformada"` |
 | Pelo resultado do lançamento | `texto="credito tributario", lancamento="nulo"` |
-| Um auto de infração (e a sentença dele em `orbita-fiscal:decisoes-primeira-instancia-to`) | `pesquisar_to(base="cocreto", auto="2019/001779")` ou `obter_to(base="cocreto", documento="auto 2019/001779")` |
+| Um auto de infração (e a sentença dele em `orbita:decisoes-primeira-instancia-to`) | `pesquisar_to(base="cocreto", auto="2019/001779")` ou `obter_to(base="cocreto", documento="auto 2019/001779")` |
 | Uma parte | `pesquisar_to(base="cocreto", parte="Energisa")` |
 | Um relator | `texto="decadencia", relator="Konya"` |
 | Um acórdão pelo número | `obter_to(base="cocreto", documento="54/2024")` (ou `"Acórdão COCRE nº 054/2024"`) |
@@ -97,7 +97,7 @@ processo, traz todos os documentos dele na base, do mais antigo ao mais novo.
 ## A escala do contencioso tocantinense
 
 - **1ª instância** (o julgador do CAT, Lei 1.288/2001): decide a impugnação do auto de infração (sentença). As
-  publicadas, de 2026, estão em `orbita-fiscal:decisoes-primeira-instancia-to`; procure o mesmo auto lá
+  publicadas, de 2026, estão em `orbita:decisoes-primeira-instancia-to`; procure o mesmo auto lá
   (`pesquisar_to(base="primto", auto="...")`).
 - **COCRE** (esta base): o **reexame necessário** da sentença contrária à Fazenda e o **recurso voluntário** do
   contribuinte vencido. A decisão do COCRE encerra a instância administrativa; **não vincula o Judiciário**.
@@ -116,6 +116,6 @@ processo, traz todos os documentos dele na base, do mais antigo ao mais novo.
 
 ## Skills vizinhas
 
-- A sentença de 1ª instância do mesmo auto (as publicadas em 2026): `orbita-fiscal:decisoes-primeira-instancia-to`. O texto da norma:
-  `orbita-fiscal:legislacao-tributaria-tocantins`. Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`. A legislação federal:
-  `orbita-fiscal:legislacao-federal-planalto`. O Judiciário federal da região: `orbita-fiscal:jurisprudencia-trf1` (o TJTO não tem base no Orbita).
+- A sentença de 1ª instância do mesmo auto (as publicadas em 2026): `orbita:decisoes-primeira-instancia-to`. O texto da norma:
+  `orbita:legislacao-tributaria-tocantins`. Os convênios do CONFAZ: `orbita:legislacao-confaz`. A legislação federal:
+  `orbita:legislacao-federal-planalto`. O Judiciário federal da região: `orbita:jurisprudencia-trf1` (o TJTO não tem base no Orbita).

@@ -88,7 +88,7 @@ e a edição do diário (`edicao`).
 - **Em 2024 vieram 20.360 decisões de IPVA**, quase todas em massa e com a mesma ementa (avocação pelo chefe da
   Auditoria e prescrição, Parecer 01/2018-PGE): para outro tema, junte palavras ou use `sem=["prescricao"]`.
 - **Não vincula o CRF nem o Judiciário.** A decisão contrária à Fazenda sobe por recurso de ofício e a do contribuinte
-  vencido por recurso voluntário ao CRF (`orbita-fiscal:acordaos-crf-am`): **procure o mesmo processo lá**
+  vencido por recurso voluntário ao CRF (`orbita:acordaos-crf-am`): **procure o mesmo processo lá**
   (`pesquisar_am(base="crfam", processo=...)`).
 
 ## Limites
@@ -99,5 +99,5 @@ e a edição do diário (`edicao`).
 
 ## Skills vizinhas
 
-- O recurso do mesmo processo ao CRF: `orbita-fiscal:acordaos-crf-am`. O texto da norma: `orbita-fiscal:legislacao-tributaria-amazonas`. A
-  interpretação da SEFAZ em consulta: `orbita-fiscal:consultas-sefaz-am`.
+- O recurso do mesmo processo ao CRF: `orbita:acordaos-crf-am`. O texto da norma: `orbita:legislacao-tributaria-amazonas`. A
+  interpretação da SEFAZ em consulta: `orbita:consultas-sefaz-am`.

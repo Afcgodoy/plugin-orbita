@@ -133,7 +133,7 @@ presumido, substituição tributária), procure pela mercadoria ou pelo NCM.
   alteram o RICMS. Cite a lei quando a regra estiver nela.
 - **O TARF** rege-se pela Lei 7.765/2002; o processo administrativo tributário, pela Lei 7.799/2002 e pelo RATPAT
   (Decreto 14.689/1995).
-- **Convênio do CONFAZ** autoriza; o benefício só vale no Maranhão depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale no Maranhão depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -145,6 +145,6 @@ presumido, substituição tributária), procure pela mercadoria ou pelo NCM.
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-tarf-ma`; como a SEFAZ respondeu a consultas: `orbita-fiscal:solucoes-consulta-sefaz-ma`. Os
-  convênios e protocolos que o RICMS internaliza: `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC
-  123/2006): `orbita-fiscal:legislacao-federal-planalto`. A jurisprudência federal da região: `orbita-fiscal:jurisprudencia-trf1`.
+- Como o contencioso decidiu: `orbita:acordaos-tarf-ma`; como a SEFAZ respondeu a consultas: `orbita:solucoes-consulta-sefaz-ma`. Os
+  convênios e protocolos que o RICMS internaliza: `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC
+  123/2006): `orbita:legislacao-federal-planalto`. A jurisprudência federal da região: `orbita:jurisprudencia-trf1`.

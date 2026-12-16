@@ -97,7 +97,7 @@ Campos e órgãos em `references/campos.md`.
 Câmaras de Direito Público divergem entre si com frequência; a uniformização vem do Órgão Especial (arguições de
 inconstitucionalidade, ADI estadual) e dos IRDRs das Turmas Especiais. Ao afirmar "a posição do TJSP", diga de qual
 Câmara é o acórdão e se há decisão de Órgão Especial ou tese de IRDR; acórdãos posteriores a tese vinculante do STF/STJ
-(skills `orbita-fiscal:jurisprudencia-stf` e `orbita-fiscal:jurisprudencia-stj`) prevalecem sobre os anteriores. Embargos de declaração e agravos
+(skills `orbita:jurisprudencia-stf` e `orbita:jurisprudencia-stj`) prevalecem sobre os anteriores. Embargos de declaração e agravos
 internos podem alterar o julgado: confira a classe e a data.
 
 ## O que não cobre
@@ -111,11 +111,11 @@ publicações de 01/2025). Ementa, não inteiro teor.
 Esta base é o **contencioso judicial** paulista. Para o resto do mesmo caso:
 
 - **Contencioso administrativo do ICMS/ITCMD/IPVA de São Paulo** (auto de infração, AIIM, recurso ao TIT) →
-  `orbita-fiscal:jurisprudencia-tit-sp`.
-- **Interpretação da SEFAZ-SP** (resposta a consulta) → `orbita-fiscal:respostas-consulta-sefaz-sp`.
-- **Tese vinculante** (repercussão geral, repetitivo, súmula vinculante) → `orbita-fiscal:jurisprudencia-stf` e
-  `orbita-fiscal:jurisprudencia-stj`.
-- **Contencioso administrativo federal** → `orbita-fiscal:jurisprudencia-carf`.
+  `orbita:jurisprudencia-tit-sp`.
+- **Interpretação da SEFAZ-SP** (resposta a consulta) → `orbita:respostas-consulta-sefaz-sp`.
+- **Tese vinculante** (repercussão geral, repetitivo, súmula vinculante) → `orbita:jurisprudencia-stf` e
+  `orbita:jurisprudencia-stj`.
+- **Contencioso administrativo federal** → `orbita:jurisprudencia-carf`.
 
 Se a pergunta é sobre auto de infração da SEFAZ-SP ainda em discussão administrativa, a resposta está no TIT, não aqui.
 

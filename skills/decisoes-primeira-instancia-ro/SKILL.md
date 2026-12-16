@@ -40,7 +40,7 @@ o link do original (`url`).
 | Um período | `texto="decadencia", ano="2024-2026"` |
 | Pelo resultado | `texto="diferimento", resultado="auto improcedente"` |
 | Com recurso de ofício | `pesquisar_ro(base="primro", recurso_oficio="sim", ordem="recente")` |
-| Um PAT (e o acórdão dele em `orbita-fiscal:acordaos-tate-ro`) | `pesquisar_ro(base="primro", processo="20222703600007")` ou `obter_ro(base="primro", documento="PAT 20222703600007")` |
+| Um PAT (e o acórdão dele em `orbita:acordaos-tate-ro`) | `pesquisar_ro(base="primro", processo="20222703600007")` ou `obter_ro(base="primro", documento="PAT 20222703600007")` |
 | Um sujeito passivo | `pesquisar_ro(base="primro", sujeito="VOTORANTIM")` |
 | Uma decisão pelo número | `obter_ro(base="primro", documento="Decisão 2022/1/748")` (ou `"2022/1/748"`) ou `pesquisar_ro(base="primro", numero="748", ano="2022")` |
 | Os mais novos primeiro | `texto="substituicao tributaria", ordem="recente"` |
@@ -93,7 +93,7 @@ ou nome próprio, tente variações e confira o PDF do link.
 - **É a 1ª instância administrativa** (Lei 688/1996; Regimento Interno do TATE, Decreto 9.157/2000): o julgador singular
   decide a defesa do auto de infração e **recorre de ofício** à Câmara quando a decisão é contrária à Fazenda acima da
   alçada. O contribuinte vencido tem **recurso voluntário**.
-- **A decisão pode ter sido reformada**: procure o acórdão do mesmo PAT em `orbita-fiscal:acordaos-tate-ro`
+- **A decisão pode ter sido reformada**: procure o acórdão do mesmo PAT em `orbita:acordaos-tate-ro`
   (`pesquisar_ro(base="tatero", processo="...")`) antes de citar.
 - **Não vincula ninguém além do caso.**
 
@@ -106,5 +106,5 @@ ou nome próprio, tente variações e confira o PDF do link.
 
 ## Skills vizinhas
 
-- O acórdão do mesmo PAT (recurso voluntário ou de ofício): `orbita-fiscal:acordaos-tate-ro`. O texto da norma:
-  `orbita-fiscal:legislacao-tributaria-rondonia`. A interpretação da SEFIN em consulta: `orbita-fiscal:consultas-sefin-ro`.
+- O acórdão do mesmo PAT (recurso voluntário ou de ofício): `orbita:acordaos-tate-ro`. O texto da norma:
+  `orbita:legislacao-tributaria-rondonia`. A interpretação da SEFIN em consulta: `orbita:consultas-sefin-ro`.

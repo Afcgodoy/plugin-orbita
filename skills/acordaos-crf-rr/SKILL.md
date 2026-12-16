@@ -40,7 +40,7 @@ traz o link do original (`url`).
 | Um período | `texto="decadencia", ano="2024-2026"` |
 | Pelo recurso | `texto="nulidade", recurso="Recurso Voluntário"` |
 | Pelo resultado | `pesquisar_rr(base="crfrr", recurso="Pedido de Restituição", resultado="indeferido", ordem="recente")` |
-| Um auto de infração (e a decisão de 1ª instância em `orbita-fiscal:decisoes-primeira-instancia-rr`) | `pesquisar_rr(base="crfrr", auto="000642/2013")` |
+| Um auto de infração (e a decisão de 1ª instância em `orbita:decisoes-primeira-instancia-rr`) | `pesquisar_rr(base="crfrr", auto="000642/2013")` |
 | Um processo | `pesquisar_rr(base="crfrr", processo="887/2016")` |
 | Uma parte (o sujeito passivo) | `pesquisar_rr(base="crfrr", parte="Parima Distribuidora")` |
 | Um relator | `texto="restituicao", relator="Vilmar Lana"` |
@@ -91,7 +91,7 @@ dois processos vem com o processo no identificador (`Resolução CRF/RR nº 524/
 
 ## A escala do contencioso roraimense
 
-- **1ª instância** (`orbita-fiscal:decisoes-primeira-instancia-rr`): o julgador da DPAF (Divisão de Procedimentos Administrativos
+- **1ª instância** (`orbita:decisoes-primeira-instancia-rr`): o julgador da DPAF (Divisão de Procedimentos Administrativos
   Fiscais) decide a **impugnação do auto de infração** (Lei 72/1994; Decreto 856-E/1994) e **recorre de ofício** da
   decisão contrária à Fazenda.
 - **Câmara de Julgamento do CRF** (esta base): julga, por **Resolução**, o **recurso voluntário** do sujeito passivo, o
@@ -112,6 +112,6 @@ dois processos vem com o processo no identificador (`Resolução CRF/RR nº 524/
 
 ## Skills vizinhas
 
-- A decisão de 1ª instância no mesmo auto de infração: `orbita-fiscal:decisoes-primeira-instancia-rr` (`auto=`). O texto da norma:
-  `orbita-fiscal:legislacao-tributaria-roraima`. A interpretação da SEFAZ em consulta: `orbita-fiscal:consultas-sefaz-rr`. A legislação federal:
-  `orbita-fiscal:legislacao-federal-planalto`; a jurisprudência judicial: `orbita-fiscal:jurisprudencia-trf1`.
+- A decisão de 1ª instância no mesmo auto de infração: `orbita:decisoes-primeira-instancia-rr` (`auto=`). O texto da norma:
+  `orbita:legislacao-tributaria-roraima`. A interpretação da SEFAZ em consulta: `orbita:consultas-sefaz-rr`. A legislação federal:
+  `orbita:legislacao-federal-planalto`; a jurisprudência judicial: `orbita:jurisprudencia-trf1`.

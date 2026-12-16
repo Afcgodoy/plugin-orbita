@@ -28,7 +28,7 @@ A fonte é a **SEFAZ-PI** — os documentos do Portal da Legislação (portaldal
 complementares, decretos, portarias, Atos Normativos UNATRI, instruções normativas, comunicados, atos declaratórios,
 atos concessivos, manuais, os dois RICMS com os anexos), com a ficha de cada um (número, publicação no DOE, situação,
 os atos que o alteram ou revogam) — e, na Constituição, a **ALEPI**; cada ficha traz o link do original (`url`).
-Convênios e protocolos do CONFAZ ficam fora (estão em `orbita-fiscal:legislacao-confaz`).
+Convênios e protocolos do CONFAZ ficam fora (estão em `orbita:legislacao-confaz`).
 
 A base tem **duas camadas**, que se completam:
 
@@ -151,7 +151,7 @@ o recorte.
   portarias, Atos Normativos UNATRI e instruções normativas detalham e alteram. O ITCMD está na Lei 4.261/1989; o IPVA na
   Lei 4.548/1992. Cite a lei quando a regra estiver nela.
 - **O processo administrativo tributário** (impugnação, recursos, consulta) está na Lei 6.949/2017.
-- **Convênio do CONFAZ** autoriza; o benefício só vale no Piauí depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale no Piauí depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -162,6 +162,6 @@ o recorte.
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-tarf-pi`; como a SEFAZ respondeu a consultas: `orbita-fiscal:consultas-sefaz-pi`. Os
-  convênios e protocolos que o RICMS internaliza: `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC
-  123/2006): `orbita-fiscal:legislacao-federal-planalto`. A jurisprudência federal da região: `orbita-fiscal:jurisprudencia-trf1`.
+- Como o contencioso decidiu: `orbita:acordaos-tarf-pi`; como a SEFAZ respondeu a consultas: `orbita:consultas-sefaz-pi`. Os
+  convênios e protocolos que o RICMS internaliza: `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC
+  123/2006): `orbita:legislacao-federal-planalto`. A jurisprudência federal da região: `orbita:jurisprudencia-trf1`.

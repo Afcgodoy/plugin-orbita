@@ -67,7 +67,7 @@ ementário não a traz): `ano` recorta pelo ano do número do parecer (2021 ou 2
 
 - **É a interpretação da Fazenda do Amapá para o caso do consulente** (a consulta da Lei 400/1997, arts. 224 a 235): a
   resposta é do Secretário de Estado da Fazenda, ouvida a Coordenadoria de Tributação (art. 232); dela cabe recurso ao
-  CERF (art. 234). Vale sob a norma da época: confira o dispositivo em `orbita-fiscal:legislacao-tributaria-amapa` antes de aplicar a
+  CERF (art. 234). Vale sob a norma da época: confira o dispositivo em `orbita:legislacao-tributaria-amapa` antes de aplicar a
   outro caso.
 - **A ficha é o resumo, não o parecer**: a `consulta` (o que se perguntou) e a `resposta` (a ementa) resumidas pela
   própria SEFAZ. O ementário inclui pedidos de restituição e de regime especial respondidos em parecer.
@@ -81,5 +81,5 @@ ementário não a traz): `ano` recorta pelo ano do número do parecer (2021 ou 2
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-amapa`. Como o CERF decidiu o mesmo tema (inclusive os
-  recursos contra resposta a consulta): `orbita-fiscal:acordaos-cerf-ap`. Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-amapa`. Como o CERF decidiu o mesmo tema (inclusive os
+  recursos contra resposta a consulta): `orbita:acordaos-cerf-ap`. Os convênios do CONFAZ: `orbita:legislacao-confaz`.

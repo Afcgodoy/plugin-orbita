@@ -86,20 +86,20 @@ do cabeçalho do parecer; a aprovação (GECOT, DITRI, no fim do texto) pode ser
 ## Onde este parecer pesa
 
 - **É a interpretação da Fazenda para o caso do consulente**, sob a norma da época: o RICMS/BA mudou muito depois de
-  2015 — confira o dispositivo em `orbita-fiscal:legislacao-tributaria-bahia` antes de aplicar. Entendimento novo da SEFAZ prevalece
+  2015 — confira o dispositivo em `orbita:legislacao-tributaria-bahia` antes de aplicar. Entendimento novo da SEFAZ prevalece
   sobre o parecer antigo.
 
 ## Cronologia: o parecer é de 2010 a 2017
 
 - **A ficha avisa (⚠) quando o parecer cita o RICMS/97** (Decreto 6.284/1997, substituído pelo RICMS/2012 em
   01/04/2012: 15 pareceres) **ou um decreto ou lei que a SEFAZ marca revogado** (28). Sem aviso não quer dizer vigente:
-  confira cada dispositivo citado em `orbita-fiscal:legislacao-tributaria-bahia` (`referencia_legislacao_ba`, com `historico=true`
+  confira cada dispositivo citado em `orbita:legislacao-tributaria-bahia` (`referencia_legislacao_ba`, com `historico=true`
   para a redação da época).
 - **O que mudou depois**, e que um parecer antigo não sabe: a alíquota interna (17% na redação original da Lei 7.014,
   18% desde 10/03/2016, 19% desde 22/03/2023, 20,5% desde 07/02/2024 — art. 15, I); a numeração dos itens do Anexo 1
   da ST, refeito todo ano; o DIFAL para não contribuinte (EC 87/2015 e LC 190/2022); a transferência entre
   estabelecimentos do mesmo titular (STF, ADC 49, e LC 204/2023). Diga ao usuário a data do parecer e o que mudou.
-- **Não vincula o Judiciário nem o contencioso**: o CONSEF pode decidir de outro modo (`orbita-fiscal:acordaos-consef-ba`).
+- **Não vincula o Judiciário nem o contencioso**: o CONSEF pode decidir de outro modo (`orbita:acordaos-consef-ba`).
 
 ## Limites
 
@@ -115,5 +115,5 @@ do cabeçalho do parecer; a aprovação (GECOT, DITRI, no fim do texto) pode ser
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-bahia`. Como o contencioso decidiu o tema:
-  `orbita-fiscal:acordaos-consef-ba`. Convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-bahia`. Como o contencioso decidiu o tema:
+  `orbita:acordaos-consef-ba`. Convênios do CONFAZ: `orbita:legislacao-confaz`.

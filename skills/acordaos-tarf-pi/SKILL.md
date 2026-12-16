@@ -97,7 +97,7 @@ Traz também o **auto** de infração, as **partes**, a **decisão recorrida** (
 ## Cronologia: a data decide
 
 1. **Informe a data da sessão** e a norma da época: o RICMS de 2023 (Decreto 21.866) substituiu o Decreto 13.500/2008,
-   que os acórdãos citam para os fatos até 07/03/2023 — confira a redação da época em `orbita-fiscal:legislacao-tributaria-piaui`.
+   que os acórdãos citam para os fatos até 07/03/2023 — confira a redação da época em `orbita:legislacao-tributaria-piaui`.
 2. **Desconfie do primeiro resultado**: com texto, a ordem é por relevância; para a posição mais nova,
    `ordem="recente"` com termos precisos ou filtros.
 3. **Não há acórdãos antes de 2018** no portal (os do antigo Conselho de Contribuintes não foram publicados).
@@ -111,5 +111,5 @@ Traz também o **auto** de infração, as **partes**, a **decisão recorrida** (
 
 ## Skills vizinhas
 
-- O texto da norma: `orbita-fiscal:legislacao-tributaria-piaui`. A interpretação da SEFAZ em consulta: `orbita-fiscal:consultas-sefaz-pi`. A
-  legislação federal: `orbita-fiscal:legislacao-federal-planalto`.
+- O texto da norma: `orbita:legislacao-tributaria-piaui`. A interpretação da SEFAZ em consulta: `orbita:consultas-sefaz-pi`. A
+  legislação federal: `orbita:legislacao-federal-planalto`.

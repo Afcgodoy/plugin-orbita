@@ -43,7 +43,7 @@ Terceira Câmara, por ano e mês); cada ficha traz o link do original (`url`).
 | Pelo resultado do recurso | `texto="antecipacao", resultado="provido"` |
 | Pelo resultado do lançamento | `texto="estoque", lancamento="improcedente"` |
 | Pela votação | `texto="decadencia", votacao="maioria"` |
-| Um auto de infração (e o recurso dele em `orbita-fiscal:acordaos-pleno-contrib-se`) | `obter_se(base="camse", documento="auto 201713879")` ou `pesquisar_se(base="camse", auto="201713879")` |
+| Um auto de infração (e o recurso dele em `orbita:acordaos-pleno-contrib-se`) | `obter_se(base="camse", documento="auto 201713879")` ou `pesquisar_se(base="camse", auto="201713879")` |
 | Uma parte (a recorrida) | `pesquisar_se(base="camse", parte="Raia Drogasil")` |
 | Um relator | `texto="decadencia", relator="Marta Eugenia"` |
 | Um acórdão pelo número | `obter_se(base="camse", documento="Acórdão 202410288")` (ou `documento="202410288"`) ou `pesquisar_se(base="camse", numero="202410288")` |
@@ -93,7 +93,7 @@ contribuinte; no **recurso voluntário**, o contrário: para achar uma empresa, 
   é publicada**.
 - **Câmaras de Recursos Fiscais** (esta base): o **reexame necessário** da decisão contrária à Fazenda e o **recurso
   voluntário** do contribuinte vencido.
-- **Conselho Pleno** (`orbita-fiscal:acordaos-pleno-contrib-se`): o **recurso especial** e o **pedido de reconsideração** contra a
+- **Conselho Pleno** (`orbita:acordaos-pleno-contrib-se`): o **recurso especial** e o **pedido de reconsideração** contra a
   decisão da Câmara. **Antes de citar, procure o mesmo auto lá** (`obter_se(base="plenose", documento="auto
   201713879")`). Não vincula o Judiciário.
 
@@ -109,6 +109,6 @@ contribuinte; no **recurso voluntário**, o contrário: para achar uma empresa, 
 
 ## Skills vizinhas
 
-- O recurso especial ou o pedido de reconsideração do mesmo auto: `orbita-fiscal:acordaos-pleno-contrib-se`. O texto da norma:
-  `orbita-fiscal:legislacao-tributaria-sergipe`. A interpretação da SEFAZ em consulta: `orbita-fiscal:consultas-sefaz-se`. A legislação federal:
-  `orbita-fiscal:legislacao-federal-planalto`.
+- O recurso especial ou o pedido de reconsideração do mesmo auto: `orbita:acordaos-pleno-contrib-se`. O texto da norma:
+  `orbita:legislacao-tributaria-sergipe`. A interpretação da SEFAZ em consulta: `orbita:consultas-sefaz-se`. A legislação federal:
+  `orbita:legislacao-federal-planalto`.

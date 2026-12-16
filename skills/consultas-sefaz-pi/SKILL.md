@@ -65,7 +65,7 @@ parecer.
 ## Como ler
 
 - **É a interpretação da Fazenda para o caso do interessado**, sob a norma da época (o RICMS de 2008 até 07/03/2023;
-  depois, o Decreto 21.866/2023): confira o dispositivo em `orbita-fiscal:legislacao-tributaria-piaui` antes de aplicar a outro caso.
+  depois, o Decreto 21.866/2023): confira o dispositivo em `orbita:legislacao-tributaria-piaui` antes de aplicar a outro caso.
 - **Muitos pareceres antigos respondem a pedidos** (crédito extemporâneo, dispensa de multa, regime especial), não a
   dúvidas de interpretação: a `conclusao` diz o que foi decidido.
 - **Não vincula o TARF nem o Judiciário.**
@@ -79,5 +79,5 @@ parecer.
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-piaui`. Como o TARF decidiu o mesmo tema: `orbita-fiscal:acordaos-tarf-pi`.
-  Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-piaui`. Como o TARF decidiu o mesmo tema: `orbita:acordaos-tarf-pi`.
+  Os convênios do CONFAZ: `orbita:legislacao-confaz`.

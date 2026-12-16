@@ -28,7 +28,7 @@ A fonte é a **SEFA-PA** — os PDFs do índice de legislação do site da Secre
 abre o site antigo, antigo.sefa.pa.gov.br: leis, decretos, instruções normativas, portarias, resoluções, decretos
 legislativos, emendas e a Constituição; as normas centrais pelos textos consolidados da SEFA), com a ementa da tabela do
 índice; cada ficha traz o link do original (`url`). A legislação externa (federal, CONFAZ) fica fora (os convênios e
-protocolos estão em `orbita-fiscal:legislacao-confaz`).
+protocolos estão em `orbita:legislacao-confaz`).
 
 A base tem **duas camadas**, que se completam:
 
@@ -137,7 +137,7 @@ consolidados da SEFA): `RICMS-PA-Decreto-4676-2001-texto-atual`, `Constituicao-E
   lei quando a regra estiver nela.
 - **O processo administrativo tributário** (impugnação, recursos ao TARF, consulta) está na Lei 6.182/1998; os direitos
   do contribuinte, na LC 58/2006.
-- **Convênio do CONFAZ** autoriza; o benefício só vale no Pará depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale no Pará depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -147,7 +147,7 @@ consolidados da SEFA): `RICMS-PA-Decreto-4676-2001-texto-atual`, `Constituicao-E
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-tarf-pa` (TARF: Câmaras Permanentes de Julgamento e Tribunal Pleno); como a
-  SEFA respondeu a consultas: `orbita-fiscal:consultas-sefa-pa`. Os convênios e protocolos que o RICMS internaliza:
-  `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita-fiscal:legislacao-federal-planalto`. A
-  jurisprudência judicial: `orbita-fiscal:jurisprudencia-tjpa` e `orbita-fiscal:jurisprudencia-trf1`.
+- Como o contencioso decidiu: `orbita:acordaos-tarf-pa` (TARF: Câmaras Permanentes de Julgamento e Tribunal Pleno); como a
+  SEFA respondeu a consultas: `orbita:consultas-sefa-pa`. Os convênios e protocolos que o RICMS internaliza:
+  `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`. A
+  jurisprudência judicial: `orbita:jurisprudencia-tjpa` e `orbita:jurisprudencia-trf1`.

@@ -72,7 +72,7 @@ auditor que assina), a data da publicação e, no Plantão Fiscal, a **resposta*
 - **A Solução de Consulta é a interpretação da Fazenda do Amazonas para o caso do consulente** (LC 19/1997, arts. 272 a
   276; RPTA, Decreto 4.564/1979, arts. 163 a 170), homologada pela Secretaria Executiva da Receita ou pela chefia do
   DETRI: respondeu-a a Auditoria Tributária até 2025 e o DETRI depois. Vale sob a norma da época: confira o dispositivo
-  em `orbita-fiscal:legislacao-tributaria-amazonas` antes de aplicar a outro caso.
+  em `orbita:legislacao-tributaria-amazonas` antes de aplicar a outro caso.
 - **O Plantão Fiscal** é orientação geral da SEFAZ em perguntas e respostas, sem número, sem data e sem o efeito da
   consulta: use como pista, não como fundamento.
 - **Não vincula o CRF nem o Judiciário.**
@@ -86,5 +86,5 @@ auditor que assina), a data da publicação e, no Plantão Fiscal, a **resposta*
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-amazonas`. Como o contencioso decidiu o mesmo tema:
-  `orbita-fiscal:acordaos-crf-am` e `orbita-fiscal:decisoes-primeira-instancia-am`. Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-amazonas`. Como o contencioso decidiu o mesmo tema:
+  `orbita:acordaos-crf-am` e `orbita:decisoes-primeira-instancia-am`. Os convênios do CONFAZ: `orbita:legislacao-confaz`.

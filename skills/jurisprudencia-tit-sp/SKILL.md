@@ -82,7 +82,7 @@ Campos e estrutura do TIT em `references/campos.md`.
 
 ## Hierarquia e contradições
 
-A Câmara Superior (recursos `ESPECIAL`, `REFORMA`, `REVISAO`, `RETIFICACAO`) uniformiza divergências entre Câmaras Julgadoras; ao afirmar "a posição do TIT", prefira acórdão da Câmara Superior e o mais recente. Divergência entre Câmaras é real e deve ser dita. O TIT segue as súmulas do próprio TIT e as decisões vinculantes do STF/STJ; para a tese judicial correspondente, use as skills `orbita-fiscal:jurisprudencia-stf` e `orbita-fiscal:jurisprudencia-stj`, e para a interpretação da SEFAZ-SP, `orbita-fiscal:respostas-consulta-sefaz-sp`.
+A Câmara Superior (recursos `ESPECIAL`, `REFORMA`, `REVISAO`, `RETIFICACAO`) uniformiza divergências entre Câmaras Julgadoras; ao afirmar "a posição do TIT", prefira acórdão da Câmara Superior e o mais recente. Divergência entre Câmaras é real e deve ser dita. O TIT segue as súmulas do próprio TIT e as decisões vinculantes do STF/STJ; para a tese judicial correspondente, use as skills `orbita:jurisprudencia-stf` e `orbita:jurisprudencia-stj`, e para a interpretação da SEFAZ-SP, `orbita:respostas-consulta-sefaz-sp`.
 
 ## O que não cobre
 

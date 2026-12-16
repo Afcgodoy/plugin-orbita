@@ -70,7 +70,7 @@ aceita `"72/2006"` (tenta os três tipos), `"PN 46/2026"` e `"IF 4/2014"`.
 
 - **O Parecer é a interpretação da Fazenda de Rondônia para o caso do consulente** (a consulta da Lei 688/1996, arts. 67
   a 70): responde a quem consultou, sob a norma da época — muitos citam o RICMS de 1998 (Decreto 8.321/1998), substituído
-  pelo de 2018 (Decreto 22.721/2018). Confira o dispositivo em `orbita-fiscal:legislacao-tributaria-rondonia` antes de aplicar a outro
+  pelo de 2018 (Decreto 22.721/2018). Confira o dispositivo em `orbita:legislacao-tributaria-rondonia` antes de aplicar a outro
   caso.
 - **O Parecer Normativo** orienta todos; a **Informação Fiscal** responde a outra unidade da SEFIN.
 - **Não vincula o TATE nem o Judiciário.**
@@ -83,5 +83,5 @@ aceita `"72/2006"` (tenta os três tipos), `"PN 46/2026"` e `"IF 4/2014"`.
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-rondonia`. Como o TATE decidiu o mesmo tema:
-  `orbita-fiscal:acordaos-tate-ro` e `orbita-fiscal:decisoes-primeira-instancia-ro`. Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-rondonia`. Como o TATE decidiu o mesmo tema:
+  `orbita:acordaos-tate-ro` e `orbita:decisoes-primeira-instancia-ro`. Os convênios do CONFAZ: `orbita:legislacao-confaz`.

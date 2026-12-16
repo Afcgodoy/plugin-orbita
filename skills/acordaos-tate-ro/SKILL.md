@@ -43,7 +43,7 @@ link do original (`url`) e a página do site (`pagina`).
 | Só a Câmara Plena | `pesquisar_ro(base="tatero", instancia="Câmara Plena", ordem="recente")` |
 | Pelo recurso | `texto="nulidade", recurso="Recurso de Ofício"` |
 | Pelo resultado | `texto="antecipacao", resultado="recurso provido"` |
-| Um PAT (e a decisão singular dele em `orbita-fiscal:decisoes-primeira-instancia-ro`) | `pesquisar_ro(base="tatero", processo="20222703600007")` ou `obter_ro(base="tatero", documento="PAT 20222703600007")` |
+| Um PAT (e a decisão singular dele em `orbita:decisoes-primeira-instancia-ro`) | `pesquisar_ro(base="tatero", processo="20222703600007")` ou `obter_ro(base="tatero", documento="PAT 20222703600007")` |
 | Um sujeito passivo | `pesquisar_ro(base="tatero", parte="VOTORANTIM")` |
 | Um relator | `texto="decadencia", relator="Valladão"` |
 | Um acórdão pelo número | `obter_ro(base="tatero", documento="Acórdão 088/2026/2ª Câmara")` (ou `"88/2026"`, que traz os de todos os órgãos) |
@@ -98,7 +98,7 @@ parcial"). Para palavra rara ou nome próprio, tente variações e confira o PDF
 
 ## A escala do contencioso rondoniense
 
-- **1ª instância** (`orbita-fiscal:decisoes-primeira-instancia-ro`): o julgador singular da Unidade de Julgamento de 1ª Instância
+- **1ª instância** (`orbita:decisoes-primeira-instancia-ro`): o julgador singular da Unidade de Julgamento de 1ª Instância
   decide a defesa do auto de infração e recorre de ofício da decisão contrária à Fazenda (Lei 688/1996, arts. 81 e
   seguintes; Lei 4.929/2020; Regimento Interno, Decreto 9.157/2000; RICMS/RO, Anexo XII).
 - **Câmaras de Julgamento de 2ª Instância** (esta base): o **recurso voluntário** do contribuinte vencido, o **recurso de
@@ -108,7 +108,7 @@ parcial"). Para palavra rara ou nome próprio, tente variações e confira o PDF
 - O mesmo PAT se acha nas duas bases (`processo="20222703600007"` com `base="tatero"` e com `base="primro"`): 1.333 PATs
   têm decisão nas duas. **Antes de citar a decisão singular, procure o acórdão; antes de citar o acórdão, veja o que a
   1ª instância decidiu.**
-- **Não vincula o Judiciário** (`orbita-fiscal:jurisprudencia-tjro`).
+- **Não vincula o Judiciário** (`orbita:jurisprudencia-tjro`).
 
 ## Limites
 
@@ -122,6 +122,6 @@ parcial"). Para palavra rara ou nome próprio, tente variações e confira o PDF
 
 ## Skills vizinhas
 
-- A decisão singular do mesmo PAT: `orbita-fiscal:decisoes-primeira-instancia-ro`. O texto da norma:
-  `orbita-fiscal:legislacao-tributaria-rondonia`. A interpretação da SEFIN em consulta: `orbita-fiscal:consultas-sefin-ro`. O Judiciário de
-  Rondônia: `orbita-fiscal:jurisprudencia-tjro`.
+- A decisão singular do mesmo PAT: `orbita:decisoes-primeira-instancia-ro`. O texto da norma:
+  `orbita:legislacao-tributaria-rondonia`. A interpretação da SEFIN em consulta: `orbita:consultas-sefin-ro`. O Judiciário de
+  Rondônia: `orbita:jurisprudencia-tjro`.

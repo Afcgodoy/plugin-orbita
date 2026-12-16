@@ -4,8 +4,9 @@ description: >-
   legislação tributária do Tocantins, em duas camadas: (1) as normas centrais — Lei 1.287/2001 (Código Tributário: ICMS,
   ITCD, IPVA, taxas), Lei 1.288/2001 (contencioso administrativo-tributário), Decreto 3.088/2007, Regimento do CAT
   (Decreto 3.198/2007), RITCD (Decreto 5.425/2016) e a Constituição do Estado —, um DISPOSITIVO por resultado, com o
-  texto em vigor, e o texto inteiro por artigo ou trecho; (2) 617 atos de matéria tributária: decretos da Casa Civil
-  (entre eles os que alteram o RICMS, cujo texto consolidado não está na base) e leis da Assembleia. Use SEMPRE que
+  texto em vigor, e o texto inteiro por artigo ou trecho; (2) 752 atos de matéria tributária: decretos da Casa Civil
+  (entre eles os que alteram o RICMS, cujo texto consolidado não está na base), leis da Assembleia e portarias e INs
+  da SEFAZ de 2026 em diante. Use SEMPRE que
   perguntarem sobre ICMS, ITCD ou IPVA do Tocantins, a redação de um artigo, alíquota, isenção, crédito presumido,
   diferimento, ST, TARE, PROSPERAR, FECOEP, multa, prazo de impugnação ou recurso ao COCRE, ou citarem norma
   tocantinense pelo número. Responda A PARTIR DESTA BASE, citando norma e dispositivo.
@@ -13,9 +14,9 @@ description: >-
 
 # Legislação tributária do Tocantins
 
-Base com o **texto da legislação tributária do Tocantins**: 1.302 registros — 685 dispositivos das normas centrais e
-617 atos (leis de 1989 a 2026, decretos de 2000 a 2026), atualizada no servidor do Orbita (o Acervo Digital de Decretos
-da Casa Civil e as leis da Assembleia). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o
+Base com o **texto da legislação tributária do Tocantins**: 1.437 registros — 685 dispositivos das normas centrais e
+752 atos (leis de 1989 a 2026, decretos de 2000 a 2026, portarias e instruções normativas da SEFAZ de 2026), atualizada
+no servidor do Orbita (o Acervo Digital de Decretos da Casa Civil, as leis da Assembleia e o Diário Oficial do Estado). Responda perguntas sobre o tema **a partir desta base**, citando a norma e o
 dispositivo (artigo, parágrafo, inciso), e **não** de memória nem de pesquisa na web.
 
 **Os dados vêm do conector Orbita** (ferramentas `pesquisar_to`, `obter_to` e `cobertura_to`, sempre com
@@ -28,8 +29,11 @@ A fonte é **oficial, mas não é a SEFAZ-TO**: o site de legislação da Secret
 nome não existe mais no DNS, verificado em 18/11/2026). No lugar, o **Acervo Digital de Decretos da Casa Civil**
 (servicos.casacivil.to.gov.br: o texto consolidado de cada decreto, de 2000 em diante) e as **leis da Assembleia
 Legislativa** (al.to.leg.br: o PDF consolidado), escolhidos os de matéria tributária pela ementa; cada ficha traz o link
-do original (`url`). Portarias e instruções normativas da SEFAZ não têm publicação viva (estavam só no dtri) e ficam
-fora; os convênios e protocolos do CONFAZ estão em `orbita-fiscal:legislacao-confaz`.
+do original (`url`). As **portarias e instruções normativas da SEFAZ** de 2026 em diante vêm do **Diário Oficial do
+Estado** (o dtri as reunia): só as de alcance geral e matéria tributária — prazos, parcelamento, autorregularização,
+crédito acumulado, cadastro, documentos fiscais, a pauta de preços —; o link leva à página do DOE. As anteriores a 2026
+e as de uma empresa só (TARE, regime especial) não estão; os convênios e protocolos do CONFAZ estão em
+`orbita:legislacao-confaz`.
 
 ## O RICMS consolidado não está na base
 
@@ -53,7 +57,7 @@ A base tem **duas camadas**, que se completam:
 | Camada | O que é | Como consultar | Quando usar |
 |---|---|---|---|
 | Normas centrais | Constituição do Estado do Tocantins (1989) (208), Lei 1.287/2001 (195), Lei 1.288/2001 (94), Decreto 3.088/2007 (89), Decreto 3.198/2007 (70), Regulamento do ITCD (29) — um dispositivo por resultado na busca; o texto inteiro em `referencia_legislacao_to` | `pesquisar_to` (com `tipo="dispositivo"`, `norma`) e `referencia_legislacao_to` (`artigo`, `trecho`) | A pergunta é sobre a regra em vigor na lei: a redação de um artigo, uma alíquota, um prazo |
-| Atos | Lei (326), Decreto (290), Lei Complementar (1) | `pesquisar_to` (com `tipo="ato"`, `especie`, `numero`, `assunto`) | A pergunta pede um decreto ou uma lei específicos, ou o conjunto de atos de um tema |
+| Atos | Lei (326), Decreto (290), Instrução Normativa (110), Portaria (25), Lei Complementar (1) | `pesquisar_to` (com `tipo="ato"`, `especie`, `numero`, `assunto`) | A pergunta pede um decreto ou uma lei específicos, ou o conjunto de atos de um tema |
 
 ## Como pesquisar
 
@@ -63,6 +67,7 @@ A base tem **duas camadas**, que se completam:
 | Só a Lei 1.287/2001 | `pesquisar_to(base="legisto", texto="aliquota", tipo="dispositivo", norma="1.287")` |
 | O processo administrativo tributário | `pesquisar_to(base="legisto", texto="impugnacao prazo", tipo="dispositivo", norma="1.288")` |
 | Um ato pelo número | `pesquisar_to(base="legisto", especie="Decreto", numero="7250")` |
+| Portarias e INs da SEFAZ (2026+) | `pesquisar_to(base="legisto", categoria="Portarias (SEFAZ)", ordem="recente")`; a pauta de preços: `pesquisar_to(base="legisto", texto="lista de precos cerveja", especie="Instrução Normativa")` |
 | Os atos de um tema | `pesquisar_to(base="legisto", assunto="ITCD", tipo="ato", ordem="recente")` |
 | Um artigo pelo identificador | `obter_to(base="legisto", documento="Lei 1.287/2001, art. 82")` |
 | Um ato pelo número e o ano | `obter_to(base="legisto", documento="Decreto 4133/2010")` |
@@ -95,10 +100,10 @@ Cada resultado traz `titulo`, `identificador`, a `ementa` (no dispositivo, o com
 muda o número de resultados (padrão 10). `sem=["palavra"]` exclui os documentos que a têm. `obter_to` traz um documento
 pelo identificador da ficha, como a busca o devolve.
 
-Filtros desta base: `especie` (Lei, Decreto, Lei Complementar, Norma consolidada), `tipo` (`"ato"` ou `"dispositivo"`),
+Filtros desta base: `especie` (Lei, Decreto, Lei Complementar, Portaria, Instrução Normativa, Norma consolidada), `tipo` (`"ato"` ou `"dispositivo"`),
 `norma` (trecho do nome da norma central: `"1.287"`, `"1.288"`, `"3.088"`, `"3.198"`, `"Regulamento do ITCD"`,
 `"Constituição"`), `categoria` (`"Decretos (Casa Civil)"`, `"Leis (Assembleia)"`, `"Leis Complementares
-(Assembleia)"`; nos dispositivos, `"Decretos"`, `"Leis"`, `"Constituição"`), `assunto` (`ICMS`, `ITCD`, `IPVA`,
+(Assembleia)"`, `"Portarias (SEFAZ)"`, `"Instruções Normativas (SEFAZ)"`; nos dispositivos, `"Decretos"`, `"Leis"`, `"Constituição"`), `assunto` (`ICMS`, `ITCD`, `IPVA`,
 `Taxas`, `Benefícios fiscais`, `Processo administrativo tributário`, `Documentos fiscais`, `Dívida ativa /
 parcelamento`), `situacao` (`vigente`, `revogado`) e `numero` (o número do ato, valor inteiro). Todos menos o número
 aceitam trecho. `ano` recorta pela data do ato e **deixa de fora os dispositivos**, que não têm data: para artigos, não
@@ -157,22 +162,21 @@ permanente.
 - **O processo administrativo tributário** (impugnação, reexame necessário, recurso voluntário ao COCRE, consulta) está
   na Lei 1.288/2001, regulamentada pelo Decreto 3.088/2007 (restituição, consulta, apreensão, leilão) e pelo Regimento
   do CAT (Decreto 3.198/2007).
-- **Convênio do CONFAZ** autoriza; o benefício só vale no Tocantins depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale no Tocantins depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
 - **Sem o RICMS consolidado** (Decreto 2.912/2006): não foram encontradas fontes oficiais dele; os decretos que o
   alteram estão como atos.
-- **Só decretos e leis**: os decretos anteriores a 2000 não estão no Acervo da Casa Civil; portarias e instruções
-  normativas da SEFAZ estavam só no dtri e ficam fora (as respostas a consultas, das cópias arquivadas, estão em
-  `orbita-fiscal:consultas-sefaz-to`).
+- **Portarias e INs só de 2026 em diante** (do DOE): as anteriores estavam só no dtri e ficam fora; os decretos
+  anteriores a 2000 não estão no Acervo da Casa Civil (as respostas a consultas estão em `orbita:consultas-sefaz-to`).
 - **Só o que é de matéria tributária** pela ementa (e o começo do texto): um ato tributário de ementa genérica pode ter
   ficado de fora; na dúvida, procure no Acervo da Casa Civil ou na Assembleia.
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-cocre-to` (COCRE, 2ª instância) e `orbita-fiscal:decisoes-primeira-instancia-to` (as
+- Como o contencioso decidiu: `orbita:acordaos-cocre-to` (COCRE, 2ª instância) e `orbita:decisoes-primeira-instancia-to` (as
   sentenças de 1ª instância). Como a Fazenda respondeu às consultas (2013–2022, fonte não oficial):
-  `orbita-fiscal:consultas-sefaz-to`. Os convênios e protocolos do CONFAZ: `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC
-  87/1996, LC 123/2006): `orbita-fiscal:legislacao-federal-planalto`. A jurisprudência judicial federal da região:
-  `orbita-fiscal:jurisprudencia-trf1` (o TJTO não tem base no Orbita).
+  `orbita:consultas-sefaz-to`. Os convênios e protocolos do CONFAZ: `orbita:legislacao-confaz`. A legislação federal (CTN, LC
+  87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`. A jurisprudência judicial federal da região:
+  `orbita:jurisprudencia-trf1` (o TJTO não tem base no Orbita).

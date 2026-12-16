@@ -141,14 +141,14 @@ ficha ajuda a detectar cada uma:
    atual); tema `Cancelado` não é precedente. A ficha marca ambos com `ATENÇÃO`. Controvérsia `Cancelada` não virou
    tema.
 4. **STF.** Tema com `Acórdão Publicado - RE Pendente` ou com `tema de RG correlato no STF` pode ser revertido pelo
-   Supremo. Verifique na skill `orbita-fiscal:jurisprudencia-stf` (base `rg`, pelo número do tema) e informe as duas situações, com
+   Supremo. Verifique na skill `orbita:jurisprudencia-stf` (base `rg`, pelo número do tema) e informe as duas situações, com
    datas. Se o STF declarou não haver repercussão geral, a palavra final é do STJ; se o STF fixou tese de mérito em
    sentido diverso, ela prevalece (matéria constitucional).
 
 **Acórdão não é norma.** A ementa e a tese dizem como o tribunal interpretou o texto; não o substituem. Para o texto
-vigente de lei, decreto ou medida provisória federal, use `orbita-fiscal:legislacao-federal-planalto`, que declara quando a norma
-está revogada e por qual. Para a interpretação do fisco federal, `orbita-fiscal:solucoes-consulta-rfb`; para o contencioso
-administrativo federal, `orbita-fiscal:jurisprudencia-carf`. Citar acórdão no lugar do dispositivo legal é erro de fonte, não de
+vigente de lei, decreto ou medida provisória federal, use `orbita:legislacao-federal-planalto`, que declara quando a norma
+está revogada e por qual. Para a interpretação do fisco federal, `orbita:solucoes-consulta-rfb`; para o contencioso
+administrativo federal, `orbita:jurisprudencia-carf`. Citar acórdão no lugar do dispositivo legal é erro de fonte, não de
 ênfase.
 
 Ao responder, siga a ordem: (a) tese vinculante vigente e sua data; (b) como Seções e Turmas a aplicam (acórdãos
@@ -295,5 +295,5 @@ São 2.814 acórdãos de 10/1995 a 08/2026 (1.599 de repetitivo, 1.194 de afeta�
 - O número de tema aqui é o do STJ: o Tema 1217/STF é outro tema, na skill do STF — onde está também o controle
   concentrado (ADI, ADC, ADO e ADPF do Plenário de 2010 em diante). Para a aplicação dos precedentes pelos tribunais,
   as skills `jurisprudencia-tj*` e `jurisprudencia-trf*`.
-- Os precedentes do STF (repercussão geral, controle concentrado) estão na skill `orbita-fiscal:jurisprudencia-stf`, base
+- Os precedentes do STF (repercussão geral, controle concentrado) estão na skill `orbita:jurisprudencia-stf`, base
   `qualificados`.

@@ -103,7 +103,7 @@ que o citam), o documento SEI, a data da aprovação (a assinatura do "Aprovo") 
   citados por outro da base) e busque o tema com `ordem="recente"`.
 - **1 é do próprio Conselho de Supervisão** (o 17782/2021), não da PGFN: a ficha avisa.
 - **Sob a norma da época**: a reforma tributária (EC 132/2023, LC 214/2025) e, no RRF, a LC 178/2021 mudaram o regime —
-  diga ao usuário a data do parecer e confira o dispositivo em `orbita-fiscal:legislacao-federal-planalto`.
+  diga ao usuário a data do parecer e confira o dispositivo em `orbita:legislacao-federal-planalto`.
 
 ## Limites
 
@@ -120,4 +120,4 @@ que o citam), o documento SEI, a data da aprovação (a assinatura do "Aprovo") 
 
 ## Skills vizinhas
 
-- A legislação federal (CTN, leis, decretos, LC 159/2017, LC 178/2021, LC 214/2025): `orbita-fiscal:legislacao-federal-planalto`. As normas da Receita e da PGFN (IN, portarias, pareceres normativos): `orbita-fiscal:normas-receita-federal`. As Soluções de Consulta da RFB: `orbita-fiscal:solucoes-consulta-rfb`. O CARF: `orbita-fiscal:jurisprudencia-carf`. O STF e o STJ: `orbita-fiscal:jurisprudencia-stf`, `orbita-fiscal:jurisprudencia-stj`. O TCU: `orbita-juridica:jurisprudencia-tcu`.
+- A legislação federal (CTN, leis, decretos, LC 159/2017, LC 178/2021, LC 214/2025): `orbita:legislacao-federal-planalto`. As normas da Receita e da PGFN (IN, portarias, pareceres normativos): `orbita:normas-receita-federal`. As Soluções de Consulta da RFB: `orbita:solucoes-consulta-rfb`. O CARF: `orbita:jurisprudencia-carf`. O STF e o STJ: `orbita:jurisprudencia-stf`, `orbita:jurisprudencia-stj`. O TCU: `orbita:jurisprudencia-tcu`.

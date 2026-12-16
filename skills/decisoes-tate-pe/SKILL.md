@@ -35,7 +35,7 @@ a ementa e a decisão). 9 PDFs eram imagem e o texto veio por OCR (a ficha avisa
 | Busca livre | `pesquisar_pe(base="jtpe", texto="credito indevido")` |
 | Frase exata | `pesquisar_pe(base="jtpe", texto='"defesa intempestiva"')` |
 | Pelo resultado do lançamento | `pesquisar_pe(base="jtpe", texto="antecipacao", lancamento="improcedente")` |
-| Um processo (e o recurso dele em `orbita-fiscal:acordaos-tate-pe`) | `pesquisar_pe(base="jtpe", processo="00.417/22-0")` |
+| Um processo (e o recurso dele em `orbita:acordaos-tate-pe`) | `pesquisar_pe(base="jtpe", processo="00.417/22-0")` |
 | Um auto de infração | `pesquisar_pe(base="jtpe", auto="2021.000001856001-10")` |
 | Uma parte | `pesquisar_pe(base="jtpe", parte="Magazine Luiza")` |
 | Um julgador | `pesquisar_pe(base="jtpe", texto="prodepe", relator="Gustavo Gesteira")` |
@@ -79,7 +79,7 @@ OCR.
 ## Onde a decisão se encaixa
 
 - O julgador singular julga a **impugnação**; a decisão contrária à Fazenda sobe por **reexame necessário** e a do
-  contribuinte vencido por **recurso ordinário** às Turmas Julgadoras (`orbita-fiscal:acordaos-tate-pe`). **Antes de citar, procure o
+  contribuinte vencido por **recurso ordinário** às Turmas Julgadoras (`orbita:acordaos-tate-pe`). **Antes de citar, procure o
   acórdão no mesmo processo** (`pesquisar_pe` com `base="tatepe"` e `processo=`).
 - **Não vincula as Turmas nem o Judiciário.**
 
@@ -91,4 +91,4 @@ OCR.
 
 ## Skills vizinhas
 
-- O recurso do mesmo processo (Turmas, Pleno): `orbita-fiscal:acordaos-tate-pe`. O texto da norma: `orbita-fiscal:legislacao-tributaria-pernambuco`.
+- O recurso do mesmo processo (Turmas, Pleno): `orbita:acordaos-tate-pe`. O texto da norma: `orbita:legislacao-tributaria-pernambuco`.

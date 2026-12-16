@@ -148,16 +148,16 @@ aparecem em quatro formas, e a ficha ajuda a detectar cada uma:
    `pesquisar_stf(classe="RE", numero=<leading case>)`.
 4. **Situação do precedente.** `Cancelado`, tema `Revisado`, súmula `Cancelada`/`Superada` e temas `Não há
    repercussão geral` vêm marcados com `ATENÇÃO` ou com a declaração de ausência de RG. Tema sem RG não é precedente de
-   mérito: a palavra final é do STJ (skill `orbita-fiscal:jurisprudencia-stj`) ou dos tribunais de origem.
+   mérito: a palavra final é do STJ (skill `orbita:jurisprudencia-stj`) ou dos tribunais de origem.
 
 **Acórdão não é norma.** A ementa e a tese dizem como o tribunal interpretou o texto; não o substituem. Para o texto
-vigente de lei, decreto ou medida provisória federal, use `orbita-fiscal:legislacao-federal-planalto`, que declara quando a norma
-está revogada e por qual. Para a interpretação do fisco federal, `orbita-fiscal:solucoes-consulta-rfb`; para o contencioso
-administrativo federal, `orbita-fiscal:jurisprudencia-carf`. Citar acórdão no lugar do dispositivo legal é erro de fonte, não de
+vigente de lei, decreto ou medida provisória federal, use `orbita:legislacao-federal-planalto`, que declara quando a norma
+está revogada e por qual. Para a interpretação do fisco federal, `orbita:solucoes-consulta-rfb`; para o contencioso
+administrativo federal, `orbita:jurisprudencia-carf`. Citar acórdão no lugar do dispositivo legal é erro de fonte, não de
 ênfase.
 
 **Entre STF e STJ.** Matéria constitucional é do STF; interpretação de lei federal é do STJ. Se o STF declarou `Não
-há repercussão geral (questão infraconstitucional)`, consulte a skill `orbita-fiscal:jurisprudencia-stj`. Se um tema repetitivo do
+há repercussão geral (questão infraconstitucional)`, consulte a skill `orbita:jurisprudencia-stj`. Se um tema repetitivo do
 STJ está `Acórdão Publicado - RE Pendente` ou indica tema de RG correlato, o STF pode reverter: verifique aqui o tema
 de RG (`pesquisar_stf(base="rg", tema=N)`) e informe as duas situações ao usuário, com datas.
 
@@ -297,4 +297,4 @@ São 6.619 acórdãos (4.480 de controle concentrado, 1.315 de admissibilidade e
   vencidos e dos debates.
 - O número de tema aqui é o do STF: o Tema 1217/STJ é outro tema, na skill do STJ. Para a aplicação dos precedentes
   pelos tribunais, as skills `jurisprudencia-tj*` e `jurisprudencia-trf*`.
-- Os precedentes do STJ (repetitivos e IAC) estão na skill `orbita-fiscal:jurisprudencia-stj`, base `qualificados`.
+- Os precedentes do STJ (repetitivos e IAC) estão na skill `orbita:jurisprudencia-stj`, base `qualificados`.

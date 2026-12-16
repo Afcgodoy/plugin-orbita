@@ -27,7 +27,7 @@ diga isso ao usuário — não responda de memória.
 A fonte é a **SEFAZ-RN** — os arquivos das pastas de legislação do site de documentos (www.sefaz.rn.gov.br/documentos,
 Impostos/Legislação: leis, decretos, portarias, instruções normativas, atos declaratórios, resoluções, os dois RICMS com
 os anexos, os regulamentos), com a descrição de cada um (o DOE e a ementa) — e, na Constituição, a **ALRN**; cada ficha
-traz o link do original (`url`). Convênios e protocolos do CONFAZ ficam fora (estão em `orbita-fiscal:legislacao-confaz`).
+traz o link do original (`url`). Convênios e protocolos do CONFAZ ficam fora (estão em `orbita:legislacao-confaz`).
 
 A base tem **duas camadas**, que se completam:
 
@@ -142,7 +142,7 @@ inteiro, que é grande: prefira um dos dois. `max_trechos` limita as passagens d
 - **O processo administrativo tributário** (impugnação, recursos ao CRF, consulta, restituição) está no RPAT (Decreto
   13.796/1998); o CRF tem regulamento e regimento próprios.
 - **Convênio do CONFAZ** autoriza; o benefício só vale no Rio Grande do Norte depois de internalizado
-  (`orbita-fiscal:legislacao-confaz`).
+  (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -153,7 +153,7 @@ inteiro, que é grande: prefira um dos dois. `max_trechos` limita as passagens d
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-crf-rn` (CRF) e `orbita-fiscal:decisoes-cojup-rn` (1ª instância); como a SEFAZ respondeu a
-  consultas: `orbita-fiscal:consultas-sefaz-rn`. Os convênios e protocolos que o RICMS internaliza: `orbita-fiscal:legislacao-confaz`. A legislação
-  federal (CTN, LC 87/1996, LC 123/2006): `orbita-fiscal:legislacao-federal-planalto`. A jurisprudência federal da região:
-  `orbita-fiscal:jurisprudencia-trf5`.
+- Como o contencioso decidiu: `orbita:acordaos-crf-rn` (CRF) e `orbita:decisoes-cojup-rn` (1ª instância); como a SEFAZ respondeu a
+  consultas: `orbita:consultas-sefaz-rn`. Os convênios e protocolos que o RICMS internaliza: `orbita:legislacao-confaz`. A legislação
+  federal (CTN, LC 87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`. A jurisprudência federal da região:
+  `orbita:jurisprudencia-trf5`.

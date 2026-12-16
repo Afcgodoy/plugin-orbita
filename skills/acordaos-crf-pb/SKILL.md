@@ -107,7 +107,7 @@ divergem.
 ## Cronologia: a data decide
 
 1. **Informe a data da sessão** e a norma da época: confira a redação do RICMS de então em
-   `orbita-fiscal:legislacao-tributaria-paraiba` (`referencia_legislacao_pb(nome="RICMS-PB-Decreto-18930-1997-com-historico",
+   `orbita:legislacao-tributaria-paraiba` (`referencia_legislacao_pb(nome="RICMS-PB-Decreto-18930-1997-com-historico",
    artigo="N", historico=true)`).
 2. **Desconfie do primeiro resultado**: com texto, a ordem é por relevância; para a posição mais nova,
    `ordem="recente"` com termos precisos ou filtros.
@@ -124,5 +124,5 @@ divergem.
 
 ## Skills vizinhas
 
-- O texto da norma: `orbita-fiscal:legislacao-tributaria-paraiba`. Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`. A legislação federal:
-  `orbita-fiscal:legislacao-federal-planalto`.
+- O texto da norma: `orbita:legislacao-tributaria-paraiba`. Os convênios do CONFAZ: `orbita:legislacao-confaz`. A legislação federal:
+  `orbita:legislacao-federal-planalto`.

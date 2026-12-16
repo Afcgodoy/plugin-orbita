@@ -70,7 +70,7 @@ para a outra, escreva o tipo (`documento="Solução de Consulta 3/2024"`).
 ## Como ler
 
 - **A resposta é a interpretação da Fazenda de Roraima para o caso do consulente**, em instância única (Lei 72/1994;
-  Decreto 856-E/1994): vale sob a norma da época. Confira o dispositivo em `orbita-fiscal:legislacao-tributaria-roraima` antes de
+  Decreto 856-E/1994): vale sob a norma da época. Confira o dispositivo em `orbita:legislacao-tributaria-roraima` antes de
   aplicar a outro caso.
 - **Não vincula o CRF nem o Judiciário.**
 
@@ -84,5 +84,5 @@ para a outra, escreva o tipo (`documento="Solução de Consulta 3/2024"`).
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-roraima`. Como o contencioso decidiu o mesmo tema:
-  `orbita-fiscal:acordaos-crf-rr` e `orbita-fiscal:decisoes-primeira-instancia-rr`. Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-roraima`. Como o contencioso decidiu o mesmo tema:
+  `orbita:acordaos-crf-rr` e `orbita:decisoes-primeira-instancia-rr`. Os convênios do CONFAZ: `orbita:legislacao-confaz`.

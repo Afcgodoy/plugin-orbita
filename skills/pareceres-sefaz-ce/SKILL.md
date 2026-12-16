@@ -81,9 +81,9 @@ não traz data (121), a ficha usa a da inclusão digital do documento ou a da pu
 
 - **É a interpretação da Fazenda para o caso do consulente**, sob a norma da época. Os anteriores a 2020 (59) citam o
   RICMS antigo (Decreto 24.569/1997, substituído pelo Decreto 33.327/2019); os anteriores a 2024, a Lei 12.670/1996
-  (sucedida pela Lei 18.665/2023). Confira o dispositivo em `orbita-fiscal:legislacao-tributaria-ceara` antes de aplicar e diga ao
+  (sucedida pela Lei 18.665/2023). Confira o dispositivo em `orbita:legislacao-tributaria-ceara` antes de aplicar e diga ao
   usuário a data do parecer. Entendimento novo da SEFAZ prevalece sobre o parecer antigo.
-- **Não vincula o Judiciário nem o contencioso**: o CONAT pode decidir de outro modo (`orbita-fiscal:resolucoes-conat-ce`).
+- **Não vincula o Judiciário nem o contencioso**: o CONAT pode decidir de outro modo (`orbita:resolucoes-conat-ce`).
 
 ## Limites
 
@@ -94,5 +94,5 @@ não traz data (121), a ficha usa a da inclusão digital do documento ou a da pu
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-ceara`. Como o contencioso decidiu o mesmo tema:
-  `orbita-fiscal:resolucoes-conat-ce`. O Judiciário cearense: `orbita-fiscal:jurisprudencia-tjce`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-ceara`. Como o contencioso decidiu o mesmo tema:
+  `orbita:resolucoes-conat-ce`. O Judiciário cearense: `orbita:jurisprudencia-tjce`.

@@ -69,10 +69,10 @@ diante), os **dispositivos legais** que a solução cita (`dispositivos_legais`)
 ## Onde esta solução pesa
 
 - **É a interpretação da Fazenda para o caso do consulente**, sob a norma da época (Lei 7.799/2002, art. 187 e ss.;
-  RICMS, Decreto 19.714/2003). Confira o dispositivo em `orbita-fiscal:legislacao-tributaria-maranhao` antes de aplicar e diga ao
+  RICMS, Decreto 19.714/2003). Confira o dispositivo em `orbita:legislacao-tributaria-maranhao` antes de aplicar e diga ao
   usuário a data da solução. Entendimento novo da SEFAZ prevalece sobre a solução antiga; a **consulta ineficaz** (a
   ementa diz) não vincula.
-- **Não vincula o Judiciário nem o contencioso**: o TARF pode decidir de outro modo (`orbita-fiscal:acordaos-tarf-ma`).
+- **Não vincula o Judiciário nem o contencioso**: o TARF pode decidir de outro modo (`orbita:acordaos-tarf-ma`).
 
 ## Limites
 
@@ -81,5 +81,5 @@ diante), os **dispositivos legais** que a solução cita (`dispositivos_legais`)
 
 ## Skills vizinhas
 
-- O texto da norma (em vigor hoje): `orbita-fiscal:legislacao-tributaria-maranhao`. Como o contencioso decidiu o mesmo tema:
-  `orbita-fiscal:acordaos-tarf-ma`. Os convênios do CONFAZ: `orbita-fiscal:legislacao-confaz`.
+- O texto da norma (em vigor hoje): `orbita:legislacao-tributaria-maranhao`. Como o contencioso decidiu o mesmo tema:
+  `orbita:acordaos-tarf-ma`. Os convênios do CONFAZ: `orbita:legislacao-confaz`.

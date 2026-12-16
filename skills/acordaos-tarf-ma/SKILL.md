@@ -110,7 +110,7 @@ o número veio do portal.
 ## Cronologia: a data decide
 
 1. **Informe a data da sessão** e a norma da época: o RICMS vigente é o Decreto 19.714/2003 (o de 1995, Decreto
-   14.744/1995, aparece nos autos antigos) — confira a redação da época em `orbita-fiscal:legislacao-tributaria-maranhao`
+   14.744/1995, aparece nos autos antigos) — confira a redação da época em `orbita:legislacao-tributaria-maranhao`
    (`referencia_legislacao_ma` com `historico=true`).
 2. **Desconfie do primeiro resultado**: com texto, a ordem é por relevância; para a posição mais nova,
    `ordem="recente"` com termos precisos ou filtros.
@@ -127,5 +127,5 @@ o número veio do portal.
 
 ## Skills vizinhas
 
-- O texto da norma: `orbita-fiscal:legislacao-tributaria-maranhao`. A interpretação da SEFAZ em consulta:
-  `orbita-fiscal:solucoes-consulta-sefaz-ma`. A legislação federal: `orbita-fiscal:legislacao-federal-planalto`.
+- O texto da norma: `orbita:legislacao-tributaria-maranhao`. A interpretação da SEFAZ em consulta:
+  `orbita:solucoes-consulta-sefaz-ma`. A legislação federal: `orbita:legislacao-federal-planalto`.

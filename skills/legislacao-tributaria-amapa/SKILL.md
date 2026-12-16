@@ -29,7 +29,7 @@ A fonte é a **SEFAZ-AP** — os PDFs das pastas públicas do SIGDOC (sigdoc.ap.
 Leis Tributárias, Decretos, Instruções Normativas, Portarias, Atos Declaratórios, Benefícios Fiscais e o Índice da
 Legislação; as normas centrais pelos textos consolidados da SEFAZ) — e, na Constituição, a **Assembleia Legislativa**;
 cada ficha traz o link do original (`url`). Os convênios e protocolos do CONFAZ ficam fora (estão em
-`orbita-fiscal:legislacao-confaz`); os relatórios e as planilhas de Benefícios Fiscais também.
+`orbita:legislacao-confaz`); os relatórios e as planilhas de Benefícios Fiscais também.
 
 A base tem **duas camadas**, que se completam:
 
@@ -146,7 +146,7 @@ consolidado até 13/07/2021, o link da planilha).
   (regulamento: Decreto 5.541/2025; antes, o ITCD na Lei 400 e no Decreto 3.601/2000, revogado); o IPVA na Lei
   3.152/2024 (alterada pela Lei 3.166/2024; regulamento: Decreto 3.677/2025). Cite a lei quando a regra estiver nela.
 - **O Ato Declaratório** concede regime especial ou benefício a um contribuinte: não vale para terceiros.
-- **Convênio do CONFAZ** autoriza; o benefício só vale no Amapá depois de internalizado (`orbita-fiscal:legislacao-confaz`).
+- **Convênio do CONFAZ** autoriza; o benefício só vale no Amapá depois de internalizado (`orbita:legislacao-confaz`).
 
 ## Limites
 
@@ -158,8 +158,8 @@ consolidado até 13/07/2021, o link da planilha).
 
 ## Skills vizinhas
 
-- Como o contencioso decidiu: `orbita-fiscal:acordaos-cerf-ap` (CERF, 2ª instância) e `orbita-fiscal:decisoes-jupaf-ap` (JUPAF, 1ª instância); como
-  a SEFAZ respondeu a consultas: `orbita-fiscal:consultas-sefaz-ap`. Os convênios e protocolos que o RICMS internaliza:
-  `orbita-fiscal:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita-fiscal:legislacao-federal-planalto`. A
-  jurisprudência judicial: não há base do TJAP no Orbita; a federal da região é `orbita-fiscal:jurisprudencia-trf1`, e a tese
-  vinculante, `orbita-fiscal:jurisprudencia-stj` e `orbita-fiscal:jurisprudencia-stf`.
+- Como o contencioso decidiu: `orbita:acordaos-cerf-ap` (CERF, 2ª instância) e `orbita:decisoes-jupaf-ap` (JUPAF, 1ª instância); como
+  a SEFAZ respondeu a consultas: `orbita:consultas-sefaz-ap`. Os convênios e protocolos que o RICMS internaliza:
+  `orbita:legislacao-confaz`. A legislação federal (CTN, LC 87/1996, LC 123/2006): `orbita:legislacao-federal-planalto`. A
+  jurisprudência judicial: não há base do TJAP no Orbita; a federal da região é `orbita:jurisprudencia-trf1`, e a tese
+  vinculante, `orbita:jurisprudencia-stj` e `orbita:jurisprudencia-stf`.
