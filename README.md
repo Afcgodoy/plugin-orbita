@@ -156,4 +156,4 @@ arquivos, conversas ou dados do seu computador.
 As respostas citam a fonte (número, órgão, data e link) e avisam quando ela não é oficial; decisões e consultas valem
 para o caso e a norma da época. O Órbita é ferramenta de pesquisa e não substitui a análise de um profissional.
 
-Versão 3.1.1. Todos os direitos reservados.
+Versão 3.1.2. Todos os direitos reservados.
