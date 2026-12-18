@@ -1,7 +1,7 @@
 {
   "name": "orbita-fiscal",
   "displayName": "Órbita Fiscal",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Pesquisa tributária e jurídica brasileira no Claude, com fonte: STF, STJ, TRFs e TJs, CARF e contencioso administrativo dos estados, Soluções de Consulta da Receita e consultas das Fazendas estaduais, pareceres da PGFN, normas da Receita, Reforma Tributária, CONFAZ, legislação federal e estadual, liminares e controle externo (TCU e TCE-MG). Os dados vêm do conector Órbita, com login e assinatura em orbitafiscal.com.br.",
   "author": {
     "name": "Órbita Fiscal",
