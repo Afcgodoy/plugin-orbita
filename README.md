@@ -9,7 +9,7 @@ acesso vem do **login de cada usuário**. Só assinantes ativos consultam as bas
 
 ## Assinatura
 
-Planos e assinatura em **https://orbitafiscal.com.br**. A assinatura é por pessoa, pelo e-mail usado no login do Órbita.
+Planos e assinatura em **https://orbitafiscal.com.br**. A assinatura é por pessoa: cada usuário entra com a própria conta do site.
 
 ## Instalar
 
@@ -25,9 +25,10 @@ Planos e assinatura em **https://orbitafiscal.com.br**. A assinatura é por pess
 
 ## Conectar e entrar
 
-Na primeira consulta (ou em *Conectores › Órbita › Conectar*), o Claude abre a tela de login do Órbita: crie a conta
-com o e-mail da sua assinatura e confirme o código enviado por e-mail. Sem assinatura ativa, o Claude recebe a
-mensagem de acesso negado com o link para assinar.
+Na primeira consulta (ou em *Conectores › Órbita › Conectar*), o Claude abre a página de entrada do
+orbitafiscal.com.br: entre com a conta do site (senha e código enviado por e-mail) e clique em **Conectar o Claude**.
+Quem ainda não tem conta cria na mesma página. Sem assinatura ativa, ou depois do limite de consultas do mês, o
+Claude recebe a mensagem do Órbita com o link para assinar ou mudar de plano.
 
 ## Skills incluídas
 
@@ -156,4 +157,4 @@ arquivos, conversas ou dados do seu computador.
 As respostas citam a fonte (número, órgão, data e link) e avisam quando ela não é oficial; decisões e consultas valem
 para o caso e a norma da época. O Órbita é ferramenta de pesquisa e não substitui a análise de um profissional.
 
-Versão 3.1.2. Todos os direitos reservados.
+Versão 3.1.3. As skills deste repositório estão sob a licença MIT (arquivo `LICENSE`); o acesso às bases depende de assinatura, conforme os Termos de Uso em https://orbitafiscal.com.br/termos.
