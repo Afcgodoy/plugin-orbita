@@ -19,4 +19,4 @@ política de privacidade: https://orbitafiscal.com.br/privacidade. Suporte: supo
 arquivos, conversas ou dados do seu computador.
 
 As respostas citam a fonte e avisam quando ela não é oficial. O Órbita Fiscal é ferramenta de pesquisa e não substitui
-a análise de um profissional. Versão 1.0.0; skills sob a licença MIT (arquivo `LICENSE`).
+a análise de um profissional. Versão 1.0.1; skills sob a licença MIT (arquivo `LICENSE`).
